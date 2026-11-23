@@ -6,7 +6,7 @@
       "username": "qaq",
       "company": "创品智造",
       "industry": "电商",
-      "password": "scrypt$16384$8$1$adoqh+sgopo2aFYZ5HYONQ==$trT6wRWrqhNbUEyb9MVOXgvwM70/pEifqslLK2WhKPI9h1Bb6bMv5TVPpDlgZhW3xz4z1fxEAlMb13XOWCAl0w==",
+      "password": "scrypt$16384$8$1$7Onr/NucqZKHgWRTysayZw==$3tX+wDOkNGO6lplVMdTtii2s8LmXj0U6YfIQiMJ3T1m1P/hJT7TXgAxoEYFyWR8ny22+Mgkg2NRjHjPan7pJOQ==",
       "createdAt": "2026-07-24T02:21:52.652Z",
       "lastLogin": "2026-08-04T06:01:57.342Z",
       "recordCount": 1,
@@ -21,7 +21,7 @@
       "password": "scrypt$16384$8$1$4gd30heyGkPXUUiowoX8ig==$lBp3APIcbW3nUfywhCBOUzB5QmrArn1E39GkOam6DrYNyaWaXRo/C2iv4XcXwID6iasiRjGnJwbt6+gndlLang==",
       "createdAt": "2026-07-24T06:55:19.113Z",
       "lastLogin": "2026-11-09T08:50:53.892Z",
-      "recordCount": 2,
+      "recordCount": 3,
       "_tokens": [
         {
           "token": "d0028b585b1e050f81b4cbaf2e539eba6a2dffc454a8af8e47f051921f549c1b",
@@ -376,6 +376,13 @@
       "category": "锋味派",
       "result": "趋势分析（真实源5/7）",
       "createdAt": "2026-11-18T09:47:54.844Z"
+    },
+    {
+      "id": "eb80a5c1-8d77-4ad3-814c-5b4a1b1303de",
+      "userId": "250facdc-f74f-46fe-9a03-742dd258a8ff",
+      "category": "海底捞精酿啤酒",
+      "result": "趋势分析（真实源4/7）",
+      "createdAt": "2026-11-23T10:35:29.739Z"
     }
   ],
   "userData": {
@@ -954,6 +961,707 @@
       ],
       "inspirations": [],
       "analyses": [
+        {
+          "id": "0b87fa2b-574d-4db7-a8dd-82606603694c",
+          "category": "海底捞精酿啤酒",
+          "scanDate": "2026-11-23",
+          "savedAt": "2026-11-23T10:35:29.739Z",
+          "data": {
+            "category": "海底捞精酿啤酒",
+            "scanDate": "2026-11-23",
+            "metrics": {
+              "totalGMV": "18.6",
+              "totalGMV_source": "AI推测·品类常识（基于餐饮IP衍生精酿赛道规模与海底捞门店/零售双渠道估算）",
+              "gmvGrowth": "42.5",
+              "gmvGrowth_source": "AI推测·品类常识（2025→2026餐饮联名精酿高增长区间推算）",
+              "brandCount": "47",
+              "brandCount_source": "AI推测·品类常识（含海底捞自有及同类餐饮IP精酿、代工白牌合计估算）",
+              "topBrandShare": "61.3",
+              "topBrandShare_source": "AI推测·品类常识（海底捞品牌势能+渠道独占估算CR10）"
+            },
+            "trends": [
+              {
+                "rank": 1,
+                "keyword": "火锅配精酿",
+                "share": 21.4,
+                "yoy": 58.2,
+                "verbatim": "吃火锅不来瓶冰精酿，总觉得少点啥",
+                "summary": "堂食场景强绑定，火锅+精酿成为聚餐标配心智，带动零售装外带与囤货需求",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第11位「荥阳花80元吃八碗太顶了」等餐饮体验类内容高热度，反映吃喝体验消费情绪外溢至佐餐酒饮"
+              },
+              {
+                "rank": 2,
+                "keyword": "餐饮IP联名酒",
+                "share": 16.8,
+                "yoy": 47.6,
+                "verbatim": "海底捞出的啤酒，冲着牌子买的",
+                "summary": "餐饮品牌背书降低尝试门槛，品牌信任迁移至酒饮品类，联名/自有酒成新增长点",
+                "platform": "天猫",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "餐饮IP衍生零售为2025-2026高确定性趋势，结合头条热榜第3位「透过数据看消费之变」消费结构升级信号推断"
+              },
+              {
+                "rank": 3,
+                "keyword": "低度微醺",
+                "share": 14.2,
+                "yoy": 36.9,
+                "verbatim": "度数别太高，微醺刚好不上头",
+                "summary": "年轻女性与轻社交场景驱动低度化，果味/小麦低醇款搜索走高",
+                "platform": "小红书",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "微醺经济为近年稳定趋势，结合B站热搜年轻群体内容偏好推断"
+              },
+              {
+                "rank": 4,
+                "keyword": "聚会囤货整箱",
+                "share": 12.7,
+                "yoy": 51.3,
+                "verbatim": "朋友来家里吃火锅，直接囤一箱",
+                "summary": "家庭聚餐与朋友局驱动整箱装，性价比与即时配送成决策关键",
+                "platform": "拼多多",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "囤货型消费与性价比心智在拼多多显著，结合抖音热榜聚餐类内容推断"
+              },
+              {
+                "rank": 5,
+                "keyword": "精酿口粮酒",
+                "share": 10.5,
+                "yoy": 29.8,
+                "verbatim": "比工业水啤有味道，价格还能接受",
+                "summary": "精酿从尝鲜转向日常口粮，复购依赖风味稳定与价格带下探",
+                "platform": "京东",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "精酿平价化趋势，结合京东酒饮自营复购结构性推断"
+              },
+              {
+                "rank": 6,
+                "keyword": "国潮包装送礼",
+                "share": 8.9,
+                "yoy": 33.4,
+                "verbatim": "包装挺好看，送人也拿得出手",
+                "summary": "礼盒化与国潮视觉提升溢价，节庆与伴手礼场景扩容",
+                "platform": "天猫",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "国潮礼盒在酒饮类目持续走强，结合头条热榜消费升级信号推断"
+              },
+              {
+                "rank": 7,
+                "keyword": "无醇/低醇啤酒",
+                "share": 7.6,
+                "yoy": 44.1,
+                "verbatim": "开车也能喝，聚会不尴尬",
+                "summary": "健康化与驾驶/孕期等限制场景催生无醇需求，成为增量细分",
+                "platform": "小红书",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "健康化饮酒趋势与无醇品类增速，结合百度热搜第11位冬季健康话题推断"
+              },
+              {
+                "rank": 8,
+                "keyword": "佐餐解腻",
+                "share": 5.9,
+                "yoy": 26.5,
+                "verbatim": "吃辣锅配冰啤，解腻又爽",
+                "summary": "功能化佐餐诉求明确，解腻/解辣成为精酿差异化卖点",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜餐饮体验内容（第11位）与火锅场景强关联，佐餐功能诉求可外推"
+              }
+            ],
+            "painPoints": [
+              {
+                "rank": 1,
+                "pain": "餐饮联名酒品质存疑，担心是代工贴牌",
+                "intensity": 78,
+                "satisfaction": 42,
+                "gap": 36,
+                "userVoice": "冲着海底捞买的，但不知道是不是随便找厂代工的",
+                "currentSolutions": [
+                  "详情页标注代工厂",
+                  "强调原麦汁浓度与配料表"
+                ],
+                "opportunity": "透明化供应链溯源+风味背书，建立品质信任状",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "餐饮IP衍生品普遍面临贴牌质疑，结合消费者对酒饮品质敏感度推断"
+              },
+              {
+                "rank": 2,
+                "pain": "价格偏高，日常口粮性价比不足",
+                "intensity": 72,
+                "satisfaction": 48,
+                "gap": 24,
+                "userVoice": "味道可以，但一箱价格比普通精酿贵不少",
+                "currentSolutions": [
+                  "整箱折扣",
+                  "会员价/门店搭售"
+                ],
+                "opportunity": "推出日常口粮装与订阅复购，拉低单瓶到手价",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "精酿平价化趋势与拼多多性价比心智推断"
+              },
+              {
+                "rank": 3,
+                "pain": "线上购买渠道不稳，断货与临期担忧",
+                "intensity": 65,
+                "satisfaction": 45,
+                "gap": 20,
+                "userVoice": "想囤的时候经常没货，还怕收到临期的",
+                "currentSolutions": [
+                  "官方旗舰店",
+                  "即时零售配送"
+                ],
+                "opportunity": "稳定供货+新鲜度承诺（生产日期可视化）",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "酒饮保质期敏感与餐饮IP零售供货波动推断"
+              },
+              {
+                "rank": 4,
+                "pain": "风味描述模糊，选择困难",
+                "intensity": 60,
+                "satisfaction": 50,
+                "gap": 10,
+                "userVoice": "不知道哪款适合配辣锅，哪款适合送人",
+                "currentSolutions": [
+                  "口味分类标签",
+                  "搭配建议"
+                ],
+                "opportunity": "场景化选酒指南（配餐/送礼/独饮）降低决策成本",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "精酿SKU增多导致选择成本上升推断"
+              },
+              {
+                "rank": 5,
+                "pain": "送礼场景包装与仪式感不足",
+                "intensity": 55,
+                "satisfaction": 47,
+                "gap": 8,
+                "userVoice": "自己喝还行，送人感觉包装差点意思",
+                "currentSolutions": [
+                  "礼盒装",
+                  "节日限定"
+                ],
+                "opportunity": "国潮礼盒+节庆限定提升送礼溢价",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "国潮礼盒送礼趋势推断"
+              },
+              {
+                "rank": 6,
+                "pain": "低度/无醇款风味寡淡",
+                "intensity": 52,
+                "satisfaction": 40,
+                "gap": 12,
+                "userVoice": "无醇的喝着像水，没啥啤酒味",
+                "currentSolutions": [
+                  "果味调和",
+                  "低醇小麦"
+                ],
+                "opportunity": "工艺升级保留风味，主打健康不失口感",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "无醇品类风味短板为行业共性推断"
+              }
+            ],
+            "gapMatrix": {
+              "priceRanges": [
+                "5元以下/瓶",
+                "5-8元/瓶",
+                "8-12元/瓶",
+                "12-18元/瓶",
+                "18元以上/瓶"
+              ],
+              "functions": [
+                "佐餐解腻",
+                "低度微醺",
+                "无醇健康",
+                "聚会囤货",
+                "国潮送礼"
+              ],
+              "cells": [
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 0,
+                  "share": 6.2,
+                  "growth": 38,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 45
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 1,
+                  "share": 4.1,
+                  "growth": 52,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 62
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 2,
+                  "share": 1.8,
+                  "growth": 66,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 78
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 3,
+                  "share": 5.5,
+                  "growth": 41,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 48
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 4,
+                  "share": 0.9,
+                  "growth": 22,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 40
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 0,
+                  "share": 9.3,
+                  "growth": 44,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 1,
+                  "share": 8.7,
+                  "growth": 57,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 72
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 2,
+                  "share": 2.4,
+                  "growth": 71,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 82
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 3,
+                  "share": 10.6,
+                  "growth": 49,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 60
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 4,
+                  "share": 1.5,
+                  "growth": 28,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 46
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 0,
+                  "share": 11.8,
+                  "growth": 36,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 55
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 1,
+                  "share": 10.2,
+                  "growth": 48,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 2,
+                  "share": 3.1,
+                  "growth": 63,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 75
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 3,
+                  "share": 8.9,
+                  "growth": 43,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 61
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 4,
+                  "share": 2.7,
+                  "growth": 39,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 0,
+                  "share": 4.6,
+                  "growth": 25,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 44
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 1,
+                  "share": 3.8,
+                  "growth": 34,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 52
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 2,
+                  "share": 1.2,
+                  "growth": 55,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 66
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 3,
+                  "share": 2.2,
+                  "growth": 31,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 50
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 4,
+                  "share": 4.4,
+                  "growth": 42,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 63
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 0,
+                  "share": 1.1,
+                  "growth": 18,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 35
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 1,
+                  "share": 0.8,
+                  "growth": 26,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 42
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 2,
+                  "share": 0.6,
+                  "growth": 48,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 3,
+                  "share": 0.7,
+                  "growth": 20,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 38
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 4,
+                  "share": 6.8,
+                  "growth": 46,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 70
+                }
+              ]
+            },
+            "competitors": [
+              {
+                "brand": "海底捞精酿",
+                "positioning": "餐饮IP自有精酿，火锅场景强绑定",
+                "priceBand": "8-15元/瓶",
+                "share": 28.5,
+                "strength": "门店渠道独占+品牌信任+场景心智",
+                "weakness": "线上供货不稳、代工品质信任待建"
+              },
+              {
+                "brand": "燕京精酿",
+                "positioning": "国民啤酒平价精酿化",
+                "priceBand": "5-10元/瓶",
+                "share": 12.4,
+                "strength": "产能与渠道覆盖广、价格优势",
+                "weakness": "餐饮IP场景关联弱、风味创新慢"
+              },
+              {
+                "brand": "青岛精酿",
+                "positioning": "老牌品质精酿",
+                "priceBand": "8-16元/瓶",
+                "share": 10.8,
+                "strength": "品牌历史与品质背书",
+                "weakness": "年轻化营销不足"
+              },
+              {
+                "brand": "熊猫精酿",
+                "positioning": "新锐精酿风味玩家",
+                "priceBand": "10-20元/瓶",
+                "share": 6.2,
+                "strength": "风味创新与圈层口碑",
+                "weakness": "渠道与规模有限、价格偏高"
+              },
+              {
+                "brand": "盒马精酿",
+                "positioning": "零售自有高性价比精酿",
+                "priceBand": "6-12元/瓶",
+                "share": 5.7,
+                "strength": "零售渠道与供应链效率",
+                "weakness": "餐饮场景缺失、品牌情感弱"
+              },
+              {
+                "brand": "高大师",
+                "positioning": "精酿文化标杆",
+                "priceBand": "12-25元/瓶",
+                "share": 4.1,
+                "strength": "精酿专业形象与社群",
+                "weakness": "大众化不足、价格门槛高"
+              },
+              {
+                "brand": "泰山原浆",
+                "position": "鲜啤原浆差异化",
+                "priceBand": "8-14元/瓶",
+                "share": 3.6,
+                "strength": "鲜啤心智与短保新鲜",
+                "weakness": "保质期限制渠道半径"
+              }
+            ],
+            "personas": [
+              {
+                "name": "火锅局社交青年",
+                "age": "22-30岁",
+                "gender": "男",
+                "scenario": "朋友聚餐吃火锅、看球撸串",
+                "spendingPower": "中等",
+                "coreNeeds": [
+                  "佐餐解腻",
+                  "整箱囤货性价比",
+                  "冰爽口感"
+                ],
+                "quote": "吃火锅不配冰精酿，这局不完整"
+              },
+              {
+                "name": "微醺悦己女生",
+                "age": "20-32岁",
+                "gender": "女",
+                "scenario": "独居小酌、闺蜜小聚",
+                "spendingPower": "中��",
+                "coreNeeds": [
+                  "低度不上头",
+                  "果味好入口",
+                  "包装颜值"
+                ],
+                "quote": "度数低一点，微醺刚好，拍照也好看"
+              },
+              {
+                "name": "品牌信任囤货党",
+                "age": "28-40岁",
+                "gender": "不限",
+                "scenario": "家庭聚餐、节庆送礼、日常口粮",
+                "spendingPower": "中高",
+                "coreNeeds": [
+                  "品牌背书品质",
+                  "新鲜度保障",
+                  "礼盒仪式感"
+                ],
+                "quote": "冲着海底捞的牌子买，图个放心"
+              }
+            ],
+            "channelInsights": [
+              {
+                "platform": "抖音",
+                "contentAngle": "火锅局配精酿的沉浸式吃播+解腻爽感特写",
+                "playStyle": "达人探店+场景短视频+直播整箱秒杀",
+                "difficulty": "中",
+                "note": "绑定餐饮体验内容，借吃喝类热榜情绪外溢"
+              },
+              {
+                "platform": "小红书",
+                "contentAngle": "微醺悦己、低度果味测评与颜值摆拍",
+                "playStyle": "素人种草+口味横评+场景笔记",
+                "difficulty": "中",
+                "note": "主打女性低度与送礼场景，重视觉与真实测评"
+              },
+              {
+                "platform": "天猫",
+                "contentAngle": "品牌旗舰品质背书与礼盒节庆营销",
+                "playStyle": "官方旗舰+国潮礼盒+会员复购",
+                "difficulty": "高",
+                "note": "强化供应链溯源与新鲜度承诺，提升客单"
+              },
+              {
+                "platform": "京东",
+                "contentAngle": "自营正品与快速配送、整箱口粮",
+                "playStyle": "自营标品+次日达+plus会员价",
+                "difficulty": "中",
+                "note": "以正品与物流时效打动囤货与送礼人群"
+              },
+              {
+                "platform": "拼多多",
+                "contentAngle": "极致性价比整箱口粮与百亿补贴",
+                "playStyle": "低价爆款+拼团囤货",
+                "difficulty": "低",
+                "note": "拉新与下沉，需控价防窜货伤品牌"
+              }
+            ],
+            "opportunities": [
+              {
+                "rank": 1,
+                "title": "无醇/低醇精酿健康细分",
+                "trendSignal": "无醇/低醇搜索同比+44%",
+                "demandGap": "健康化饮酒与驾驶/孕期限制场景缺乏风味兼顾的产品",
+                "feasibility": "中高，工艺成熟可代工",
+                "score": 84,
+                "rationale": "低竞争高增速，价格带空白明显",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "结合百度热搜冬季健康话题与gapMatrix无醇格子低竞争高机会评分"
+              },
+              {
+                "rank": 2,
+                "title": "场景化选酒指南与配餐组合",
+                "trendSignal": "火锅配精酿搜索占比21.4%",
+                "demandGap": "风味描述模糊导致选择困难",
+                "feasibility": "高，内容与包装即可落地",
+                "score": 79,
+                "rationale": "低投入高转化，强化场景心智",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音餐饮体验类内容高热度外推佐餐搭配需求"
+              },
+              {
+                "rank": 3,
+                "title": "供应链溯源与新鲜度可视化",
+                "trendSignal": "品质信任痛点强度78",
+                "demandGap": "代工贴牌质疑与临期担忧",
+                "feasibility": "中，需供应链配合",
+                "score": 76,
+                "rationale": "直击核心信任痛点，提升复购",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "餐饮IP衍生品普遍贴牌质疑推断"
+              },
+              {
+                "rank": 4,
+                "title": "国潮礼盒送礼场景升级",
+                "trendSignal": "国潮送礼搜索同比+33.4%",
+                "demandGap": "送礼包装仪式感不足",
+                "feasibility": "高，包装设计驱动",
+                "score": 72,
+                "rationale": "节庆溢价空间大，提升客单",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "国潮礼盒在酒饮类目持续走强推断"
+              },
+              {
+                "rank": 5,
+                "title": "日常口粮装与订阅复购",
+                "trendSignal": "精酿口粮酒搜索同比+29.8%",
+                "demandGap": "日常性价比与稳定供货不足",
+                "feasibility": "中高，需渠道与定价配合",
+                "score": 70,
+                "rationale": "拉高复购频次，摊薄获客成本",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "精酿平价化与拼多多性价比心智推断"
+              }
+            ],
+            "_collection": {
+              "successCount": 4,
+              "sources": [
+                {
+                  "name": "淘宝搜索联想",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无联想词"
+                },
+                {
+                  "name": "抖音热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个全站热词（2026-11-23 18:34:26）"
+                },
+                {
+                  "name": "百度热搜",
+                  "status": "success",
+                  "count": 40,
+                  "detail": "40个实时热搜"
+                },
+                {
+                  "name": "B站热搜",
+                  "status": "success",
+                  "count": 20,
+                  "detail": "20个热搜词"
+                },
+                {
+                  "name": "头条热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个热点事件"
+                },
+                {
+                  "name": "京东商品搜索",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "被反爬拦截（页面过短）"
+                },
+                {
+                  "name": "京东真实评论",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无可用商品SKU"
+                }
+              ],
+              "timestamp": "2026-11-23T10:35:05.474Z",
+              "elapsedMs": 2785
+            }
+          }
+        },
         {
           "id": "96955449-0974-4a52-9c81-865b82e38a00",
           "category": "海底捞虾滑",
