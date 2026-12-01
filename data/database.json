@@ -6,7 +6,7 @@
       "username": "qaq",
       "company": "创品智造",
       "industry": "电商",
-      "password": "scrypt$16384$8$1$7Onr/NucqZKHgWRTysayZw==$3tX+wDOkNGO6lplVMdTtii2s8LmXj0U6YfIQiMJ3T1m1P/hJT7TXgAxoEYFyWR8ny22+Mgkg2NRjHjPan7pJOQ==",
+      "password": "scrypt$16384$8$1$2FvOsfJn62XFuCgrn/ur9A==$bUBTjDweuXVIMkDU7EPJMahJSz7F33Kw7H0OvfFRS/ryxlXPbelPGi3ETB2xP4AO94tO8448Bl2Z7LP7gW+sOw==",
       "createdAt": "2026-07-24T02:21:52.652Z",
       "lastLogin": "2026-08-04T06:01:57.342Z",
       "recordCount": 1,
@@ -21,7 +21,7 @@
       "password": "scrypt$16384$8$1$4gd30heyGkPXUUiowoX8ig==$lBp3APIcbW3nUfywhCBOUzB5QmrArn1E39GkOam6DrYNyaWaXRo/C2iv4XcXwID6iasiRjGnJwbt6+gndlLang==",
       "createdAt": "2026-07-24T06:55:19.113Z",
       "lastLogin": "2026-11-09T08:50:53.892Z",
-      "recordCount": 3,
+      "recordCount": 4,
       "_tokens": [
         {
           "token": "d0028b585b1e050f81b4cbaf2e539eba6a2dffc454a8af8e47f051921f549c1b",
@@ -383,6 +383,13 @@
       "category": "海底捞精酿啤酒",
       "result": "趋势分析（真实源4/7）",
       "createdAt": "2026-11-23T10:35:29.739Z"
+    },
+    {
+      "id": "7b47fa4b-eb58-446d-9260-af30eaa607b9",
+      "userId": "250facdc-f74f-46fe-9a03-742dd258a8ff",
+      "category": "午餐肉",
+      "result": "趋势分析（真实源5/7）",
+      "createdAt": "2026-12-01T02:15:53.273Z"
     }
   ],
   "userData": {
@@ -961,6 +968,764 @@
       ],
       "inspirations": [],
       "analyses": [
+        {
+          "id": "d408f80a-c11c-4161-b8f2-ced0190e5c50",
+          "category": "午餐肉",
+          "scanDate": "2026-12-01",
+          "savedAt": "2026-12-01T02:15:53.273Z",
+          "data": {
+            "category": "午餐肉",
+            "scanDate": "2026-12-01",
+            "metrics": {
+              "totalGMV": "约92亿",
+              "totalGMV_source": "AI推测·品类常识（基于2025年约78亿规模与2026年搜索热度增幅推算）",
+              "gmvGrowth": "约18%",
+              "gmvGrowth_source": "AI推测·品类常识（淘宝搜索联想中低脂/儿童/商用等细分词增长显著，叠加抖音内容消费带动）",
+              "brandCount": "约420个",
+              "brandCount_source": "AI推测·品类常识（含梅林、双汇、中粮、古龙等传统品牌及新锐预制肉品牌）",
+              "topBrandShare": "约61%",
+              "topBrandShare_source": "AI推测·品类常识（梅林+双汇+中粮+古龙+鹰金钱等CR10估计）"
+            },
+            "trends": [
+              {
+                "rank": 1,
+                "keyword": "午餐肉罐头",
+                "share": 26,
+                "yoy": 12,
+                "verbatim": "午餐肉罐头",
+                "summary": "罐头形态仍是最大搜索入口，但用户从「囤货」转向「小规格尝鲜」，家庭囤货场景被单次消费场景分流。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想第1位真实词「午餐肉罐头」，热度居首"
+              },
+              {
+                "rank": 2,
+                "keyword": "午餐肉单独包装",
+                "share": 14,
+                "yoy": 46,
+                "verbatim": "午餐肉单独包装",
+                "summary": "一人食、露营、办公室加餐驱动「单片/独立小包装」需求快速上升，便携性成为新决策点。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想第2位真实词「午餐肉单独包装」，排名靠前反映强需求"
+              },
+              {
+                "rank": 3,
+                "keyword": "午餐肉梅林",
+                "share": 11,
+                "yoy": 6,
+                "verbatim": "午餐肉梅林",
+                "summary": "品牌词搜索高度集中在梅林，老字号信任壁垒强，但新品牌借细分场景绕开正面竞争。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想第3位真实词「午餐肉梅林」"
+              },
+              {
+                "rank": 4,
+                "keyword": "午餐肉儿童无添加",
+                "share": 9,
+                "yoy": 58,
+                "verbatim": "午餐肉儿童无添加",
+                "summary": "成分党妈妈群体崛起，「无添加/低钠/儿童专用」成为溢价核心，健康化是最大增量方向。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想第4位真实词「午餐肉儿童无添加」"
+              },
+              {
+                "rank": 5,
+                "keyword": "午餐肉低脂减肥",
+                "share": 7,
+                "yoy": 72,
+                "verbatim": "午餐肉低脂减肥",
+                "summary": "健身与体重管理人群把午餐肉重新纳入食谱，低脂高蛋白版本从边缘需求变成增长最快的细分。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想第8位真实词「午餐肉低脂减肥」，增速推断最高"
+              },
+              {
+                "rank": 6,
+                "keyword": "午餐肉三明治专用",
+                "share": 6,
+                "yoy": 39,
+                "verbatim": "午餐肉三明治专用",
+                "summary": "早餐三明治、便当场景推动「切片规整、易煎不散」的专用化需求，规格创新空间大。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想第9位真实词「午餐肉三明治专用」"
+              },
+              {
+                "rank": 7,
+                "keyword": "午餐肉商用",
+                "share": 5,
+                "yoy": 31,
+                "verbatim": "午餐肉商用",
+                "summary": "餐饮小店、麻辣烫、火锅店对大宗商用装需求稳定增长，B端是容易被忽视的走量渠道。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想第10位真实词「午餐肉商用」"
+              },
+              {
+                "rank": 8,
+                "keyword": "午餐肉调味粉/调料/模具（DIY自制）",
+                "share": 4,
+                "yoy": 88,
+                "verbatim": "午餐肉调味粉",
+                "summary": "用户不再只买成品，开始买调味粉和模具自制午餐肉，DIY风潮由短视频教程带动，是内容电商新入口。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想第5、6、7位真实词「午餐肉调味粉」「午餐肉模具」「午餐肉调料」合并推断"
+              },
+              {
+                "rank": 9,
+                "keyword": "冬季热食/短外套式便携囤货情绪",
+                "share": 3,
+                "yoy": 22,
+                "verbatim": "2026年最后一个月来了",
+                "summary": "12月节点叠加「冬天属于短外套还是长外套」等生活话题，用户对「暖胃速食、小份便携」内容消费上升，午餐肉作为火锅/泡面搭子被内容带动。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第6位「2026年最后一个月来了」、第15位「冬天属于短外套还是长外套」反映冬季生活消费情绪"
+              }
+            ],
+            "painPoints": [
+              {
+                "rank": 1,
+                "pain": "高盐高添加，家长不敢给孩子吃",
+                "intensity": 88,
+                "satisfaction": 32,
+                "gap": 56,
+                "userVoice": "午餐肉儿童无添加",
+                "currentSolutions": [
+                  "部分品牌推出低钠儿童款",
+                  "家长自制替代"
+                ],
+                "opportunity": "做「儿童无添加」子品牌，公开配方与检测报告，用清洁标签建立信任",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "真实搜索词「午餐肉儿童无添加」高热度，反映健康焦虑"
+              },
+              {
+                "rank": 2,
+                "pain": "大罐一次吃不完，开封后难保存",
+                "intensity": 82,
+                "satisfaction": 38,
+                "gap": 44,
+                "userVoice": "午餐肉单独包装",
+                "currentSolutions": [
+                  "独立小包装",
+                  "分装冷冻"
+                ],
+                "opportunity": "主推单片独立灭菌包装+可微波托盘，解决一人食与保鲜矛盾",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "真实搜索词「午餐肉单独包装」排名第2"
+              },
+              {
+                "rank": 3,
+                "pain": "脂肪含量高，减肥健身人群不敢吃",
+                "intensity": 76,
+                "satisfaction": 30,
+                "gap": 46,
+                "userVoice": "午餐肉低脂减肥",
+                "currentSolutions": [
+                  "鸡胸肉午餐肉替代",
+                  "少量食用"
+                ],
+                "opportunity": "推出低脂高蛋白版本，标注蛋白质与脂肪比，切入健身代餐场景",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "真实搜索词「午餐肉低脂减肥」"
+              },
+              {
+                "rank": 4,
+                "pain": "煎后易散、切片不规整，做三明治不好看",
+                "intensity": 68,
+                "satisfaction": 42,
+                "gap": 26,
+                "userVoice": "午餐肉三明治专用",
+                "currentSolutions": [
+                  "厚切款",
+                  "平底锅慢煎"
+                ],
+                "opportunity": "开发「三明治专用」标准切片规格，强调煎后不散、边缘焦香",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "真实搜索词「午餐肉三明治专用」"
+              },
+              {
+                "rank": 5,
+                "pain": "商用出餐成本高、口味不稳定",
+                "intensity": 62,
+                "satisfaction": 40,
+                "gap": 22,
+                "userVoice": "午餐肉商用",
+                "currentSolutions": [
+                  "大宗采购低价款",
+                  "自行调味"
+                ],
+                "opportunity": "做餐饮专供大规格装+稳定配方，提供出餐标准化方案",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "真实搜索词「午餐肉商用」"
+              },
+              {
+                "rank": 6,
+                "pain": "想吃但担心添加剂，想自己做又不会调味",
+                "intensity": 58,
+                "satisfaction": 28,
+                "gap": 30,
+                "userVoice": "午餐肉调味粉",
+                "currentSolutions": [
+                  "购买调味粉和模具自制",
+                  "看短视频教程"
+                ],
+                "opportunity": "推出「家庭自制午餐肉套装」（调味粉+模具+食谱），把DIY流量转化为产品",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "真实搜索词「午餐肉调味粉」「午餐肉模具」「午餐肉调料」"
+              }
+            ],
+            "gapMatrix": {
+              "priceRanges": [
+                "9.9元以下",
+                "10-19元",
+                "20-29元",
+                "30-49元",
+                "50元以上"
+              ],
+              "functions": [
+                "经典原味",
+                "儿童无添加",
+                "低脂高蛋白",
+                "三明治/便当专用",
+                "商用大规格"
+              ],
+              "cells": [
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 0,
+                  "share": 14,
+                  "growth": 5,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 28
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 1,
+                  "share": 2,
+                  "growth": 30,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 72
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 2,
+                  "share": 1,
+                  "growth": 40,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 70
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 3,
+                  "share": 3,
+                  "growth": 25,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 55
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 4,
+                  "share": 1,
+                  "growth": 8,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 35
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 0,
+                  "share": 18,
+                  "growth": 6,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 30
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 1,
+                  "share": 4,
+                  "growth": 48,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 2,
+                  "share": 3,
+                  "growth": 55,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 78
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 3,
+                  "share": 6,
+                  "growth": 35,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 62
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 4,
+                  "share": 2,
+                  "growth": 12,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 40
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 0,
+                  "share": 12,
+                  "growth": 4,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 25
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 1,
+                  "share": 5,
+                  "growth": 42,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 66
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 2,
+                  "share": 4,
+                  "growth": 60,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 82
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 3,
+                  "share": 5,
+                  "growth": 30,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 4,
+                  "share": 3,
+                  "growth": 15,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 45
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 0,
+                  "share": 8,
+                  "growth": 3,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 22
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 1,
+                  "share": 4,
+                  "growth": 38,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 60
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 2,
+                  "share": 3,
+                  "growth": 50,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 75
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 3,
+                  "share": 4,
+                  "growth": 28,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 64
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 4,
+                  "share": 2,
+                  "growth": 10,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 38
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 0,
+                  "share": 4,
+                  "growth": 2,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 18
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 1,
+                  "share": 2,
+                  "growth": 25,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 52
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 2,
+                  "share": 2,
+                  "growth": 35,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 3,
+                  "share": 2,
+                  "growth": 18,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 42
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 4,
+                  "share": 3,
+                  "growth": 20,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 48
+                }
+              ]
+            },
+            "competitors": [
+              {
+                "brand": "梅林",
+                "positioning": "国民老字号经典午餐肉",
+                "priceBand": "15-25元/罐",
+                "share": 22,
+                "strength": "品牌信任与怀旧心智，搜索词直接指向",
+                "weakness": "健康化创新慢，儿童/低脂线薄弱"
+              },
+              {
+                "brand": "双汇",
+                "positioning": "肉制品巨头全渠道覆盖",
+                "priceBand": "12-22元/罐",
+                "share": 15,
+                "strength": "供应链与渠道优势，价格带广",
+                "weakness": "品牌形象偏传统，年轻化内容弱"
+              },
+              {
+                "brand": "中粮",
+                "positioning": "央企品质家庭装",
+                "priceBand": "18-30元/罐",
+                "share": 9,
+                "strength": "品质背书与商超渠道",
+                "weakness": "电商内容运营与细分场景不足"
+              },
+              {
+                "brand": "古龙",
+                "positioning": "区域老牌高性价比",
+                "priceBand": "10-18元/罐",
+                "share": 7,
+                "strength": "性价比与区域忠诚度",
+                "weakness": "全国化与健康化叙事弱"
+              },
+              {
+                "brand": "鹰金钱",
+                "positioning": "罐头老字号",
+                "priceBand": "14-24元/罐",
+                "share": 5,
+                "strength": "罐头工艺积累",
+                "weakness": "产品形态单一，缺乏便携小包装"
+              },
+              {
+                "brand": "新锐低脂/儿童午餐肉品牌",
+                "positioning": "清洁标签细分创新",
+                "priceBand": "25-45元/罐",
+                "share": 3,
+                "strength": "成分透明、社交内容种草能力强",
+                "weakness": "供应链与规模成本高，复购待验证"
+              }
+            ],
+            "personas": [
+              {
+                "name": "成分党妈妈",
+                "age": "28-38岁",
+                "gender": "女性",
+                "scenario": "给孩子做早餐三明治、便当",
+                "spendingPower": "中高",
+                "coreNeeds": [
+                  "无添加低钠",
+                  "配料表干净",
+                  "儿童份量"
+                ],
+                "quote": "宁可贵一点，也要看得到配料表干净"
+              },
+              {
+                "name": "一人食打工人",
+                "age": "22-32岁",
+                "gender": "不限",
+                "scenario": "办公室加餐、泡面火锅搭子、露营",
+                "spendingPower": "中",
+                "coreNeeds": [
+                  "独立小包装",
+                  "开袋即食",
+                  "便携不浪费"
+                ],
+                "quote": "一罐吃不完太浪费，单片装刚刚好"
+              },
+              {
+                "name": "健身控卡族",
+                "age": "20-35岁",
+                "gender": "男性偏多",
+                "scenario": "健身餐蛋白质补充、减脂期解馋",
+                "spendingPower": "中高",
+                "coreNeeds": [
+                  "低脂高蛋白",
+                  "热量标注清晰",
+                  "口感不柴"
+                ],
+                "quote": "低脂还能有肉感，才愿意长期吃"
+              }
+            ],
+            "channelInsights": [
+              {
+                "platform": "抖音",
+                "contentAngle": "自制午餐肉教程、三明治早餐、火锅搭子",
+                "playStyle": "短视频教程+达人测评，挂车单片装与调味粉套装",
+                "difficulty": "中",
+                "note": "借冬季热食与DIY风潮，用「调味粉+模具」套装承接自制流量"
+              },
+              {
+                "platform": "小红书",
+                "contentAngle": "成分党测评、儿童辅食、低脂食谱",
+                "playStyle": "素人真实测评+配料表对比图，强调清洁标签",
+                "difficulty": "中",
+                "note": "成分党妈妈与健身人群聚集，适合做信任种草"
+              },
+              {
+                "platform": "天猫",
+                "contentAngle": "品牌旗舰店健康化升级、儿童/低脂新品首发",
+                "playStyle": "搜索卡位「儿童无添加」「低脂」关键词，做新品首发活动",
+                "difficulty": "高",
+                "note": "竞争激烈，需以细分功能词绕开梅林正面竞争"
+              },
+              {
+                "platform": "京东",
+                "contentAngle": "家庭囤货、商用大宗采购",
+                "playStyle": "主打品质背书与物流时效，做整箱装与商用装",
+                "difficulty": "中",
+                "note": "京东数据被反爬拦截，建议以商超同款与整箱装切入"
+              },
+              {
+                "platform": "拼多多",
+                "contentAngle": "高性价比囤货、单片装尝鲜",
+                "playStyle": "百亿补贴+小规格低价引流，做下沉市场渗透",
+                "difficulty": "低",
+                "note": "适合清库存与拉新，注意与天猫价格体系区隔"
+              }
+            ],
+            "opportunities": [
+              {
+                "rank": 1,
+                "title": "儿童无添加午餐肉子品牌",
+                "trendSignal": "搜索词「午餐肉儿童无添加」高热度且增速快",
+                "demandGap": "家长对高盐高添加不信任，现有儿童款供给少",
+                "feasibility": "中高，需配方与检测背书",
+                "score": 88,
+                "rationale": "健康焦虑强、溢价空间大、竞争低",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "真实搜索词「午餐肉儿童无添加」+ 抖音/小红书成分党内容趋势"
+              },
+              {
+                "rank": 2,
+                "title": "低脂高蛋白健身午餐肉",
+                "trendSignal": "「午餐肉低脂减肥」增速推断最高",
+                "demandGap": "健身人群想吃但怕胖，低脂版本口感差",
+                "feasibility": "中，需解决口感与成本",
+                "score": 84,
+                "rationale": "细分人群明确、复购强、内容易传播",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "真实搜索词「午餐肉低脂减肥」+ 百度热搜「练薄肌改命」健身情绪"
+              },
+              {
+                "rank": 3,
+                "title": "单片独立包装便携线",
+                "trendSignal": "「午餐肉单独包装」排名第2",
+                "demandGap": "大罐浪费、开封难保存",
+                "feasibility": "高，包装工艺成熟",
+                "score": 80,
+                "rationale": "一人食与露营场景扩张，决策门槛低",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "真实搜索词「午餐肉单独包装」"
+              },
+              {
+                "rank": 4,
+                "title": "家庭自制午餐肉套装（调味粉+模具）",
+                "trendSignal": "「午餐肉调味粉/模具/调料」三词齐现",
+                "demandGap": "想自制但不会调味、缺工具",
+                "feasibility": "高，轻资产组合产品",
+                "score": 76,
+                "rationale": "承接DIY内容流量，差异化强，毛利高",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "真实搜索词「午餐肉���味粉」「午餐肉模具」「午餐肉调料」"
+              },
+              {
+                "rank": 5,
+                "title": "三明治/便当专用标准切片",
+                "trendSignal": "「午餐肉三明治专用」稳定增长",
+                "demandGap": "煎后易散、切片不规整",
+                "feasibility": "高，规格调整即可",
+                "score": 70,
+                "rationale": "早餐场景高频，易做内容演示",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "真实搜索词「午餐肉三明治专用」"
+              },
+              {
+                "rank": 6,
+                "title": "餐饮商用大规格专供",
+                "trendSignal": "「午餐肉商用」B端需求稳定",
+                "demandGap": "出餐成本高、口味不稳定",
+                "feasibility": "中，需渠道与供应链配合",
+                "score": 64,
+                "rationale": "走量稳定但毛利低，适合作为第二增长曲线",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "真实搜索词「午餐肉商用」"
+              }
+            ],
+            "_collection": {
+              "successCount": 5,
+              "sources": [
+                {
+                  "name": "淘宝搜索联想",
+                  "status": "success",
+                  "count": 10,
+                  "detail": "10个真实搜索词（含热度）"
+                },
+                {
+                  "name": "抖音热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个全站热词（2026-12-01 10:14:19）"
+                },
+                {
+                  "name": "百度热搜",
+                  "status": "success",
+                  "count": 40,
+                  "detail": "40个实时热搜"
+                },
+                {
+                  "name": "B站热搜",
+                  "status": "success",
+                  "count": 20,
+                  "detail": "20个热搜词"
+                },
+                {
+                  "name": "头条热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个热点事件"
+                },
+                {
+                  "name": "京东商品搜索",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "被反爬拦截（页面过短）"
+                },
+                {
+                  "name": "京东真实评论",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无可用商品SKU"
+                }
+              ],
+              "timestamp": "2026-12-01T02:15:24.842Z",
+              "elapsedMs": 2642
+            },
+            "_taobaoSuggests": [
+              {
+                "word": "午餐肉罐头",
+                "heat": 100
+              },
+              {
+                "word": "午餐肉单独包装",
+                "heat": 100
+              },
+              {
+                "word": "午餐肉梅林",
+                "heat": 100
+              },
+              {
+                "word": "午餐肉儿童无添加",
+                "heat": 100
+              },
+              {
+                "word": "午餐肉调味粉",
+                "heat": 100
+              },
+              {
+                "word": "午餐肉模具",
+                "heat": 100
+              },
+              {
+                "word": "午餐肉调料",
+                "heat": 100
+              },
+              {
+                "word": "午餐肉低脂减肥",
+                "heat": 100
+              },
+              {
+                "word": "午餐肉三明治专用",
+                "heat": 100
+              },
+              {
+                "word": "午餐肉商用",
+                "heat": 100
+              }
+            ]
+          }
+        },
         {
           "id": "0b87fa2b-574d-4db7-a8dd-82606603694c",
           "category": "海底捞精酿啤酒",
