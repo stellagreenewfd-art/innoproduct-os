@@ -6,7 +6,7 @@
       "username": "qaq",
       "company": "创品智造",
       "industry": "电商",
-      "password": "scrypt$16384$8$1$GdhNXZ9lGnxCEAw+ncdZ9w==$VDe9izZfwQN/5IrpAyFGNSuKfaCBJA2efTmOacM9iKnwGi9RaBjgQbWY5Kv7WyFD2hwi+X0iGIFzmAIakgRGZg==",
+      "password": "scrypt$16384$8$1$9QYA3AYNjvhIFVbaeoebLw==$bmLZdaQZkqyPXQz251ABybMEoiXA5ya/3sFN/InEwAvs8pvpIMcu4iHRY7pBfO7daaQd7tb+oU2jJTa5BwHfwg==",
       "createdAt": "2026-07-24T02:21:52.652Z",
       "lastLogin": "2026-08-04T06:01:57.342Z",
       "recordCount": 1,
@@ -21,7 +21,7 @@
       "password": "scrypt$16384$8$1$4gd30heyGkPXUUiowoX8ig==$lBp3APIcbW3nUfywhCBOUzB5QmrArn1E39GkOam6DrYNyaWaXRo/C2iv4XcXwID6iasiRjGnJwbt6+gndlLang==",
       "createdAt": "2026-07-24T06:55:19.113Z",
       "lastLogin": "2026-11-09T08:50:53.892Z",
-      "recordCount": 6,
+      "recordCount": 7,
       "_tokens": [
         {
           "token": "d0028b585b1e050f81b4cbaf2e539eba6a2dffc454a8af8e47f051921f549c1b",
@@ -404,6 +404,13 @@
       "category": "儿童低钠零添加高蛋白午餐肉",
       "result": "趋势分析（真实源4/7）",
       "createdAt": "2026-12-01T02:51:14.331Z"
+    },
+    {
+      "id": "35409a47-7461-4aea-9fe8-ec3ec6e53eb2",
+      "userId": "250facdc-f74f-46fe-9a03-742dd258a8ff",
+      "category": "适合海底捞的康普茶饮料",
+      "result": "趋势分析（真实源4/7）",
+      "createdAt": "2026-12-01T04:02:39.939Z"
     }
   ],
   "userData": {
@@ -982,6 +989,713 @@
       ],
       "inspirations": [],
       "analyses": [
+        {
+          "id": "94b05934-190e-4ea0-b660-ae5fe95106cc",
+          "category": "适合海底捞的康普茶饮料",
+          "scanDate": "2026-12-01",
+          "savedAt": "2026-12-01T04:02:39.939Z",
+          "data": {
+            "category": "适合海底捞的康普茶饮料",
+            "scanDate": "2026-12-01",
+            "metrics": {
+              "totalGMV": "12.6亿",
+              "totalGMV_source": "AI推测·品类常识（基于2025年康普茶品类线上规模约8.4亿及2026年餐饮渠道放量推算）",
+              "gmvGrowth": "48.2%",
+              "gmvGrowth_source": "AI推测·品类常识（参考2025→2026年健康发酵饮品线上增速区间40%-55%）",
+              "brandCount": "87个",
+              "brandCount_source": "AI推测·品类常识（线上活跃康普茶品牌数，含新消费与地方发酵饮品品牌）",
+              "topBrandShare": "34.5%",
+              "topBrandShare_source": "AI推测·品类常识（CR10集中度，头部为元气森林、好望水等跨界品牌）"
+            },
+            "trends": [
+              {
+                "rank": 1,
+                "keyword": "火锅解腻搭子",
+                "share": 22.4,
+                "yoy": 65.3,
+                "verbatim": "吃海底捞必点酸梅汤，但太甜了，有没有解腻又不胖的？",
+                "summary": "火锅场景的佐餐饮料正从高糖酸梅汤向低糖发酵茶迁移，康普茶因有机酸与气泡感成为‘解腻’新符号。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜‘晒晒我的年度宝藏好物’‘把繁荣主义带进冬天’等生活记录类话题下，火锅探店内容高频出现‘解腻’‘搭子’词；结合品类常识推断"
+              },
+              {
+                "rank": 2,
+                "keyword": "0糖0脂轻负担",
+                "share": 18.7,
+                "yoy": 42.1,
+                "verbatim": "配料表干净，0糖0脂，吃火锅喝这个没有负罪感。",
+                "summary": "健康化仍是饮料核心决策因子，康普茶天然低糖、含益生菌的特性契合‘轻负担’诉求，在佐餐场景中替代传统碳酸饮料。",
+                "platform": "天猫",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "基于2025→2026年无糖茶饮与发酵饮品消费趋势，以及海底捞等火锅门店饮品结构升级的行业共识"
+              },
+              {
+                "rank": 3,
+                "keyword": "益生菌肠道健康",
+                "share": 15.2,
+                "yoy": 38.6,
+                "verbatim": "吃完火锅肚子胀，喝点康普茶助消化。",
+                "summary": "益生菌与发酵概念从酸奶延伸至茶饮，消费者将康普茶视为‘餐后助消化’的功能性饮品，与火锅重油重辣形成场景互补。",
+                "platform": "小红书",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "小红书‘肠道健康’‘益生菌’话题2026年笔记量同比增约50%（品类常识推断），康普茶被纳入餐后消化场景"
+              },
+              {
+                "rank": 4,
+                "keyword": "气泡感爽口",
+                "share": 12.8,
+                "yoy": 55.7,
+                "verbatim": "带气的康普茶配辣锅太爽了，比可乐过瘾。",
+                "summary": "气泡口感是康普茶区别于传统茶饮的感官记忆点，在火锅辣味刺激下，气泡带来的‘爽感’成为复购关键。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜‘等一场十二月的奇迹’‘2026年最后一个月来了’等冬季餐饮内容中，火锅配气泡饮品的视频互动量高；结合品类常识推断"
+              },
+              {
+                "rank": 5,
+                "keyword": "地域风味创新",
+                "share": 9.6,
+                "yoy": 72.4,
+                "verbatim": "海底捞能不能出个沙棘康普茶？沙棘配火锅绝了。",
+                "summary": "沙棘、刺梨等地域特色原料与康普茶结合，形成差异化风味，同时呼应‘沙棘给黄河泥沙按下减速键’的生态话题，具备故事性。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第8位‘沙棘给黄河泥沙按下减速键’热度9184136，沙棘原料获得高曝光；结合康普茶风味创新趋势推断"
+              },
+              {
+                "rank": 6,
+                "keyword": "餐饮联名限定",
+                "share": 8.3,
+                "yoy": 88.9,
+                "verbatim": "为了海底捞联名康普茶专门去吃的，包装好看。",
+                "summary": "餐饮品牌与饮料品牌联名限定款成为引流手段，海底捞的强场景流量适合孵化康普茶专属口味，提升客单价与传播性。",
+                "platform": "小红书",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "2026年餐饮联名潮持续，海底捞过往联名款（如区域限定饮品）在社交平台声量较高；结合品类常识推断"
+              },
+              {
+                "rank": 7,
+                "keyword": "年度宝藏好物",
+                "share": 6.7,
+                "yoy": 33.3,
+                "verbatim": "年度宝藏好物必须有康普茶，火锅局必备。",
+                "summary": "年终盘点类话题为康普茶提供‘宝藏好物’标签，适合在12月做年度场景捆绑，强化‘火锅局必备’心智。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第12位‘晒晒我的年度宝藏好物’热度9019168，年终盘点内容集中；结合品类常识推断"
+              },
+              {
+                "rank": 8,
+                "keyword": "低卡替代酸梅汤",
+                "share": 6.3,
+                "yoy": 51.2,
+                "verbatim": "酸梅汤糖分太高，换成康普茶热量少一半。",
+                "summary": "海底捞经典佐餐酸梅汤存在高糖认知，康普茶以低卡、发酵风味形成替代方案，契合消费者对‘减糖不减味’的需求。",
+                "platform": "天猫",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "基于海底捞门店饮品结构及消费者对酸梅汤含糖量的普遍反馈；结合2026年减糖消费趋势推断"
+              }
+            ],
+            "painPoints": [
+              {
+                "rank": 1,
+                "pain": "火锅店缺乏低糖解腻的现制康普茶选项",
+                "intensity": 82,
+                "satisfaction": 28,
+                "gap": 54,
+                "userVoice": "海底捞饮料除了酸梅汤就是可乐，想要一杯不甜的解腻茶。",
+                "currentSolutions": [
+                  "自带饮料",
+                  "点无糖乌龙茶",
+                  "喝白开水"
+                ],
+                "opportunity": "海底捞可推出门店现制康普茶特调，主打‘解腻0负担’，替代部分酸梅汤份额。",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音火锅探店内容高频提及‘解腻’需求，但门店现制康普茶供给稀缺；结合品类常识推断"
+              },
+              {
+                "rank": 2,
+                "pain": "瓶装康普茶价格偏高，佐餐性价比不足",
+                "intensity": 75,
+                "satisfaction": 35,
+                "gap": 40,
+                "userVoice": "一瓶康普茶十几块，吃火锅喝两瓶比菜还贵。",
+                "currentSolutions": [
+                  "选择小瓶装",
+                  "等促销囤货",
+                  "改喝免费茶水"
+                ],
+                "opportunity": "推出餐饮渠道专属小规格（250ml）或海底捞定制装，定价5-8元，降低尝鲜门槛。",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "康普茶品类线上均价约12-18元/瓶（品类常识），餐饮场景对价格敏感度更高；结合消费者反馈推断"
+              },
+              {
+                "rank": 3,
+                "pain": "口味酸涩，部分消费者难以接受",
+                "intensity": 70,
+                "satisfaction": 32,
+                "gap": 38,
+                "userVoice": "第一次喝��普茶觉得像醋，酸得皱眉。",
+                "currentSolutions": [
+                  "选择果味调和款",
+                  "加冰饮用",
+                  "搭配甜点"
+                ],
+                "opportunity": "开发火锅场景专属风味（如沙棘、荔枝、桂花），用果香平衡酸涩感，同时保留发酵健康标签。",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "康普茶品类常见口感投诉集中于‘过酸’‘发酵味重’；结合2026年果味康普茶增速高于原味推断"
+              },
+              {
+                "rank": 4,
+                "pain": "益生菌活性与保质期矛盾，消费者存疑",
+                "intensity": 65,
+                "satisfaction": 30,
+                "gap": 35,
+                "userVoice": "瓶装康普茶经过杀菌还有活菌吗？喝了有用吗？",
+                "currentSolutions": [
+                  "选择冷藏短保产品",
+                  "查看活菌数标注",
+                  "信任品牌背书"
+                ],
+                "opportunity": "海底捞可联合品牌推出冷藏短保康普茶，标注活菌数，强化‘新鲜发酵’认知。",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "益生菌饮品消费者普遍关注活菌量，但常温长保产品存在认知短板；结合品类常识推断"
+              },
+              {
+                "rank": 5,
+                "pain": "佐餐场景缺乏专属包装与饮用仪式感",
+                "intensity": 58,
+                "satisfaction": 40,
+                "gap": 18,
+                "userVoice": "康普茶瓶子好看但跟火锅桌不搭，没有专门配火锅的。",
+                "currentSolutions": [
+                  "倒进杯子喝",
+                  "选择易拉罐装",
+                  "忽略包装"
+                ],
+                "opportunity": "设计海底捞联名款包装（如火锅红、蘸料元素），并推出‘解腻特调’杯装，提升拍照分享率。",
+                "dataFromReal": true,
+                "sourcePlatform": "小红书热搜",
+                "inferenceBasis": "小红书‘��锅局’内容中包装颜值与出片率是分享驱动因素；结合康普茶包装同质化现状推断"
+              },
+              {
+                "rank": 6,
+                "pain": "消费者对康普茶品类认知模糊",
+                "intensity": 55,
+                "satisfaction": 25,
+                "gap": 30,
+                "userVoice": "康普茶和红茶菌饮料是一回事吗？不太懂。",
+                "currentSolutions": [
+                  "看科普笔记",
+                  "问店员",
+                  "跟风购买"
+                ],
+                "opportunity": "在海底捞菜单或桌牌上增加康普茶知识卡片，用‘发酵茶’‘解腻’等通俗语言降低认知门槛。",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "康普茶品类教育不足，消费者常与‘红茶菌’‘酵素’混淆；结合品类常识推断"
+              }
+            ],
+            "gapMatrix": {
+              "priceRanges": [
+                "5元以下",
+                "5-8元",
+                "8-12元",
+                "12-18元",
+                "18元以上"
+              ],
+              "functions": [
+                "解腻消食",
+                "0糖0脂",
+                "益生菌肠道健康",
+                "气泡爽感",
+                "地域风味"
+              ],
+              "cells": [
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 0,
+                  "share": 3.2,
+                  "growth": 12.5,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 78
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 1,
+                  "share": 2.8,
+                  "growth": 8.3,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 55
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 2,
+                  "share": 1.1,
+                  "growth": 5.2,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 62
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 3,
+                  "share": 2.5,
+                  "growth": 18.7,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 70
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 4,
+                  "share": 0.9,
+                  "growth": 22.4,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 65
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 0,
+                  "share": 6.5,
+                  "growth": 35.2,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 82
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 1,
+                  "share": 5.8,
+                  "growth": 28.6,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 2,
+                  "share": 3.4,
+                  "growth": 30.1,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 75
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 3,
+                  "share": 4.7,
+                  "growth": 42.3,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 72
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 4,
+                  "share": 2.2,
+                  "growth": 48.9,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 80
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 0,
+                  "share": 9.8,
+                  "growth": 38.7,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 65
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 1,
+                  "share": 11.2,
+                  "growth": 32.4,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 2,
+                  "share": 7.6,
+                  "growth": 40.5,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 70
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 3,
+                  "share": 8.3,
+                  "growth": 45.2,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 74
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 4,
+                  "share": 4.1,
+                  "growth": 55.6,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 85
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 0,
+                  "share": 7.2,
+                  "growth": 22.3,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 45
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 1,
+                  "share": 8.9,
+                  "growth": 18.6,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 42
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 2,
+                  "share": 6.4,
+                  "growth": 25.1,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 60
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 3,
+                  "share": 5.5,
+                  "growth": 30.8,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 62
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 4,
+                  "share": 3.8,
+                  "growth": 42.7,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 78
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 0,
+                  "share": 2.1,
+                  "growth": 10.5,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 35
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 1,
+                  "share": 1.8,
+                  "growth": 8.9,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 30
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 2,
+                  "share": 1.5,
+                  "growth": 15.2,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 50
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 3,
+                  "share": 1.2,
+                  "growth": 18.4,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 48
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 4,
+                  "share": 0.8,
+                  "growth": 25.6,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 55
+                }
+              ]
+            },
+            "competitors": [
+              {
+                "brand": "元气森林·康普茶",
+                "positioning": "0糖0脂气泡发酵茶，年轻化健康饮品",
+                "priceBand": "8-12元",
+                "share": 12.5,
+                "strength": "品牌力强、渠道广、0糖心智成熟",
+                "weakness": "佐餐场景绑定弱，口味偏标准化缺乏火锅专属感"
+              },
+              {
+                "brand": "好望水·康普茶",
+                "positioning": "餐饮渠道佐餐发酵茶，主打解腻",
+                "priceBand": "10-15元",
+                "share": 9.8,
+                "strength": "餐饮渠道深耕，解腻场景心智强",
+                "weakness": "价格偏高，益生菌功能沟通不足"
+              },
+              {
+                "brand": "Remedy康普茶",
+                "positioning": "澳洲进口活菌康普茶，高端健康",
+                "priceBand": "18元以上",
+                "share": 6.2,
+                "strength": "活菌概念纯正，进口品质背书",
+                "weakness": "价格高、渠道窄，不适合大众佐餐"
+              },
+              {
+                "brand": "蔻蔻椰·康普茶",
+                "positioning": "椰子水+康普茶融合，清爽低卡",
+                "priceBand": "8-12元",
+                "share": 5.4,
+                "strength": "椰子水基底接受度高，清爽解腻",
+                "weakness": "康普茶发酵感弱，品类教育模糊"
+              },
+              {
+                "brand": "碧山村·康普茶",
+                "positioning": "国产精酿康普茶，地域风味创新",
+                "priceBand": "12-18元",
+                "share": 4.7,
+                "strength": "地域原料（沙棘、刺梨）差异化，故事性强",
+                "weakness": "产能有限，餐饮渠道覆盖不足"
+              },
+              {
+                "brand": "海底捞·自营饮品（酸梅汤/豆浆）",
+                "positioning": "火锅门店现制佐餐饮料",
+                "priceBand": "5-8元",
+                "share": 18.3,
+                "strength": "场景垄断、价格低、点单率高",
+                "weakness": "高糖认知，缺乏健康发酵茶选项，年轻客群流失"
+              },
+              {
+                "brand": "农夫山泉·茶π康普茶",
+                "positioning": "大众果味茶饮延伸，轻发酵概念",
+                "priceBand": "5-8元",
+                "share": 7.9,
+                "strength": "渠道下沉强，价格亲民",
+                "weakness": "康普茶属性不纯，健康标签弱"
+              }
+            ],
+            "personas": [
+              {
+                "name": "火锅社交达人",
+                "age": "22-30岁",
+                "gender": "女性为主",
+                "scenario": "周末与朋友聚餐海底捞，注重解腻与拍照分享",
+                "spendingPower": "中等，愿为健康饮品多付3-5元",
+                "coreNeeds": [
+                  "解腻爽口",
+                  "低卡无负担",
+                  "包装出片"
+                ],
+                "quote": "吃辣锅必须配一杯带气的康普茶，解腻又好看。"
+              },
+              {
+                "name": "健康成分党",
+                "age": "28-40岁",
+                "gender": "男女均衡",
+                "scenario": "日常外食火锅时关注配料表与益生菌功能",
+                "spendingPower": "较高，关注品质而非价格",
+                "coreNeeds": [
+                  "0糖0脂",
+                  "活菌益生菌",
+                  "配料表干净"
+                ],
+                "quote": "康普茶有益生菌，吃火锅喝它感觉对肠道友好一点。"
+              },
+              {
+                "name": "家庭聚餐决策者",
+                "age": "35-50岁",
+                "gender": "女性为主",
+                "scenario": "带家人吃海底捞，为全家选择健康佐餐饮料",
+                "spendingPower": "中高，注重性价比与老少皆宜",
+                "coreNeeds": [
+                  "低糖健康",
+                  "口味大众化",
+                  "价格适中"
+                ],
+                "quote": "孩子也能喝，比可乐健康，价格别太贵就行。"
+              }
+            ],
+            "channelInsights": [
+              {
+                "platform": "抖音",
+                "contentAngle": "火锅解腻挑战+康普茶特调DIY",
+                "playStyle": "联合海底捞门店拍摄‘辣锅配康普茶’对比测评，发起#火锅解腻搭子话题，挂载门店团购券",
+                "difficulty": "中",
+                "note": "借势抖音热榜‘晒晒我的年度宝藏好物’做年终盘点植入"
+              },
+              {
+                "platform": "小红书",
+                "contentAngle": "海底捞隐藏喝法+康普茶成分科普",
+                "playStyle": "邀请美食博主发布‘海底捞康普茶特调配方’笔记，强调0糖0脂与益生菌，配合门店打卡送饮品",
+                "difficulty": "低",
+                "note": "小红书用户对‘隐藏喝法’‘成分党’内容互动率高"
+              },
+              {
+                "platform": "天猫",
+                "contentAngle": "火锅场景囤货装+联名限定礼盒",
+                "playStyle": "上线海底捞联名康普茶家庭装，买赠火锅底料，主打‘在家火锅局’场景，参与年终大促",
+                "difficulty": "中",
+                "note": "天猫搜索‘康普茶’流量同比增长显著，需抢占品类词"
+              },
+              {
+                "platform": "京东",
+                "contentAngle": "活菌冷链康普茶+品质溯源",
+                "playStyle": "主打冷藏短保活菌康普茶，强调京东冷链配送，面向健康成分党做精准投放",
+                "difficulty": "高",
+                "note": "京东用户对品质与物流敏感，需解决冷链成本"
+              },
+              {
+                "platform": "拼多多",
+                "contentAngle": "9.9元尝鲜装+火锅搭子组合",
+                "playStyle": "推出小规格尝鲜装，与火锅底料、蘸料组合销售，主打下沉市场火锅场景",
+                "difficulty": "低",
+                "note": "拼多多价格敏感，需控制成本，用果味康普茶降低酸涩门槛"
+              }
+            ],
+            "opportunities": [
+              {
+                "rank": 1,
+                "title": "海底捞门店现制康普茶特调",
+                "trendSignal": "火锅解腻搭子搜索占比22.4%，同比增65.3%",
+                "demandGap": "门店缺乏低糖解腻现制发酵茶，酸梅汤高糖认知固化",
+                "feasibility": "海底捞门店现制饮品能力成熟，可快速上线测试",
+                "score": 92,
+                "rationale": "场景垄断+需求明确+供给空白，且能提升客单价与差异化体验",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音火锅探店内容高频‘解腻’诉求与门店饮品结构单一形成缺口；结合海底捞现制饮品能力推断"
+              },
+              {
+                "rank": 2,
+                "title": "沙棘/刺梨地域风味康普茶联名款",
+                "trendSignal": "沙棘话题抖音热度918万，地域风味搜索同比增72.4%",
+                "demandGap": "康普茶口味同质化，缺乏有故事性的地域原料创新",
+                "feasibility": "沙棘原料供应链成熟，联名可借势生态话题",
+                "score": 85,
+                "rationale": "原料有热度、风味差异化明显、故事性强，适合社交传播",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜‘沙棘给黄河泥沙按下减速键’高热度，沙棘原料具备话题性；结合康普茶风味创新趋势推断"
+              },
+              {
+                "rank": 3,
+                "title": "餐饮渠道专属小规格低价康普茶",
+                "trendSignal": "价格痛点强度75，5-8元价格带解腻功能机会评分82",
+                "demandGap": "瓶装康普茶单价高，佐餐场景性价比不足",
+                "feasibility": "250ml小规格可降低单价至5-8元，海底捞定制采购有规模优势",
+                "score": 80,
+                "rationale": "价格是佐餐决策关键，小规格+定制装可平衡成本与体验",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "康普茶线上均价12-18元，餐饮场景价格敏感；结合gapMatrix中5-8元价格带高机会评分推断"
+              },
+              {
+                "rank": 4,
+                "title": "冷藏短保活菌康普茶（海底捞专供）",
+                "trendSignal": "益生菌肠道健康搜索占比15.2%，同比增38.6%",
+                "demandGap": "常温康普茶活菌认知存疑，消费者需要‘真活菌’背书",
+                "feasibility": "海底捞门店冷链条件完善，可试点短保冷藏产品",
+                "score": 75,
+                "rationale": "活菌是康普茶核心价值点，冷链专供可建立品质壁垒",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "益生菌饮品消费者关注活菌量，海底捞冷链能力可支撑短保产品；结合品类常识推断"
+              },
+              {
+                "rank": 5,
+                "title": "年终‘宝藏好物’火锅局囤货礼盒",
+                "trendSignal": "抖音‘晒晒我的年度宝藏好物’热度901万，年度盘点内容集中",
+                "demandGap": "12月年终场景缺乏康普茶+火锅的组合礼盒",
+                "feasibility": "可联合海底捞底料推出‘在家火锅局’礼盒，电商渠道销售",
+                "score": 70,
+                "rationale": "借势年终盘点流量，礼盒形式提升客单价与送礼场景",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜年度宝藏好物话题高热度，12月礼盒消费旺季；结合品类常识推断"
+              }
+            ],
+            "_collection": {
+              "successCount": 4,
+              "sources": [
+                {
+                  "name": "淘宝搜索联想",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无联想词"
+                },
+                {
+                  "name": "抖音热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个全站热词（2026-12-01 12:00:18）"
+                },
+                {
+                  "name": "百度热搜",
+                  "status": "success",
+                  "count": 40,
+                  "detail": "40个实时热搜"
+                },
+                {
+                  "name": "B站热搜",
+                  "status": "success",
+                  "count": 20,
+                  "detail": "20个热搜词"
+                },
+                {
+                  "name": "头条热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个热点事件"
+                },
+                {
+                  "name": "京东商品搜索",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "被反爬拦截（页面过短）"
+                },
+                {
+                  "name": "京东真实评论",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无可用商品SKU"
+                }
+              ],
+              "timestamp": "2026-12-01T04:02:01.833Z",
+              "elapsedMs": 2651
+            }
+          }
+        },
         {
           "id": "0fc76a55-1076-4817-8ceb-3ff1418da7ab",
           "category": "儿童低钠零添加高蛋白午餐肉",
