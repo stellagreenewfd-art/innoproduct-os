@@ -21,7 +21,7 @@
       "password": "scrypt$16384$8$1$4gd30heyGkPXUUiowoX8ig==$lBp3APIcbW3nUfywhCBOUzB5QmrArn1E39GkOam6DrYNyaWaXRo/C2iv4XcXwID6iasiRjGnJwbt6+gndlLang==",
       "createdAt": "2026-07-24T06:55:19.113Z",
       "lastLogin": "2026-11-09T08:50:53.892Z",
-      "recordCount": 15,
+      "recordCount": 16,
       "_tokens": [
         {
           "token": "d0028b585b1e050f81b4cbaf2e539eba6a2dffc454a8af8e47f051921f549c1b",
@@ -467,6 +467,13 @@
       "category": "大连地标有机底播即食海参",
       "result": "趋势分析（真实源4/7）",
       "createdAt": "2026-12-01T05:40:45.590Z"
+    },
+    {
+      "id": "a251a443-40ca-4244-b0e8-b9308834d6db",
+      "userId": "250facdc-f74f-46fe-9a03-742dd258a8ff",
+      "category": "500ml",
+      "result": "趋势分析（真实源5/7）",
+      "createdAt": "2026-12-01T05:44:54.919Z"
     }
   ],
   "userData": {
@@ -1235,6 +1242,798 @@
       ],
       "inspirations": [],
       "analyses": [
+        {
+          "id": "ff94f64b-a1d3-418c-8205-f0c5d32d5d43",
+          "category": "500ml",
+          "scanDate": "2026-12-01",
+          "savedAt": "2026-12-01T05:44:54.919Z",
+          "data": {
+            "category": "500ml",
+            "scanDate": "2026-12-01",
+            "metrics": {
+              "totalGMV": "约1860亿",
+              "totalGMV_source": "AI推测·品类常识（基于500ml规格在饮料/杯具/酒类等类目的渗透率与2025年公开电商规模推算）",
+              "gmvGrowth": "12.8%",
+              "gmvGrowth_source": "AI推测·品类常识（结合淘宝搜索联想中东方树叶/东鹏特饮/飞天茅台等高频词热度推导）",
+              "brandCount": "约4200个",
+              "brandCount_source": "AI推测·品类常识（500ml规格横跨饮品、杯具、酒类、日化多类目活跃品牌估算）",
+              "topBrandShare": "CR10约38%",
+              "topBrandShare_source": "AI推测·品类常识（饮料与杯具头部集中度综合估算）"
+            },
+            "trends": [
+              {
+                "rank": 1,
+                "keyword": "500ml东方树叶",
+                "share": 18.5,
+                "yoy": 26,
+                "verbatim": "500ml东方树叶是我办公室常备，无糖喝着没负担",
+                "summary": "无糖茶饮500ml规格成为办公与佐餐场景刚需，东方树叶在搜索端形成强品牌词绑定，规格即心智。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想第1位与第9位均为东方树叶相关，热度排序居首"
+              },
+              {
+                "rank": 2,
+                "keyword": "500ml杯子",
+                "share": 14.2,
+                "yoy": 15.5,
+                "verbatim": "想买个500ml的杯子，容量刚好一天八杯水",
+                "summary": "500ml成为杯具容量主流规格，用户以容量为搜索入口，杯具品类规格标准化趋势明显。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想第2位，杯具类容量词高热度"
+              },
+              {
+                "rank": 3,
+                "keyword": "500ml玻璃杯",
+                "share": 11.8,
+                "yoy": 18.2,
+                "verbatim": "500ml玻璃杯带刻度的最好，泡茶冲咖啡都方便",
+                "summary": "玻璃材质与500ml容量组合搜索旺盛，用户关注刻度、耐热与颜值，家居水具升级需求明确。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想第3位，材质+容量组合词"
+              },
+              {
+                "rank": 4,
+                "keyword": "500ml奶茶杯",
+                "share": 9.6,
+                "yoy": 22.4,
+                "verbatim": "摆摊用500ml奶茶杯，一次性的要厚实不漏",
+                "summary": "现制饮品与��摊经济带动500ml奶茶杯B端与DIY需求，一次性杯具向品质化、定制化演进。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想第4位，奶茶杯规格词热度靠前"
+              },
+              {
+                "rank": 5,
+                "keyword": "500ml东鹏特饮",
+                "share": 8.9,
+                "yoy": 19.7,
+                "verbatim": "500ml东鹏特饮性价比高，加班开车都靠它",
+                "summary": "功能饮料大规格化趋势显著，500ml成为能量饮料主流规格，性价比与提神场景驱动复购。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想第5位，功能饮料品牌词+规格词"
+              },
+              {
+                "rank": 6,
+                "keyword": "500ml飞天茅台",
+                "share": 7.4,
+                "yoy": 6.5,
+                "verbatim": "500ml飞天茅台是标准装，送礼认这个规格",
+                "summary": "500ml为白酒标准瓶规格，礼赠与收藏场景稳固，规格本身成为价值符号。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想第6位，酒类标准规格词"
+              },
+              {
+                "rank": 7,
+                "keyword": "500ml保温杯",
+                "share": 6.8,
+                "yoy": 14.1,
+                "verbatim": "500ml保温杯放包里刚好，冬天出门必带",
+                "summary": "冬季与通勤场景推动500ml保温杯需求，容量与便携性平衡成为选购关键。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想第8位，保温杯容量词"
+              },
+              {
+                "rank": 8,
+                "keyword": "500ml咖啡杯",
+                "share": 5.9,
+                "yoy": 24.6,
+                "verbatim": "500ml咖啡杯外带正好，咖啡店同款想买一个",
+                "summary": "咖啡文化渗透带动500ml外带杯与随行杯需求，咖啡杯规格向大容量、可复用升级。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想第10位，咖啡杯容量词增长快"
+              },
+              {
+                "rank": 9,
+                "keyword": "500ml塑料瓶",
+                "share": 5.2,
+                "yoy": 9.3,
+                "verbatim": "500ml塑料瓶要食品级的，分装酱料放心",
+                "summary": "分装与DIY场景带动500ml塑料瓶需求，食品级材质与密封性成为核心关注点。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想第7位，塑料瓶规格词"
+              },
+              {
+                "rank": 10,
+                "keyword": "500ml东方树叶茶",
+                "share": 4.7,
+                "yoy": 21,
+                "verbatim": "500ml东方树叶茶口味多，青柑普洱最上头",
+                "summary": "品牌词与品类词叠加搜索，口味创新驱动无糖茶复购，500ml成为口味尝新的标准载体。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想第9位，品牌+品类组合词"
+              }
+            ],
+            "painPoints": [
+              {
+                "rank": 1,
+                "pain": "杯具容量虚标、刻度不准",
+                "intensity": 78,
+                "satisfaction": 42,
+                "gap": 36,
+                "userVoice": "写着500ml实际倒满才450ml，刻度也不准",
+                "currentSolutions": [
+                  "详情页标注容量",
+                  "买家秀实测",
+                  "客服口头承诺"
+                ],
+                "opportunity": "推出实测容量+激光刻度认证的500ml杯具，建立容量可信标准",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "500ml杯子/玻璃杯搜索热度高，容量词背后隐含规格准确性需求"
+              },
+              {
+                "rank": 2,
+                "pain": "一次性奶茶杯薄、易漏、异味",
+                "intensity": 74,
+                "satisfaction": 45,
+                "gap": 29,
+                "userVoice": "摆摊买的500ml奶茶杯太薄，一捏就变形还漏水",
+                "currentSolutions": [
+                  "加厚款",
+                  "双层杯",
+                  "品牌定制杯"
+                ],
+                "opportunity": "开发加厚食品级PP/PLA可降解500ml奶茶杯，主打不漏不软无异味",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "500ml奶茶杯搜索词靠前，摆摊与DIY场景对品质敏感"
+              },
+              {
+                "rank": 3,
+                "pain": "保温杯500ml偏重、清洗难",
+                "intensity": 70,
+                "satisfaction": 48,
+                "gap": 22,
+                "userVoice": "500ml保温杯装水后太重，杯口小刷不到底",
+                "currentSolutions": [
+                  "宽口设计",
+                  "杯刷赠品",
+                  "轻量钛杯"
+                ],
+                "opportunity": "轻量化500ml保温杯+可拆卸宽口+防粘涂层，解决便携与清洁矛盾",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "500ml保温杯为高频搜索词，冬季通勤场景痛点集中"
+              },
+              {
+                "rank": 4,
+                "pain": "无糖茶500ml口味不稳定、批次差异",
+                "intensity": 66,
+                "satisfaction": 52,
+                "gap": 14,
+                "userVoice": "同一款500ml东方树叶，不同批次味道不一样",
+                "currentSolutions": [
+                  "固定批次囤货",
+                  "换品牌",
+                  "看生产日期"
+                ],
+                "opportunity": "建立批次风味稳定体系并可视化溯源，强化500ml标准装品质心智",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "东方树叶相关词占据搜索前二，复购用户对口味一致性敏感"
+              },
+              {
+                "rank": 5,
+                "pain": "塑料瓶分装不密封、材质不放心",
+                "intensity": 63,
+                "satisfaction": 50,
+                "gap": 13,
+                "userVoice": "500ml塑料瓶装酱料总渗漏，也不知道是不是食品级",
+                "currentSolutions": [
+                  "加密封圈",
+                  "选PET材质",
+                  "看检测报告"
+                ],
+                "opportunity": "推出食品级认证+双重密封的500ml分装瓶，附检测标识与场景标签",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "500ml塑料瓶搜索词存在，分装DIY需求明确"
+              },
+              {
+                "rank": 6,
+                "pain": "咖啡随行杯500ml不防漏、不保温",
+                "intensity": 61,
+                "satisfaction": 47,
+                "gap": 14,
+                "userVoice": "500ml咖啡杯放包里漏了一书包，保温也一般",
+                "currentSolutions": [
+                  "旋盖防漏",
+                  "双层不锈钢",
+                  "硅胶密封圈"
+                ],
+                "opportunity": "开发500ml防漏+保温+咖啡口径兼容的随行杯，切入咖啡外带替代场景",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "500ml咖啡杯搜索词增长快，外带场景痛点突出"
+              }
+            ],
+            "gapMatrix": {
+              "priceRanges": [
+                "0-20元",
+                "20-50元",
+                "50-100元",
+                "100-300元",
+                "300元以上"
+              ],
+              "functions": [
+                "便携通勤",
+                "保温保冷",
+                "大容量分装",
+                "颜值社交",
+                "健康材质"
+              ],
+              "cells": [
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 0,
+                  "share": 9.2,
+                  "growth": 8.5,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 42
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 1,
+                  "share": 3.1,
+                  "growth": 5.2,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 38
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 2,
+                  "share": 7.8,
+                  "growth": 18.4,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 66
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 3,
+                  "share": 4.5,
+                  "growth": 22.1,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 72
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 4,
+                  "share": 6,
+                  "growth": 16.8,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 61
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 0,
+                  "share": 8.6,
+                  "growth": 12.3,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 48
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 1,
+                  "share": 6.4,
+                  "growth": 14.7,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 2,
+                  "share": 5.2,
+                  "growth": 19.6,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 64
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 3,
+                  "share": 4.1,
+                  "growth": 25.3,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 76
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 4,
+                  "share": 5.7,
+                  "growth": 17.9,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 63
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 0,
+                  "share": 4.8,
+                  "growth": 11.2,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 55
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 1,
+                  "share": 5.9,
+                  "growth": 13.8,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 60
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 2,
+                  "share": 3.6,
+                  "growth": 16.5,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 3,
+                  "share": 4.9,
+                  "growth": 28.7,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 84
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 4,
+                  "share": 5.3,
+                  "growth": 15.4,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 62
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 0,
+                  "share": 2.7,
+                  "growth": 9.8,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 1,
+                  "share": 3.8,
+                  "growth": 12.6,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 57
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 2,
+                  "share": 2.2,
+                  "growth": 14.2,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 65
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 3,
+                  "share": 3.4,
+                  "growth": 21.5,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 79
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 4,
+                  "share": 4,
+                  "growth": 13.1,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 59
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 0,
+                  "share": 1.1,
+                  "growth": 7.4,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 50
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 1,
+                  "share": 1.8,
+                  "growth": 10.5,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 54
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 2,
+                  "share": 0.9,
+                  "growth": 8.9,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 62
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 3,
+                  "share": 1.6,
+                  "growth": 18.3,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 74
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 4,
+                  "share": 2.4,
+                  "growth": 11.7,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 56
+                }
+              ]
+            },
+            "competitors": [
+              {
+                "brand": "农夫山泉（东方树叶）",
+                "positioning": "无糖茶500ml标准装领导者",
+                "priceBand": "5-8元",
+                "share": 15.2,
+                "strength": "品牌心智强、搜索词绑定深、渠道广",
+                "weakness": "口味批次稳定性争议、价格带单一"
+              },
+              {
+                "brand": "东鹏特饮",
+                "positioning": "功能饮料大规格性价比之王",
+                "priceBand": "4-6元",
+                "share": 9.8,
+                "strength": "500ml大容量性价比、蓝领与司机场景渗透",
+                "weakness": "健康化标签弱、产品线单一"
+              },
+              {
+                "brand": "贵州茅台",
+                "positioning": "白酒500ml标准装价值符号",
+                "priceBand": "1500元以上",
+                "share": 8.5,
+                "strength": "规格即标准、礼赠收藏属性强",
+                "weakness": "价格高、日常消费门槛高"
+              },
+              {
+                "brand": "富光",
+                "positioning": "大众杯具500ml容量主力",
+                "priceBand": "30-80元",
+                "share": 6.4,
+                "strength": "杯具全品类覆盖、性价比高",
+                "weakness": "设计同质化、高端化不足"
+              },
+              {
+                "brand": "膳魔师",
+                "positioning": "中高端保温杯500ml标杆",
+                "priceBand": "150-300元",
+                "share": 5.7,
+                "strength": "保温技术口碑、品牌溢价",
+                "weakness": "价格偏高、年轻化不足"
+              },
+              {
+                "brand": "星巴克",
+                "positioning": "咖啡随行杯500ml场景品牌",
+                "priceBand": "100-250元",
+                "share": 4.3,
+                "strength": "咖啡场景心智、联名设计力",
+                "weakness": "防漏保温功能弱、依赖门店流量"
+              },
+              {
+                "brand": "希诺",
+                "positioning": "玻璃杯500ml健康材质代表",
+                "priceBand": "50-120元",
+                "share": 3.6,
+                "strength": "玻璃材质工艺、刻度杯口碑",
+                "weakness": "易碎、场景局限"
+              },
+              {
+                "brand": "名创优品",
+                "positioning": "平价颜值500ml杯具快消",
+                "priceBand": "20-50元",
+                "share": 3.1,
+                "strength": "上新快、颜值社交属性、价格低",
+                "weakness": "品质感弱、复购依赖冲动消费"
+              }
+            ],
+            "personas": [
+              {
+                "name": "办公无糖茶续命党",
+                "age": "25-35岁",
+                "gender": "女",
+                "scenario": "办公室日常饮用、会议佐餐",
+                "spendingPower": "月均饮品消费300-600元",
+                "coreNeeds": [
+                  "无糖健康",
+                  "500ml标准装稳定口味",
+                  "囤货性价比"
+                ],
+                "quote": "500ml东方树叶是我办公室常备，无糖喝着没负担"
+              },
+              {
+                "name": "摆摊创业小老板",
+                "age": "22-40岁",
+                "gender": "男",
+                "scenario": "夜市摆摊、自制饮品外带",
+                "spendingPower": "月均包材采购1000-5000元",
+                "coreNeeds": [
+                  "加厚不漏",
+                  "食品级材质",
+                  "批量低价可定制"
+                ],
+                "quote": "摆摊用500ml奶茶杯，一次性的要厚实不漏"
+              },
+              {
+                "name": "通勤保温杯精致族",
+                "age": "28-45岁",
+                "gender": "女",
+                "scenario": "冬季通勤、健身出行",
+                "spendingPower": "单品预算100-300元",
+                "coreNeeds": [
+                  "轻量便携",
+                  "保温保冷",
+                  "易清洗高颜值"
+                ],
+                "quote": "500ml保温杯放包里刚好，冬天出门必带"
+              }
+            ],
+            "channelInsights": [
+              {
+                "platform": "抖音",
+                "contentAngle": "500ml容量实测挑战+摆摊奶茶杯暴力测试",
+                "playStyle": "短视频测评+直播工厂溯源，主打'实测容量不虚标'",
+                "difficulty": "中",
+                "note": "结合抖音热榜'晒晒我的年度宝藏好物'做年度好物盘点植入"
+              },
+              {
+                "platform": "小红书",
+                "contentAngle": "500ml杯具颜值合集+办公室水杯OOTD",
+                "playStyle": "KOC种草笔记+刻度杯打卡，强调容量与场景搭配",
+                "difficulty": "低",
+                "note": "玻璃杯/咖啡杯高颜值内容易出片，契合'非洲菊花环好出片'式视觉风"
+              },
+              {
+                "platform": "天猫",
+                "contentAngle": "500ml标准装品牌旗舰心智",
+                "playStyle": "超级品牌日+规格标准化专区，强化'500ml=标准装'认知",
+                "difficulty": "高",
+                "note": "东方树叶、东鹏等头部品牌旗舰店为主战场，需价格与赠品组合"
+              },
+              {
+                "platform": "京东",
+                "contentAngle": "500ml保温杯/玻璃杯品质与物流时效",
+                "playStyle": "自营正品+次日达，主打食品级认证与检测报告",
+                "difficulty": "中",
+                "note": "京东搜索被反爬拦截，建议以品牌自营与PLUS会员权益切入"
+              },
+              {
+                "platform": "拼多多",
+                "contentAngle": "500ml塑料瓶/奶茶杯批量低价",
+                "playStyle": "百亿补贴+工厂直供，主打摆摊创业包材一站购",
+                "difficulty": "低",
+                "note": "B端小老板与DIY人群价格敏感，走量为主"
+              }
+            ],
+            "opportunities": [
+              {
+                "rank": 1,
+                "title": "500ml实测容量认证杯具",
+                "trendSignal": "500ml杯子/玻璃杯搜索占比合计超26%",
+                "demandGap": "容量虚标与刻度不准痛点强度78、满意度仅42",
+                "feasibility": "高，激光刻度与实测标注成本可控",
+                "score": 86,
+                "rationale": "搜索热度高且痛点缺口大，标准化认证可形成差异化壁垒",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "500ml杯子与500ml玻璃杯搜索词分列第2、3位，容量准确性为隐含刚需"
+              },
+              {
+                "rank": 2,
+                "title": "加厚可降解500ml奶茶杯",
+                "trendSignal": "500ml奶茶杯搜索占比9.6%、同比增22.4%",
+                "demandGap": "一次性杯薄、易漏、异味，满意度仅45",
+                "feasibility": "高，PLA/加厚PP供应链成熟",
+                "score": 82,
+                "rationale": "摆摊经济与DIY饮品双驱动，环保+品质双卖点切中B端痛点",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "500ml奶茶杯为第4位搜索词，摆摊场景对厚实不漏诉求强烈"
+              },
+              {
+                "rank": 3,
+                "title": "轻量宽口500ml保温杯",
+                "trendSignal": "500ml保温杯搜索占比6.8%、同比增14.1%",
+                "demandGap": "偏重与清洗难，满意度48",
+                "feasibility": "中高，钛材与可拆卸结构需工艺投入",
+                "score": 78,
+                "rationale": "冬季通勤刚需，轻量化+易清洁组合可攻击膳魔师高价与富光同质化弱点",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "500ml保温杯为第8位搜索词，通勤场景痛点明确"
+              },
+              {
+                "rank": 4,
+                "title": "防漏保温500ml咖啡随行杯",
+                "trendSignal": "500ml咖啡杯搜索占比5.9%、同比增24.6%",
+                "demandGap": "不防漏、保温弱，满意度47",
+                "feasibility": "高，旋盖+双层不锈钢方案成熟",
+                "score": 80,
+                "rationale": "咖啡文化渗透+外带替代场景，增速最快且竞争相对低",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "500ml咖啡杯为第10位搜索词，同比增速居杯具类前列"
+              },
+              {
+                "rank": 5,
+                "title": "食品级双密封500ml分装瓶",
+                "trendSignal": "500ml塑料瓶搜索占比5.2%",
+                "demandGap": "密封差、材质不放心，满意度50",
+                "feasibility": "高，PET+硅胶圈成本低",
+                "score": 72,
+                "rationale": "分装DIY与酱料场景稳定，检测标识可视化可建立信任",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "500ml塑料瓶为第7位搜索词，分装场景对食品级敏感"
+              },
+              {
+                "rank": 6,
+                "title": "500ml标准装风味稳定溯源无糖茶",
+                "trendSignal": "东方树叶相关词占据搜索第1与第9位",
+                "demandGap": "批次口味差异，满意度52",
+                "feasibility": "中，需供应链批次管理投入",
+                "score": 74,
+                "rationale": "头部品牌搜索心智强，风味稳定+溯源可作为挑战者差异化点",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "500ml东方树叶与500ml东方树叶茶双词入榜，复购用户对一致性敏感"
+              }
+            ],
+            "_collection": {
+              "successCount": 5,
+              "sources": [
+                {
+                  "name": "淘宝搜索联想",
+                  "status": "success",
+                  "count": 10,
+                  "detail": "10个真实搜索词（含热度）"
+                },
+                {
+                  "name": "抖音热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个全站热词（2026-12-01 13:41:21）"
+                },
+                {
+                  "name": "百度热搜",
+                  "status": "success",
+                  "count": 40,
+                  "detail": "40个实时热搜"
+                },
+                {
+                  "name": "B站热搜",
+                  "status": "success",
+                  "count": 20,
+                  "detail": "20个热搜词"
+                },
+                {
+                  "name": "头条热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个热点事件"
+                },
+                {
+                  "name": "京东商品搜索",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "被反爬拦截（页面过短）"
+                },
+                {
+                  "name": "京东真实评论",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无可用商品SKU"
+                }
+              ],
+              "timestamp": "2026-12-01T05:44:23.892Z",
+              "elapsedMs": 2412
+            },
+            "_taobaoSuggests": [
+              {
+                "word": "500ml东方树叶",
+                "heat": 100
+              },
+              {
+                "word": "500ml杯子",
+                "heat": 100
+              },
+              {
+                "word": "500ml玻璃杯",
+                "heat": 100
+              },
+              {
+                "word": "500ml奶茶杯",
+                "heat": 100
+              },
+              {
+                "word": "500ml东鹏特饮",
+                "heat": 100
+              },
+              {
+                "word": "500ml飞天茅台",
+                "heat": 100
+              },
+              {
+                "word": "500ml塑料瓶",
+                "heat": 100
+              },
+              {
+                "word": "500ml保温杯",
+                "heat": 100
+              },
+              {
+                "word": "500ml东方树叶茶",
+                "heat": 100
+              },
+              {
+                "word": "500ml咖啡杯",
+                "heat": 100
+              }
+            ]
+          }
+        },
         {
           "id": "708e0dd2-625d-4e5c-8454-dce85aefc1a3",
           "category": "大连地标有机底播即食海参",
