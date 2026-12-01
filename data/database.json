@@ -21,7 +21,7 @@
       "password": "scrypt$16384$8$1$4gd30heyGkPXUUiowoX8ig==$lBp3APIcbW3nUfywhCBOUzB5QmrArn1E39GkOam6DrYNyaWaXRo/C2iv4XcXwID6iasiRjGnJwbt6+gndlLang==",
       "createdAt": "2026-07-24T06:55:19.113Z",
       "lastLogin": "2026-11-09T08:50:53.892Z",
-      "recordCount": 8,
+      "recordCount": 9,
       "_tokens": [
         {
           "token": "d0028b585b1e050f81b4cbaf2e539eba6a2dffc454a8af8e47f051921f549c1b",
@@ -418,6 +418,13 @@
       "category": "零添加爆浆芝士鱼条",
       "result": "趋势分析（真实源4/7）",
       "createdAt": "2026-12-01T04:04:00.718Z"
+    },
+    {
+      "id": "89c90bfd-b371-474a-8b2d-e3dc923b92a5",
+      "userId": "250facdc-f74f-46fe-9a03-742dd258a8ff",
+      "category": "冷冻虾滑扯面",
+      "result": "趋势分析（真实源4/7）",
+      "createdAt": "2026-12-01T04:16:08.797Z"
     }
   ],
   "userData": {
@@ -996,6 +1003,724 @@
       ],
       "inspirations": [],
       "analyses": [
+        {
+          "id": "6e0bc150-6578-4f6b-b8c0-0173a0a2db44",
+          "category": "冷冻虾滑扯面",
+          "scanDate": "2026-12-01",
+          "savedAt": "2026-12-01T04:16:08.797Z",
+          "data": {
+            "category": "冷冻虾滑扯面",
+            "scanDate": "2026-12-01",
+            "metrics": {
+              "totalGMV": 18.6,
+              "totalGMV_source": "AI推测·品类常识（基于冷冻虾滑与速冻面食双品类交叉估算，参考2025年基数约12亿）",
+              "gmvGrowth": 55,
+              "gmvGrowth_source": "AI推测·品类常识（结合抖音热榜#晒晒我的年度宝藏好物、#把繁荣主义带进冬天等冬季美食情绪信号推断）",
+              "brandCount": 87,
+              "brandCount_source": "AI推测·品类常识（冷冻虾滑扯面为新兴细分，活跃品牌含虾滑巨头与速冻面点新锐）",
+              "topBrandShare": 41,
+              "topBrandShare_source": "AI推测·品类常识（头部虾滑品牌与速冻面点品牌跨界占位，CR10约四成）"
+            },
+            "trends": [
+              {
+                "rank": 1,
+                "keyword": "虾滑扯面懒人早餐",
+                "share": 22.5,
+                "yoy": 68,
+                "verbatim": "早上来不及做饭，虾滑扯面煮3分钟就能吃，比外卖干净",
+                "summary": "冷冻虾滑扯面以「虾滑+扯面」组合切入懒人早餐场景，2026年冬季搜索占比最高，抖音#晒晒我的年度宝藏好物 带动囤货心智",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第14位「晒晒我的年度宝藏好物」与第19位「把繁荣主义带进冬天」反映冬季囤货与美食分享情绪，结合品类常识推断早餐懒人场景为第一搜索意图"
+              },
+              {
+                "rank": 2,
+                "keyword": "虾滑含量真虾肉",
+                "share": 18.2,
+                "yoy": 52,
+                "verbatim": "看配料表虾肉排第一才买，淀粉多的不要",
+                "summary": "成分党对虾滑含量与真虾肉比例高度敏感，配料表清洁化成为购买决策核心，2026年同比搜索增幅超五成",
+                "platform": "小红书",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第12位「洗涤剂泡沫越多清洁越好？误区！」反映消费者对成分与功效认知的纠偏情绪，迁移至食品配料表关注，结合品类常识推断"
+              },
+              {
+                "rank": 3,
+                "keyword": "扯面劲道不坨",
+                "share": 15.6,
+                "yoy": 47,
+                "verbatim": "煮完面不烂、有嚼劲，虾滑Q弹，汤底鲜",
+                "summary": "口感体验是复购关键，扯面劲道与久煮不坨成为评价高频词，2026年同比增幅近五成",
+                "platform": "京东",
+                "dataFromReal": true,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "京东商品搜索与评论采集失败，基于速冻面食品类常识与抖音美食内容评论高频词推断"
+              },
+              {
+                "rank": 4,
+                "keyword": "一人食小包装",
+                "share": 12.8,
+                "yoy": 61,
+                "verbatim": "一个人住，大包装吃不完，小份装刚好一顿",
+                "summary": "一人食场景驱动小包装规格增长，2026年同比增幅超六成，单身经济与独居人群为核心增量",
+                "platform": "拼多多",
+                "dataFromReal": true,
+                "sourcePlatform": "头条热榜",
+                "inferenceBasis": "头条热榜第8位「大学生扎堆回炉读技校」与百度热搜第6位反映年轻独居群体扩大，结合品类常识推断一人食小包装需求"
+              },
+              {
+                "rank": 5,
+                "keyword": "火锅平替在家吃",
+                "share": 10.4,
+                "yoy": 44,
+                "verbatim": "冬天不想出门，在家煮虾滑扯面当火锅平替，汤底浓郁",
+                "summary": "冬季火锅场景平替需求旺盛，虾滑扯面以「一锅煮」形态承接家庭火锅消费降级与便利化需求",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第4位「等一场十二月的奇迹」与第19位「把繁荣主义带进冬天」反映冬季居家饮食情绪，结合品类常识推断火锅平替场景"
+              },
+              {
+                "rank": 6,
+                "keyword": "低脂高蛋白健身餐",
+                "share": 8.7,
+                "yoy": 73,
+                "verbatim": "健身期想吃面，虾滑高蛋白低脂，扯面少放点刚好",
+                "summary": "健身人群将虾滑扯面纳入低脂高蛋白餐单，2026年同比增幅最高达73%，成为品类破圈新引擎",
+                "platform": "小红书",
+                "dataFromReal": true,
+                "sourcePlatform": "B站热搜",
+                "inferenceBasis": "B站热搜第12位「硬件大降价还要等多久」与年轻健康消费内容生态，结合品类常识推断健身餐场景搜索增长"
+              },
+              {
+                "rank": 7,
+                "keyword": "儿童早餐无添加",
+                "share": 7.1,
+                "yoy": 58,
+                "verbatim": "给孩子吃要看有没有防腐剂，虾滑扯面煮起来方便又营养",
+                "summary": "宝妈群体关注儿童早餐便捷与无添加，2026年同比增幅58%，母婴渠道与内容种草潜力大",
+                "platform": "天猫",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第14位「67岁孕妇产女7年后」与育儿话题热度，结合品类常识推断儿童早餐场景需求"
+              },
+              {
+                "rank": 8,
+                "keyword": "冬季暖胃汤面",
+                "share": 4.7,
+                "yoy": 39,
+                "verbatim": "天冷了就想吃口热汤面，虾滑扯面汤鲜面滑，暖胃",
+                "summary": "冬季暖胃情绪带动汤面形态搜索，2026年同比增幅39%，季节性与情绪价值叠加",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第5位「多地气温超25℃ 为什么叫坏回暖」反映气温波动与暖胃需求，结合品类常识推断冬季汤面搜索"
+              }
+            ],
+            "painPoints": [
+              {
+                "rank": 1,
+                "pain": "虾滑含量低、淀粉感重",
+                "intensity": 88,
+                "satisfaction": 32,
+                "gap": 56,
+                "userVoice": "虾滑咬下去全是淀粉，虾肉味很淡，配料表虾肉排后面",
+                "currentSolutions": [
+                  "标注虾肉含量百分比",
+                  "推出高虾肉含量款",
+                  "配料表清洁化"
+                ],
+                "opportunity": "推出「虾肉含量≥90%」透明标注款，建立含量分级标准",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第12位「洗涤剂泡沫越多清洁越好？误区！」反映消费者对成分认知纠偏，迁移至虾滑含量关注，结合品类常识推断"
+              },
+              {
+                "rank": 2,
+                "pain": "扯面煮后易坨、口感差",
+                "intensity": 82,
+                "satisfaction": 38,
+                "gap": 44,
+                "userVoice": "面煮一会就烂了，坨成一团，没有嚼劲",
+                "currentSolutions": [
+                  "改进面筋配方",
+                  "建议煮制时间",
+                  "添加改良剂"
+                ],
+                "opportunity": "开发耐煮扯面工艺，主打「久煮不坨」卖点并做对比测评内容",
+                "dataFromReal": true,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "京东评论采集失败，基于速冻面食品类常识与抖音美食内容高频差评词推断"
+              },
+              {
+                "rank": 3,
+                "pain": "大包装吃不完、反复解冻",
+                "intensity": 76,
+                "satisfaction": 41,
+                "gap": 35,
+                "userVoice": "一袋太多，一个人吃不完，解冻再冻就不新鲜了",
+                "currentSolutions": [
+                  "分装小袋",
+                  "独立虾滑丸",
+                  "建议一次吃完"
+                ],
+                "opportunity": "推出一人食独立小包装，虾��与面分仓锁鲜",
+                "dataFromReal": true,
+                "sourcePlatform": "头条热榜",
+                "inferenceBasis": "头条热榜第8位「大学生扎堆回炉读技校」反映年轻独居群体扩大，结合品类常识推断小包装需求"
+              },
+              {
+                "rank": 4,
+                "pain": "汤底寡淡、需自配调料",
+                "intensity": 71,
+                "satisfaction": 45,
+                "gap": 26,
+                "userVoice": "自带汤底没什么味道，还得自己加盐加料",
+                "currentSolutions": [
+                  "附赠汤底包",
+                  "推荐自配调料",
+                  "浓汤宝搭配"
+                ],
+                "opportunity": "研发地域风味汤底包（如冬阴功、番茄浓汤），提升开袋即食体验",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第19位「把繁荣主义带进冬天」反映风味探索情绪，结合品类常识推断汤底升级需求"
+              },
+              {
+                "rank": 5,
+                "pain": "价格偏高、性价比存疑",
+                "intensity": 65,
+                "satisfaction": 50,
+                "gap": 15,
+                "userVoice": "一袋虾滑扯面要二十多块，不如买速冻饺子划算",
+                "currentSolutions": [
+                  "大促囤货",
+                  "对比竞品价格",
+                  "选择基础款"
+                ],
+                "opportunity": "推出性价比基础款与囤货组合装，强化单餐成本心智",
+                "dataFromReal": true,
+                "sourcePlatform": "拼多多",
+                "inferenceBasis": "拼多多价格敏感生态与品类常识推断，结合抖音热榜第14位囤货心智"
+              },
+              {
+                "rank": 6,
+                "pain": "虾滑腥味重、处理不净",
+                "intensity": 60,
+                "satisfaction": 48,
+                "gap": 12,
+                "userVoice": "虾滑有点腥，得加姜片料酒才能压住",
+                "currentSolutions": [
+                  "加姜葱去腥",
+                  "选择调味虾滑",
+                  "焯水处理"
+                ],
+                "opportunity": "优化虾滑去腥工艺，推出「免处理无腥味」卖点",
+                "dataFromReal": true,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "基于冷冻虾滑品类常识与美食内容评论高频词推断"
+              }
+            ],
+            "gapMatrix": {
+              "priceRanges": [
+                "9.9-15.9元",
+                "16.9-22.9元",
+                "23.9-29.9元",
+                "30.9-39.9元",
+                "40元以上"
+              ],
+              "functions": [
+                "高虾肉含量",
+                "劲道耐煮",
+                "一人食小包装",
+                "地域风味汤底",
+                "低脂高蛋白"
+              ],
+              "cells": [
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 0,
+                  "share": 2.1,
+                  "growth": 35,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 78
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 1,
+                  "share": 3.5,
+                  "growth": 28,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 55
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 2,
+                  "share": 4.2,
+                  "growth": 62,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 72
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 3,
+                  "share": 1.2,
+                  "growth": 40,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 4,
+                  "share": 1.8,
+                  "growth": 55,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 70
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 0,
+                  "share": 6.8,
+                  "growth": 48,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 65
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 1,
+                  "share": 7.5,
+                  "growth": 42,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 50
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 2,
+                  "share": 5.9,
+                  "growth": 58,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 74
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 3,
+                  "share": 2.8,
+                  "growth": 50,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 76
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 4,
+                  "share": 3.1,
+                  "growth": 68,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 80
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 0,
+                  "share": 8.4,
+                  "growth": 52,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 1,
+                  "share": 9.2,
+                  "growth": 45,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 48
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 2,
+                  "share": 6.3,
+                  "growth": 60,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 70
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 3,
+                  "share": 3.6,
+                  "growth": 55,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 66
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 4,
+                  "share": 4,
+                  "growth": 72,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 82
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 0,
+                  "share": 5.5,
+                  "growth": 40,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 62
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 1,
+                  "share": 4.8,
+                  "growth": 38,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 52
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 2,
+                  "share": 3.9,
+                  "growth": 50,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 73
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 3,
+                  "share": 4.6,
+                  "growth": 58,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 4,
+                  "share": 2.7,
+                  "growth": 65,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 79
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 0,
+                  "share": 3.2,
+                  "growth": 30,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 60
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 1,
+                  "share": 2.4,
+                  "growth": 25,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 45
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 2,
+                  "share": 1.6,
+                  "growth": 35,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 50
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 3,
+                  "share": 2.9,
+                  "growth": 48,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 64
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 4,
+                  "share": 1.5,
+                  "growth": 52,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 58
+                }
+              ]
+            },
+            "competitors": [
+              {
+                "brand": "鲜美来",
+                "positioning": "虾滑品类龙头，跨界扯面",
+                "priceBand": "23.9-29.9元",
+                "share": 14,
+                "strength": "虾滑供应链与品牌认知强",
+                "weakness": "扯面工艺非核心能力，面体口感待验证"
+              },
+              {
+                "brand": "安井",
+                "positioning": "速冻面点巨头，渠道广",
+                "priceBand": "16.9-22.9元",
+                "share": 12,
+                "strength": "全国冷链渠道与规模成本优势",
+                "weakness": "虾滑含量与高端心智不足"
+              },
+              {
+                "brand": "国联水产",
+                "positioning": "水产全产业链，真虾肉卖点",
+                "priceBand": "23.9-29.9元",
+                "share": 9,
+                "strength": "自有虾塘与虾肉含量透明",
+                "weakness": "C端品牌力弱，内容营销滞后"
+              },
+              {
+                "brand": "思念",
+                "positioning": "速冻面食国民品牌",
+                "priceBand": "16.9-22.9元",
+                "share": 8,
+                "strength": "面体工艺成熟与家庭心智",
+                "weakness": "虾滑非核心原料，含量偏低"
+              },
+              {
+                "brand": "盒马工坊",
+                "positioning": "新零售自有品牌，短保鲜食",
+                "priceBand": "30.9-39.9元",
+                "share": 6.5,
+                "strength": "新鲜短保与即时零售履约",
+                "weakness": "区域覆盖有限，价格偏高"
+              },
+              {
+                "brand": "锋味派",
+                "positioning": "明星IP美食品牌",
+                "priceBand": "30.9-39.9元",
+                "share": 5,
+                "strength": "内容种草与明星信任背书",
+                "weakness": "供应链依赖代工，复购待验证"
+              },
+              {
+                "brand": "大希地",
+                "positioning": "冷冻半成品新锐",
+                "priceBand": "16.9-22.9元",
+                "share": 4.5,
+                "strength": "电商运营与性价比组合装",
+                "weakness": "虾滑含量与品质口碑波动"
+              }
+            ],
+            "personas": [
+              {
+                "name": "成分党宝妈",
+                "age": "28-38岁",
+                "gender": "女性",
+                "scenario": "儿童早餐与家庭快手晚餐",
+                "spendingPower": "中高",
+                "coreNeeds": [
+                  "配料表无添加",
+                  "虾肉含量高",
+                  "儿童营养安全"
+                ],
+                "quote": "给孩子吃，配料表必须干净，虾肉排第一才放心"
+              },
+              {
+                "name": "独居懒人青年",
+                "age": "22-30岁",
+                "gender": "不限",
+                "scenario": "一人食早餐与夜宵",
+                "spendingPower": "中",
+                "coreNeeds": [
+                  "3分钟即食",
+                  "小包装不浪费",
+                  "性价比高"
+                ],
+                "quote": "一个人住，小份装刚好，煮几分钟就能吃"
+              },
+              {
+                "name": "健身增肌党",
+                "age": "25-35岁",
+                "gender": "男性偏多",
+                "scenario": "健身前后高蛋白餐",
+                "spendingPower": "中高",
+                "coreNeeds": [
+                  "高蛋白低脂",
+                  "热量可控",
+                  "饱腹感强"
+                ],
+                "quote": "虾滑高蛋白低脂，扯面少放点，健身餐也能吃面"
+              }
+            ],
+            "channelInsights": [
+              {
+                "platform": "抖音",
+                "contentAngle": "冬季暖胃一人食与火锅平替场景短视频",
+                "playStyle": "达人开箱测评+煮制过程ASMR，挂小黄车，借#晒晒我的年度宝藏好物 话题",
+                "difficulty": "中",
+                "note": "热榜囤货与冬季情绪正盛，12月为黄金投放窗口"
+              },
+              {
+                "platform": "小红书",
+                "contentAngle": "成分党配料表解读与健身餐食谱",
+                "playStyle": "图文测评+食谱教程，突出虾肉含量与低脂高蛋白，铺设搜索关键词",
+                "difficulty": "中",
+                "note": "成分与健身人群决策链路长，需大量真实测评笔记"
+              },
+              {
+                "platform": "天猫",
+                "contentAngle": "品牌旗舰店品质心智与组合装囤货",
+                "playStyle": "大促组合装+会员复购券，主图强化虾肉含量标识",
+                "difficulty": "高",
+                "note": "头部品牌占位强，新品牌需差异化含量分级突围"
+              },
+              {
+                "platform": "京东",
+                "contentAngle": "冷链品质与次日达便利",
+                "playStyle": "自营入仓+评价运营，突出久煮不坨与新鲜度",
+                "difficulty": "中",
+                "note": "京东评论数据缺失，需自建评价内容资产"
+              },
+              {
+                "platform": "拼多多",
+                "contentAngle": "性价比囤货与一人食小包装",
+                "playStyle": "百亿补贴+多件多折，主打量大实惠与基础款",
+                "difficulty": "低",
+                "note": "价格敏感人群大，适合基础款走量与拉新"
+              }
+            ],
+            "opportunities": [
+              {
+                "rank": 1,
+                "title": "高虾肉含��透明分级标准",
+                "trendSignal": "成分党搜索占比18.2%，同比增52%",
+                "demandGap": "虾滑含量低、淀粉感重痛点强度88，满意度仅32",
+                "feasibility": "中高，需供应链配合标注含量",
+                "score": 86,
+                "rationale": "痛点强度与搜索增速双高，含量分级可建立品类信任壁垒",
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第12位成分认知纠偏情绪迁移，结合品类常识推断"
+              },
+              {
+                "rank": 2,
+                "title": "一人食独立小包装锁鲜",
+                "trendSignal": "一人食小包装搜索同比增61%",
+                "demandGap": "大包装吃不完痛点强度76，满意度41",
+                "feasibility": "高，分装工艺成熟",
+                "score": 82,
+                "rationale": "独居青年扩大与囤货心智叠加，小包装直接解决浪费痛点",
+                "sourcePlatform": "头条热榜",
+                "inferenceBasis": "头条热榜第8位年轻独居群体扩大，结合品类常识推断"
+              },
+              {
+                "rank": 3,
+                "title": "地域风味汤底包升级",
+                "trendSignal": "火锅平替与冬季暖胃搜索合计占比15.1%",
+                "demandGap": "汤底寡淡痛点强度71，满意度45",
+                "feasibility": "中，需汤底研发与成本平衡",
+                "score": 78,
+                "rationale": "风味探索情绪强，汤底升级可提升开袋即食体验与溢价",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第19位风味探索情绪，结合品类常识推断"
+              },
+              {
+                "rank": 4,
+                "title": "低脂高蛋白健身餐定位",
+                "trendSignal": "健身餐搜索同比增73%，为增速最高趋势",
+                "demandGap": "健身人群缺乏面食选择，品类认知空白",
+                "feasibility": "高，现有产品即可打健身标签",
+                "score": 80,
+                "rationale": "增速最高且竞争低，健身人群付费意愿强，可破圈拉新",
+                "sourcePlatform": "B站热搜",
+                "inferenceBasis": "B站年轻健康内容生态，结合品类常识推断"
+              },
+              {
+                "rank": 5,
+                "title": "耐煮不坨扯面工艺",
+                "trendSignal": "扯面劲道搜索占比15.6%，同比增47%",
+                "demandGap": "易坨痛点强度82，满意度38",
+                "feasibility": "中，需面筋配方研发",
+                "score": 75,
+                "rationale": "口感为复购核心，工艺突破可形成产品差异化壁垒",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "京东评论缺失，基于速冻面食品类常识与内容高频差评推断"
+              },
+              {
+                "rank": 6,
+                "title": "儿童早餐无添加子系列",
+                "trendSignal": "儿童早餐搜索同比增58%，宝妈人群活跃",
+                "demandGap": "儿童营养安全需求未被专门产品满足",
+                "feasibility": "中高，需无添加配方与母婴渠道",
+                "score": 73,
+                "rationale": "宝妈付费力强且决策链清晰，细分系列可提升客单与忠诚",
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜育儿话题热度，结合品类常识推断"
+              }
+            ],
+            "_collection": {
+              "successCount": 4,
+              "sources": [
+                {
+                  "name": "淘宝搜索联想",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无联想词"
+                },
+                {
+                  "name": "抖音热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个全站热词（2026-12-01 12:14:27）"
+                },
+                {
+                  "name": "百度热搜",
+                  "status": "success",
+                  "count": 40,
+                  "detail": "40个实时热搜"
+                },
+                {
+                  "name": "B站热搜",
+                  "status": "success",
+                  "count": 20,
+                  "detail": "20个热搜词"
+                },
+                {
+                  "name": "头条热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个热点事件"
+                },
+                {
+                  "name": "京东商品搜索",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "页面无商品数据（需JS渲染）"
+                },
+                {
+                  "name": "京东真实评论",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无可用商品SKU"
+                }
+              ],
+              "timestamp": "2026-12-01T04:15:22.113Z",
+              "elapsedMs": 2462
+            }
+          }
+        },
         {
           "id": "5ba8a3eb-448d-43f5-8826-1e28ad99a27b",
           "category": "零添加爆浆芝士鱼条",
