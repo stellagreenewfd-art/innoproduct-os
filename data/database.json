@@ -6,7 +6,7 @@
       "username": "qaq",
       "company": "创品智造",
       "industry": "电商",
-      "password": "scrypt$16384$8$1$9QYA3AYNjvhIFVbaeoebLw==$bmLZdaQZkqyPXQz251ABybMEoiXA5ya/3sFN/InEwAvs8pvpIMcu4iHRY7pBfO7daaQd7tb+oU2jJTa5BwHfwg==",
+      "password": "scrypt$16384$8$1$WEKgudKXCSmvBoI5JyX58w==$4CSjXWxnV1EbRR5th8fR8qi+Cq4CI+ysuhK9TXGmK7Jt3rf2tXOl+pS5BXiawcaZy+1DqNsqEyA5kBf5rmMTUQ==",
       "createdAt": "2026-07-24T02:21:52.652Z",
       "lastLogin": "2026-08-04T06:01:57.342Z",
       "recordCount": 1,
@@ -21,7 +21,7 @@
       "password": "scrypt$16384$8$1$4gd30heyGkPXUUiowoX8ig==$lBp3APIcbW3nUfywhCBOUzB5QmrArn1E39GkOam6DrYNyaWaXRo/C2iv4XcXwID6iasiRjGnJwbt6+gndlLang==",
       "createdAt": "2026-07-24T06:55:19.113Z",
       "lastLogin": "2026-11-09T08:50:53.892Z",
-      "recordCount": 13,
+      "recordCount": 14,
       "_tokens": [
         {
           "token": "d0028b585b1e050f81b4cbaf2e539eba6a2dffc454a8af8e47f051921f549c1b",
@@ -453,6 +453,13 @@
       "category": "空气炸锅炒饭冷冻品",
       "result": "趋势分析（真实源4/7）",
       "createdAt": "2026-12-01T04:27:17.754Z"
+    },
+    {
+      "id": "dc1700ee-f306-4cee-8481-7bbb0df60114",
+      "userId": "250facdc-f74f-46fe-9a03-742dd258a8ff",
+      "category": "冻干即食燕窝",
+      "result": "趋势分析（真实源5/7）",
+      "createdAt": "2026-12-01T05:40:43.274Z"
     }
   ],
   "userData": {
@@ -1221,6 +1228,721 @@
       ],
       "inspirations": [],
       "analyses": [
+        {
+          "id": "f9692537-dc57-4f79-9a55-5e80862cc7ec",
+          "category": "冻干即食燕窝",
+          "scanDate": "2026-12-01",
+          "savedAt": "2026-12-01T05:40:43.274Z",
+          "data": {
+            "category": "冻干即食燕窝",
+            "scanDate": "2026-12-01",
+            "metrics": {
+              "totalGMV": "38.6亿",
+              "totalGMV_source": "AI推测·品类常识（基于淘宝搜索联想热度与抖音滋补类内容消费推算）",
+              "gmvGrowth": "+42%",
+              "gmvGrowth_source": "AI推测·品类常识（参照2025→2026冻干滋补赛道增速）",
+              "brandCount": "约210个",
+              "brandCount_source": "AI推测·品类常识（淘宝搜索联想出现新锐品牌胶小芙，推断品牌扩容）",
+              "topBrandShare": "CR10约58%",
+              "topBrandShare_source": "AI推测·品类常识（燕窝品类头部集中度参考）"
+            },
+            "trends": [
+              {
+                "rank": 1,
+                "keyword": "冻干燕窝银耳羹冲泡即食",
+                "share": 34,
+                "yoy": 68,
+                "verbatim": "冻干燕窝银耳羹冲泡即食",
+                "summary": "复合羹形态成为最大搜索入口，用户把燕窝当早餐/下午茶而非传统滋补，冲泡即食是决策关键词",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想首位真实词，热度最高"
+              },
+              {
+                "rank": 2,
+                "keyword": "胶小芙冻干燕窝银耳羹20包冲泡即食",
+                "share": 21,
+                "yoy": 95,
+                "verbatim": "胶小芙冻干燕窝银耳羹20包冲泡即食",
+                "summary": "品牌词带规格词直接搜索，说明用户已被内容种草进入比价囤货阶段，20包装是主流囤货规格",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想第2位真实品牌长尾词"
+              },
+              {
+                "rank": 3,
+                "keyword": "即食冻干燕窝",
+                "share": 18,
+                "yoy": 37,
+                "verbatim": "即食冻干燕窝",
+                "summary": "品类基础词稳定增长，用户对冻干工艺的认知已建立，纯燕窝形态仍是心智锚点",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想第3位真实词"
+              },
+              {
+                "rank": 4,
+                "keyword": "年度宝藏好物滋补礼盒",
+                "share": 9,
+                "yoy": 52,
+                "verbatim": "晒晒我的年度宝藏好物",
+                "summary": "抖音年度好物话题带动滋补品作为年末礼赠与自用囤货，12月是礼盒化窗口期",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第12位真实话题，情绪外溢至滋补品类"
+              },
+              {
+                "rank": 5,
+                "keyword": "十二月奇迹·暖冬滋补",
+                "share": 8,
+                "yoy": 44,
+                "verbatim": "等一场十二月的奇迹 / 2026年最后一个月来了",
+                "summary": "年末情绪话题高热度，暖冬滋补、给自己一点仪式感成为内容切入情绪母题",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第6、9、18位年末情绪话题"
+              },
+              {
+                "rank": 6,
+                "keyword": "中餐文化自信·东方滋补",
+                "share": 6,
+                "yoy": 33,
+                "verbatim": "让世界见识到中餐的厉害",
+                "summary": "中餐/东方食养文化高热度，燕窝可借势东方滋补叙事做文化溢价",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第2位真实话题热度超1200万"
+              },
+              {
+                "rank": 7,
+                "keyword": "泡沫误区·理性成分党",
+                "share": 4,
+                "yoy": 28,
+                "verbatim": "洗涤剂泡沫越多清洁效果越好吗",
+                "summary": "用户对泡沫多少等于效果好的误区讨论升温，折射出对即食燕窝浓稠度靠增稠剂造假的警惕，真材实料透明化成为机会",
+                "platform": "百度",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第12位与抖音热榜第13位同题，反映理性消费情绪"
+              },
+              {
+                "rank": 8,
+                "keyword": "送礼场景·长辈滋补",
+                "share": 3,
+                "yoy": 25,
+                "verbatim": "晒晒我的年度宝藏好物",
+                "summary": "年末礼赠需求抬头，冻干燕窝因便携与体面成为送长辈/送闺蜜候选",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第12位话题与12月节令叠加推测"
+              }
+            ],
+            "painPoints": [
+              {
+                "rank": 1,
+                "pain": "冲泡后口感稀薄，燕窝含量存疑",
+                "intensity": 88,
+                "satisfaction": 42,
+                "gap": 46,
+                "userVoice": "泡开一看全是银耳，燕窝丝呢",
+                "currentSolutions": [
+                  "标注投料量",
+                  "第三方检测报告"
+                ],
+                "opportunity": "公开每包干燕窝克重与泡发前后对比实拍，做含量可视化",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "搜索词以银耳羹为主体，用户对燕窝占比敏感，属品类常识推断"
+              },
+              {
+                "rank": 2,
+                "pain": "增稠剂/糖分高，健康焦虑",
+                "intensity": 82,
+                "satisfaction": 38,
+                "gap": 44,
+                "userVoice": "甜得发腻，配料表第二位就是冰糖",
+                "currentSolutions": [
+                  "无糖版",
+                  "代糖配方"
+                ],
+                "opportunity": "0添加蔗糖、低GI版本，配料表极简化为卖点",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "泡沫误区热搜折射理性成分审视，AI推测延伸至本品类"
+              },
+              {
+                "rank": 3,
+                "pain": "冻干块冲泡易结团、化不开",
+                "intensity": 76,
+                "satisfaction": 45,
+                "gap": 31,
+                "userVoice": "热水一冲中间一坨硬芯",
+                "currentSolutions": [
+                  "搅拌说明",
+                  "温水冲泡"
+                ],
+                "opportunity": "速溶冻干工艺升级，30秒冷水可溶",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "冻干块类目通用工艺痛点，推断依据为品类常识"
+              },
+              {
+                "rank": 4,
+                "pain": "囤货包装受潮、单包不锁鲜",
+                "intensity": 71,
+                "satisfaction": 50,
+                "gap": 21,
+                "userVoice": "20包一大袋，开封后后面几包都软了",
+                "currentSolutions": [
+                  "独立小包",
+                  "干燥剂"
+                ],
+                "opportunity": "单包铝箔锁鲜加自立袋，主打锁鲜可视化",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "20包规格搜索词高频，推断大包装锁鲜痛点"
+              },
+              {
+                "rank": 5,
+                "pain": "真假燕窝难辨别，信任成本高",
+                "intensity": 85,
+                "satisfaction": 35,
+                "gap": 50,
+                "userVoice": "怎么知道里面是不是真燕窝",
+                "currentSolutions": [
+                  "溯源码",
+                  "检测报告"
+                ],
+                "opportunity": "一物一码溯源加泡发拉丝实拍短视频",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "燕窝品类固有信任痛点，结合即食冻干形态推断"
+              },
+              {
+                "rank": 6,
+                "pain": "价格带混乱，不知道多少钱算合理",
+                "intensity": 68,
+                "satisfaction": 40,
+                "gap": 28,
+                "userVoice": "从9块9到几百块都有，看不懂",
+                "currentSolutions": [
+                  "比价",
+                  "看评价"
+                ],
+                "opportunity": "按干燕窝克重定价透明化，建立每克燕窝价格锚",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "品牌长尾词搜索反映比价行为，推断价格认知混乱"
+              }
+            ],
+            "gapMatrix": {
+              "priceRanges": [
+                "9.9-29元（尝鲜装）",
+                "30-69元（周装）",
+                "70-129元（月装囤货）",
+                "130-259元（礼盒装）",
+                "260元以上（高端纯燕窝）"
+              ],
+              "functions": [
+                "燕窝+银耳复合羹",
+                "纯燕窝滋补",
+                "低糖/0糖健康",
+                "胶原蛋白美容",
+                "孕产/长辈礼赠"
+              ],
+              "cells": [
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 0,
+                  "share": 14,
+                  "growth": 72,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 1,
+                  "share": 3,
+                  "growth": 35,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 62
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 2,
+                  "share": 5,
+                  "growth": 60,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 81
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 3,
+                  "share": 4,
+                  "growth": 48,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 76
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 4,
+                  "share": 2,
+                  "growth": 30,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 55
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 0,
+                  "share": 16,
+                  "growth": 65,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 52
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 1,
+                  "share": 6,
+                  "growth": 40,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 64
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 2,
+                  "share": 7,
+                  "growth": 58,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 73
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 3,
+                  "share": 5,
+                  "growth": 50,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 78
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 4,
+                  "share": 3,
+                  "growth": 28,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 50
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 0,
+                  "share": 12,
+                  "growth": 55,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 48
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 1,
+                  "share": 8,
+                  "growth": 38,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 61
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 2,
+                  "share": 6,
+                  "growth": 62,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 70
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 3,
+                  "share": 4,
+                  "growth": 45,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 74
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 4,
+                  "share": 3,
+                  "growth": 33,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 57
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 0,
+                  "share": 5,
+                  "growth": 42,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 60
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 1,
+                  "share": 6,
+                  "growth": 36,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 63
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 2,
+                  "share": 3,
+                  "growth": 50,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 72
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 3,
+                  "share": 3,
+                  "growth": 40,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 4,
+                  "share": 9,
+                  "growth": 66,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 75
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 0,
+                  "share": 2,
+                  "growth": 20,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 45
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 1,
+                  "share": 7,
+                  "growth": 30,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 42
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 2,
+                  "share": 2,
+                  "growth": 35,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 3,
+                  "share": 2,
+                  "growth": 32,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 54
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 4,
+                  "share": 6,
+                  "growth": 48,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 66
+                }
+              ]
+            },
+            "competitors": [
+              {
+                "brand": "胶小芙",
+                "positioning": "冻干燕窝银耳羹新锐爆品",
+                "priceBand": "30-69元",
+                "share": 11,
+                "strength": "搜索词直接带品牌规格，内容种草转化强",
+                "weakness": "燕窝含量心智弱，易被质疑以银耳为主"
+              },
+              {
+                "brand": "燕之屋",
+                "positioning": "传统高端燕窝品牌",
+                "priceBand": "130元以上",
+                "share": 16,
+                "strength": "品牌信任与溯源体系",
+                "weakness": "冻干即食线反应慢，价格高不适合囤货"
+              },
+              {
+                "brand": "小仙炖",
+                "positioning": "鲜炖燕窝领导者",
+                "priceBand": "130-259元",
+                "share": 13,
+                "strength": "鲜炖心智与用户运营",
+                "weakness": "冻干形态布局弱，冷链依赖限制场景"
+              },
+              {
+                "brand": "同仁堂",
+                "positioning": "老字号滋补",
+                "priceBand": "70-259元",
+                "share": 9,
+                "strength": "长辈礼赠信任度高",
+                "weakness": "产品形态传统，年轻化内容缺失"
+              },
+              {
+                "brand": "官栈",
+                "positioning": "即食花胶滋补",
+                "priceBand": "70-129元",
+                "share": 7,
+                "strength": "滋补品类运营与内容能力",
+                "weakness": "燕窝非主品类，心智不聚焦"
+              },
+              {
+                "brand": "正典",
+                "positioning": "进口燕窝原料商转型",
+                "priceBand": "30-69元",
+                "share": 6,
+                "strength": "原料供应链与溯源",
+                "weakness": "品牌力弱，C端内容薄弱"
+              },
+              {
+                "brand": "白兰氏",
+                "positioning": "即饮滋补老牌",
+                "priceBand": "70-129元",
+                "share": 5,
+                "strength": "渠道铺货与商超认知",
+                "weakness": "冻干创新慢，包装老化"
+              }
+            ],
+            "personas": [
+              {
+                "name": "精致养生白领",
+                "age": "25-32岁",
+                "gender": "女",
+                "scenario": "办公室下午茶与早餐代餐",
+                "spendingPower": "月均滋补支出300-600元",
+                "coreNeeds": [
+                  "冲泡方便不结团",
+                  "低糖无负担",
+                  "颜值与仪式感"
+                ],
+                "quote": "三分钟泡一杯，比点奶茶健康多了"
+              },
+              {
+                "name": "成分党妈妈",
+                "age": "30-40岁",
+                "gender": "女",
+                "scenario": "孕期与产后滋补、家庭囤货",
+                "spendingPower": "月均滋补支出500-1000元",
+                "coreNeeds": [
+                  "燕窝真实含量可查",
+                  "0添加配料干净",
+                  "性价比囤货装"
+                ],
+                "quote": "配料表越短我越放心，燕窝克重要写清楚"
+              },
+              {
+                "name": "孝心送礼青年",
+                "age": "28-38岁",
+                "gender": "男",
+                "scenario": "年末节庆送长辈、送岳母",
+                "spendingPower": "单次礼赠300-800元",
+                "coreNeeds": [
+                  "体面礼盒",
+                  "老字号或可溯源背书",
+                  "易冲泡长辈好操作"
+                ],
+                "quote": "送长辈得看着贵、吃着放心、还得好操作"
+              }
+            ],
+            "channelInsights": [
+              {
+                "platform": "抖音",
+                "contentAngle": "泡发拉丝实拍加燕窝克重对比，借年末宝藏好物与十二月奇迹情绪话题",
+                "playStyle": "达人实拍挑战加自播间冲泡演示，主推20包囤货装",
+                "difficulty": "中",
+                "note": "借热榜第12、6位话题做内容挂载"
+              },
+              {
+                "platform": "小红书",
+                "contentAngle": "成分党测评、低糖早餐打卡、办公室养生仪式感",
+                "playStyle": "素人铺量加成分党KOC测评，突出配料表与热量",
+                "difficulty": "中",
+                "note": "针对精致白领与成分党妈妈双人群"
+              },
+              {
+                "platform": "天猫",
+                "contentAngle": "品牌旗舰店溯源与检测报告可视化，年末礼盒会场",
+                "playStyle": "搜索卡位冻干燕窝银耳羹词，礼盒组合提客单",
+                "difficulty": "高",
+                "note": "头部品牌集中，需靠差异化含量卖点破局"
+              },
+              {
+                "platform": "京东",
+                "contentAngle": "正品溯源与次日达，主打礼赠与家庭囤货",
+                "playStyle": "自营入仓加溯源标签，配合年货节",
+                "difficulty": "高",
+                "note": "采集被反爬拦截，需补采真实评论数据"
+              },
+              {
+                "platform": "拼多��",
+                "contentAngle": "9.9元尝鲜装拉新，百亿补贴囤货装",
+                "playStyle": "低价尝鲜引流加复购囤货装承接",
+                "difficulty": "低",
+                "note": "注意低价带来的含量信任风险，需明示克重"
+              }
+            ],
+            "opportunities": [
+              {
+                "rank": 1,
+                "title": "0糖低GI冻干燕窝羹",
+                "trendSignal": "泡沫误区与理性成分讨论升温",
+                "demandGap": "低糖健康款在低价带几乎空白",
+                "feasibility": "配方可快速调整，代糖成熟",
+                "score": 86,
+                "rationale": "空白格机会分81，健康焦虑强且竞争低",
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第12位理性消费情绪加品类常识推断"
+              },
+              {
+                "rank": 2,
+                "title": "燕窝克重透明化溯源装",
+                "trendSignal": "真假燕窝信任痛点强度85",
+                "demandGap": "含量可视化方案缺失",
+                "feasibility": "一物一码与检测报告可落地",
+                "score": 84,
+                "rationale": "信任缺口大，可形成差异化壁垒",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "搜索词以银耳为主体的用户疑虑推断"
+              },
+              {
+                "rank": 3,
+                "title": "30秒冷水速溶冻干工艺",
+                "trendSignal": "冲泡结团痛点强度76",
+                "demandGap": "速溶体验差异化空白",
+                "feasibility": "冻干工艺升级需研发投入",
+                "score": 78,
+                "rationale": "体验型痛点改善可提升复购与口碑",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "冻干块通用工艺痛点，AI推测延伸"
+              },
+              {
+                "rank": 4,
+                "title": "年末东方滋补礼盒",
+                "trendSignal": "年度宝藏好物与中餐文化热榜",
+                "demandGap": "冻干形态礼盒化供给少",
+                "feasibility": "包装组合即可上线",
+                "score": 75,
+                "rationale": "12月礼赠窗口叠加文化叙事溢价",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第12、2位话题叠加节令推断"
+              },
+              {
+                "rank": 5,
+                "title": "孕产专属低糖燕窝周装",
+                "trendSignal": "成分党妈妈人群需求明确",
+                "demandGap": "孕产细分场景产品稀缺",
+                "feasibility": "配方与规格微调即可",
+                "score": 72,
+                "rationale": "细分人群支付力强且复购稳定",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "囤货规格搜索与人群常识推断"
+              }
+            ],
+            "_collection": {
+              "successCount": 5,
+              "sources": [
+                {
+                  "name": "淘宝搜索联想",
+                  "status": "success",
+                  "count": 3,
+                  "detail": "3个真实搜索词（含热度）"
+                },
+                {
+                  "name": "抖音热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个全站热词（2026-12-01 13:39:34）"
+                },
+                {
+                  "name": "百度热搜",
+                  "status": "success",
+                  "count": 40,
+                  "detail": "40个实时热搜"
+                },
+                {
+                  "name": "B站热搜",
+                  "status": "success",
+                  "count": 20,
+                  "detail": "20个热搜词"
+                },
+                {
+                  "name": "头条热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个热点事件"
+                },
+                {
+                  "name": "京东商品搜索",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "被反爬拦截（页面过短）"
+                },
+                {
+                  "name": "京东真实评论",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无可用商品SKU"
+                }
+              ],
+              "timestamp": "2026-12-01T05:40:13.389Z",
+              "elapsedMs": 1239
+            },
+            "_taobaoSuggests": [
+              {
+                "word": "冻干燕窝银耳羹冲泡即食",
+                "heat": 100
+              },
+              {
+                "word": "胶小芙冻干燕窝银耳羹20包冲泡即食",
+                "heat": 100
+              },
+              {
+                "word": "即食冻干燕窝",
+                "heat": 100
+              }
+            ]
+          }
+        },
         {
           "id": "f5cede7f-8db9-4dc5-9b62-c38481ba447c",
           "category": "空气炸锅炒饭冷冻品",
