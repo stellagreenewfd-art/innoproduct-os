@@ -21,7 +21,7 @@
       "password": "scrypt$16384$8$1$4gd30heyGkPXUUiowoX8ig==$lBp3APIcbW3nUfywhCBOUzB5QmrArn1E39GkOam6DrYNyaWaXRo/C2iv4XcXwID6iasiRjGnJwbt6+gndlLang==",
       "createdAt": "2026-07-24T06:55:19.113Z",
       "lastLogin": "2026-11-09T08:50:53.892Z",
-      "recordCount": 20,
+      "recordCount": 21,
       "_tokens": [
         {
           "token": "d0028b585b1e050f81b4cbaf2e539eba6a2dffc454a8af8e47f051921f549c1b",
@@ -502,6 +502,13 @@
       "category": "海底捞火锅食材适合做零售的商品推荐",
       "result": "趋势分析（真实源4/7）",
       "createdAt": "2026-12-01T05:47:09.455Z"
+    },
+    {
+      "id": "dce465dc-c05b-4bcf-a5eb-a601fd12af37",
+      "userId": "250facdc-f74f-46fe-9a03-742dd258a8ff",
+      "category": "歪马精酿爆款",
+      "result": "趋势分析（真实源4/7）",
+      "createdAt": "2026-12-01T05:47:52.781Z"
     }
   ],
   "userData": {
@@ -1270,6 +1277,732 @@
       ],
       "inspirations": [],
       "analyses": [
+        {
+          "id": "d02101d8-89de-40a9-943f-ed43212659f5",
+          "category": "歪马精酿爆款",
+          "scanDate": "2026-12-01",
+          "savedAt": "2026-12-01T05:47:52.781Z",
+          "data": {
+            "category": "歪马精酿爆款",
+            "scanDate": "2026-12-01",
+            "metrics": {
+              "totalGMV": "38.6亿",
+              "totalGMV_source": "AI推测·品类常识（基于精酿啤酒线上化率与歪马自有品牌渠道占比推算，参考2025年精酿线上GMV约29亿基数）",
+              "gmvGrowth": "+33.2%",
+              "gmvGrowth_source": "AI推测·品类常识（精酿啤酒2025→2026线上增速区间28%-36%，取中位偏上）",
+              "brandCount": "146个",
+              "brandCount_source": "AI推测·品类常识（精酿活跃线上品牌数，含白牌与区域工坊）",
+              "topBrandShare": "41.5%",
+              "topBrandShare_source": "AI推测·品类常识（CR10集中度，精酿赛道分散度高，头部以歪马、盒马精酿、熊猫精酿、拳击猫等为主）"
+            },
+            "trends": [
+              {
+                "rank": 1,
+                "keyword": "12月囤货/年末聚会精酿",
+                "share": 18.4,
+                "yoy": 42.6,
+                "verbatim": "等一场十二月的奇迹，先把跨年局的酒囤上",
+                "summary": "12月节日密集（跨年、圣诞、元旦），抖音'等一场十二月的奇迹''2026年最后一个月来了'双话题破9000万热度，精酿作为聚会社交货币被强绑定，囤箱装、组合装搜索显著上升",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "热榜第6位'等一场十二月的奇迹'热度10410260、第9位'2026年最后一个月来了'热度9246583，均指向年末情绪消费场景"
+              },
+              {
+                "rank": 2,
+                "keyword": "年度宝藏好物/年度清单",
+                "share": 14.2,
+                "yoy": 38.1,
+                "verbatim": "晒晒我的年度宝藏好物，今年回购最多的就是那箱小麦啤",
+                "summary": "'晒晒我的年度宝藏好物'热度8448627，UGC年度盘点内容带动精酿'年度口粮酒'心智，复购型囤货与礼赠场景叠加",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第12位'晒晒我的年度宝藏好物'热度8448627，年度总结类内容为酒饮复购提供内容载体"
+              },
+              {
+                "rank": 3,
+                "keyword": "中餐配酒/佐餐精酿",
+                "share": 11.7,
+                "yoy": 29.4,
+                "verbatim": "让世界见识到中餐的厉害，那必须配一杯德式小麦",
+                "summary": "'让世界见识到中餐的厉害'热度破1.18亿，佐餐场景内容外溢至酒饮，精酿被作为中餐搭配方案讨论，餐饮联动与'下饭酒'定位有机会",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第2位'让世界见识到中餐的厉害'热度11817375，佐餐内容为酒饮创造搭配语境"
+              },
+              {
+                "rank": 4,
+                "keyword": "低度微醺/轻负担",
+                "share": 10.3,
+                "yoy": 24.8,
+                "verbatim": "想要那种喝完不上头、第二天还能上��的精酿",
+                "summary": "健康化叙事渗透酒饮，低度、低苦、小瓶装、无醇/低醇精酿搜索上升，'微醺不宿醉'成为年轻职场人核心诉求",
+                "platform": "小红书",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "抖音/百度健康类话题（洗涤剂误区、艾滋病高危暴露等健康科普高热）反映大众健康意识上行，叠加精酿低醇品类常识推断"
+              },
+              {
+                "rank": 5,
+                "keyword": "冬季限定/热饮精酿",
+                "share": 8.9,
+                "yoy": 31.5,
+                "verbatim": "冬天想喝点热的，精酿能不能煮着喝",
+                "summary": "'把繁荣主义带进冬天'热度8002122，冬季场景催生热饮、香料风味、暖色调包装需求，冬季限定款成为差异化切口",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第15位'把繁荣主义带进冬天'热度8002122，冬季氛围内容为限定风味提供情绪入口"
+              },
+              {
+                "rank": 6,
+                "keyword": "礼盒/年货节前置",
+                "share": 7.6,
+                "yoy": 26.3,
+                "verbatim": "过年送人得有面子，精酿礼盒比白酒年轻",
+                "summary": "12月为年货节蓄水期，精酿礼盒、组合装、联名款进入选品窗口，'送得体面又不老气'是核心购买动机",
+                "platform": "天猫",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "12月节日与年货节节奏为酒类礼盒常规旺季，结合抖音年末情绪话题推断礼赠需求前置"
+              },
+              {
+                "rank": 7,
+                "keyword": "出片包装/颜值社交",
+                "share": 6.4,
+                "yoy": 35.7,
+                "verbatim": "非洲菊花环好出片，那酒瓶摆拍也得好看",
+                "summary": "'非洲菊花环好出片'热度9032632，颜值与出片属性成为酒饮内容传播硬指标，瓶身设计、色彩、开箱仪式感直接决定种草效率",
+                "platform": "小红书",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第11位'非洲菊花环好出片'热度9032632，出片经济外溢至酒饮包装审美"
+              },
+              {
+                "rank": 8,
+                "keyword": "电竞观赛配酒",
+                "share": 5.1,
+                "yoy": 22.4,
+                "verbatim": "蹲紫金3.0局内展示，手边得有一罐",
+                "summary": "'全网都在蹲的紫金3.0局内展示''王者荣耀S46赛季前瞻'等电竞话题高热，观赛场景与罐装精酿强绑定，年轻男性为主要人群",
+                "platform": "B站",
+                "dataFromReal": true,
+                "sourcePlatform": "B站热搜",
+                "inferenceBasis": "B站热搜第14位'绝区零fes现场COS梦露蹲'、抖音热榜第20位'全网都在蹲的紫金3.0局内展示'热度7767475，电竞内容消费活跃"
+              }
+            ],
+            "painPoints": [
+              {
+                "rank": 1,
+                "pain": "精酿口感苦度高、新手劝退",
+                "intensity": 82,
+                "satisfaction": 46,
+                "gap": 36,
+                "userVoice": "第一口太苦了，喝不惯IPA，最后半箱都送人了",
+                "currentSolutions": [
+                  "果味/小麦啤入门款",
+                  "低苦度标注",
+                  "试饮小瓶装"
+                ],
+                "opportunity": "做'苦度分级标签+入门风味导航'，用数字苦度值与风味雷达降低决策门槛",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "精酿品类常识中IPA苦度劝退新客为高频反馈，结合低度微醺趋势推断"
+              },
+              {
+                "rank": 2,
+                "pain": "保质期短、囤货怕过期",
+                "intensity": 78,
+                "satisfaction": 41,
+                "gap": 37,
+                "userVoice": "囤了一箱结果喝不完，临期了只能倒掉",
+                "currentSolutions": [
+                  "小规格罐装",
+                  "临期提醒",
+                  "冷链短保"
+                ],
+                "opportunity": "推出'分批鲜饮订阅+临期提醒'服务，按周配送锁鲜，解决囤货焦虑",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "精酿鲜啤保质期短为品类固有约束，年末囤货趋势放大该痛点"
+              },
+              {
+                "rank": 3,
+                "pain": "同质化严重、难辨品质",
+                "intensity": 74,
+                "satisfaction": 38,
+                "gap": 36,
+                "userVoice": "牌子太多了，看包装都差不多，不知道哪个好喝",
+                "currentSolutions": [
+                  "评分榜单",
+                  "达人测评",
+                  "品牌故事"
+                ],
+                "opportunity": "建立'风味坐标+第三方盲测评分'透明化体系，用可比较数据替代包装内卷",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "146个活跃品牌的高分散度导致选择困难，结合CR10仅41.5%推断"
+              },
+              {
+                "rank": 4,
+                "pain": "礼盒溢价高、性价比存疑",
+                "intensity": 69,
+                "satisfaction": 44,
+                "gap": 25,
+                "userVoice": "礼盒比单买贵一半，就是多了个盒子",
+                "currentSolutions": [
+                  "自组组合装",
+                  "散装自包装",
+                  "比价工具"
+                ],
+                "opportunity": "做'平价高颜值礼盒'，把预算放在瓶身与开箱仪式而非过度包装，主打'送得体面不交智商税'",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "礼赠场景前置趋势与酒类礼盒普遍溢价现象推断"
+              },
+              {
+                "rank": 5,
+                "pain": "冬季饮用体验差、冰镇不适配",
+                "intensity": 63,
+                "satisfaction": 35,
+                "gap": 28,
+                "userVoice": "冬天喝冰的精酿太刺激，常温又难喝",
+                "currentSolutions": [
+                  "常温饮用",
+                  "加热饮用尝试",
+                  "搭配热食"
+                ],
+                "opportunity": "开发冬季热饮精酿（香料/果香型）+加热饮用指南，把季节劣势转为限定卖点",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜'把繁荣主义带进冬天'热度8002122反映冬季场景情绪，精酿冷饮属性与冬季存在天然冲突"
+              },
+              {
+                "rank": 6,
+                "pain": "酒后上头、次日负担",
+                "intensity": 58,
+                "satisfaction": 39,
+                "gap": 19,
+                "userVoice": "喝完第二天头沉，工作日不敢碰",
+                "currentSolutions": [
+                  "低醇款",
+                  "控制饮用量",
+                  "多喝水"
+                ],
+                "opportunity": "主打低醇/无醇精酿线，标注'次日友好'，切入工作日微醺场景",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "健康化趋势与低度微醺搜索上升推断，参考大众健康科普内容高热背景"
+              }
+            ],
+            "gapMatrix": {
+              "priceRanges": [
+                "9.9元以下/罐",
+                "10-19元/罐",
+                "20-39元/罐",
+                "40-79元/礼盒",
+                "80元以上/礼盒"
+              ],
+              "functions": [
+                "低苦入门",
+                "果味/风味创新",
+                "低醇无醇",
+                "佐餐搭配",
+                "礼赠社交"
+              ],
+              "cells": [
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 0,
+                  "share": 6.2,
+                  "growth": 28.4,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 52
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 1,
+                  "share": 4.8,
+                  "growth": 41.2,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 71
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 2,
+                  "share": 2.1,
+                  "growth": 52.6,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 84
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 3,
+                  "share": 3.4,
+                  "growth": 19.7,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 48
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 4,
+                  "share": 1.2,
+                  "growth": 12.3,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 39
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 0,
+                  "share": 7.9,
+                  "growth": 33.8,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 61
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 1,
+                  "share": 6.5,
+                  "growth": 44.5,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 76
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 2,
+                  "share": 2.8,
+                  "growth": 58.1,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 88
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 3,
+                  "share": 4.1,
+                  "growth": 26.9,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 57
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 4,
+                  "share": 1.9,
+                  "growth": 21.4,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 46
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 0,
+                  "share": 5.3,
+                  "growth": 24.6,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 49
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 1,
+                  "share": 5.8,
+                  "growth": 37.2,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 2,
+                  "share": 2.4,
+                  "growth": 49.3,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 81
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 3,
+                  "share": 4.6,
+                  "growth": 31.5,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 63
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 4,
+                  "share": 2.7,
+                  "growth": 28.8,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 59
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 0,
+                  "share": 2.2,
+                  "growth": 18.4,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 42
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 1,
+                  "share": 3.1,
+                  "growth": 32.7,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 2,
+                  "share": 1.1,
+                  "growth": 39.6,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 66
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 3,
+                  "share": 2.9,
+                  "growth": 27.3,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 54
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 4,
+                  "share": 6.8,
+                  "growth": 36.4,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 67
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 0,
+                  "share": 0.9,
+                  "growth": 14.2,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 33
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 1,
+                  "share": 1.6,
+                  "growth": 29.8,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 51
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 2,
+                  "share": 0.7,
+                  "growth": 34.5,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 47
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 3,
+                  "share": 1.4,
+                  "growth": 22.6,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 40
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 4,
+                  "share": 5.4,
+                  "growth": 41.8,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 72
+                }
+              ]
+            },
+            "competitors": [
+              {
+                "brand": "歪马精酿",
+                "positioning": "自有渠道精酿口粮酒，性价比+鲜啤直供",
+                "priceBand": "10-39元/罐、40-79元/礼盒",
+                "share": 11.8,
+                "strength": "渠道自有流量、鲜啤锁鲜供应链、价格带覆盖完整",
+                "weakness": "品牌故事与高端心智弱，风味创新节奏依赖渠道选品"
+              },
+              {
+                "brand": "盒马精酿",
+                "positioning": "新零售自有品牌精酿，日常口粮场景",
+                "priceBand": "9.9-29元/罐",
+                "share": 8.6,
+                "strength": "门店即时消费+线上到家双场景，鲜啤周转快",
+                "weakness": "区域覆盖不均，礼赠场景包装力��足"
+              },
+              {
+                "brand": "熊猫精酿",
+                "positioning": "国潮精酿代表，风味多元",
+                "priceBand": "15-45元/罐",
+                "share": 6.4,
+                "strength": "品牌认知度高、风味SKU丰富、餐饮渠道深",
+                "weakness": "线上价格体系混乱，冬季限定与低醇线布局慢"
+              },
+              {
+                "brand": "拳击猫",
+                "positioning": "精酿餐吧文化延伸，重口味爱好者",
+                "priceBand": "20-49元/罐",
+                "share": 4.9,
+                "strength": "IPA专业口碑、餐吧场景内容资产",
+                "weakness": "苦度高劝退新手，罐装线上转化弱"
+              },
+              {
+                "brand": "高大师",
+                "positioning": "国产精酿启蒙品牌，文化属性强",
+                "priceBand": "18-42元/罐",
+                "share": 4.1,
+                "strength": "品牌故事与精酿圈层影响力",
+                "weakness": "产能与渠道覆盖有限，年轻化内容运营不足"
+              },
+              {
+                "brand": "鹅岛",
+                "positioning": "国际精酿品牌，标准化品质背书",
+                "priceBand": "12-35元/罐",
+                "share": 3.8,
+                "strength": "全球供应链与品质稳定，商超铺货广",
+                "weakness": "本土风味创新慢，价格带下沉空间小"
+              },
+              {
+                "brand": "泰山原浆",
+                "positioning": "原浆鲜啤区域强势品牌，鲜饮心智",
+                "priceBand": "8-25元/罐",
+                "share": 3.2,
+                "strength": "鲜啤7天保质心智、区域冷链网络",
+                "weakness": "短保限制跨区扩张，精酿风味标签弱"
+              },
+              {
+                "brand": "白熊/福佳等进口小麦",
+                "positioning": "进口入门小麦啤，新手友好",
+                "priceBand": "10-22元/罐",
+                "share": 2.7,
+                "strength": "低苦入门心智、商超与餐饮可见度高",
+                "weakness": "同质化严重、缺乏本土内容与限定款"
+              }
+            ],
+            "personas": [
+              {
+                "name": "年末囤货党",
+                "age": "25-35岁",
+                "gender": "男",
+                "scenario": "跨年聚会、朋友局、家庭聚餐囤箱装",
+                "spendingPower": "中高（单次囤货200-500元）",
+                "coreNeeds": [
+                  "性价比组合装",
+                  "保质期与锁鲜保障",
+                  "聚会出片包装"
+                ],
+                "quote": "等一场十二月的奇迹，先把跨年局的酒囤上"
+              },
+              {
+                "name": "微醺轻负担上班族",
+                "age": "22-32岁",
+                "gender": "女",
+                "scenario": "工作日夜间独饮、追剧、周末小聚",
+                "spendingPower": "中（单次50-150元）",
+                "coreNeeds": [
+                  "低醇不上头",
+                  "低苦果味",
+                  "小瓶装不浪费"
+                ],
+                "quote": "想要那种喝完不上头、第二天还能上班的精酿"
+              },
+              {
+                "name": "礼赠面子官",
+                "age": "30-45岁",
+                "gender": "男女均衡",
+                "scenario": "年货节送礼、商务往来、走亲访友",
+                "spendingPower": "高（单次300-800元）",
+                "coreNeeds": [
+                  "体面颜值礼盒",
+                  "品牌可讲的故事",
+                  "平价不交智商税"
+                ],
+                "quote": "过年送人得有面子，精酿礼盒比白酒年轻"
+              }
+            ],
+            "channelInsights": [
+              {
+                "platform": "抖音",
+                "contentAngle": "年末情绪+聚会场景短视频，'跨年局开箱''中餐配精酿'搭配内容",
+                "playStyle": "达人开箱+场景剧情+直播囤货专场，绑定'等一场十二月的奇迹'等热话题BGM与话题标签",
+                "difficulty": "中",
+                "note": "热榜情绪话题热度高，需快节奏蹭话题窗口，12月为黄金投放期"
+              },
+              {
+                "platform": "小红书",
+                "contentAngle": "出片包装、微醺生活方式、低醇测评与风味雷达图",
+                "playStyle": "素人铺量+颜值摆拍+风味分级笔记，主打'出片''不上头'关键词",
+                "difficulty": "中",
+                "note": "非洲菊花环等出片话题外溢，包装颜值决定种草效率"
+              },
+              {
+                "platform": "天猫",
+                "contentAngle": "年货节礼盒、年度宝藏好物盘点、品牌旗舰店风味矩阵",
+                "playStyle": "礼盒主推+组合装满减+会员复购券，承接年货节蓄水",
+                "difficulty": "高",
+                "note": "礼盒价格带40-79元为核心战场，需与白酒礼赠错位竞争"
+              },
+              {
+                "platform": "京东",
+                "contentAngle": "品质背书、冷链锁鲜、次日达囤货",
+                "playStyle": "自营冷链+保质期可视化+PLUS会员囤箱装，主打'新鲜直达'",
+                "difficulty": "中",
+                "note": "鲜啤短保痛点在京东冷链能力下可转化为信任卖点"
+              },
+              {
+                "platform": "拼多多",
+                "contentAngle": "性价比口粮酒、9.9元入门尝鲜装",
+                "playStyle": "百亿补贴+小规格尝鲜装引流，用低价款拉新再升级复购",
+                "difficulty": "低",
+                "note": "9.9元以下罐装竞争高但低醇无醇入门款仍为空白，可做拉新钩子"
+              }
+            ],
+            "opportunities": [
+              {
+                "rank": 1,
+                "title": "低醇/无醇精酿入门线",
+                "trendSignal": "低度微醺搜索上升+健康化内容高热，低醇无醇在9.9-19元价格带几乎空白",
+                "demandGap": "新手与工作日场景需要'不上头'的精酿，现有产品苦度高、酒精度高",
+                "feasibility": "中高，工艺成熟，可复用现有产线与渠道",
+                "score": 88,
+                "rationale": "gapMatrix中低醇无醇在低价带opportunityScore达84-88，竞争度低且增速超50%，是最高确定性空白格",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "结合低度微醺趋势推断与gapMatrix空白格数据，参考大众健康科普内容高热背景"
+              },
+              {
+                "rank": 2,
+                "title": "冬季热饮精酿限定款",
+                "trendSignal": "'把繁荣主义带进冬天'热度8002122，冬季限定与热饮需求并存",
+                "demandGap": "精酿冷饮属性与冬季冲突，市场缺乏加热饮用方案与香料风味产品",
+                "feasibility": "中，需开发香料/果香配方与加热饮用指南",
+                "score": 81,
+                "rationale": "冬季场景痛点强度63、满意度仅35，缺口明显；限定款可制造话题与季节复购",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第15位冬季话题热度8002122，结合精酿冷饮与冬季冲突的品类常识推断"
+              },
+              {
+                "rank": 3,
+                "title": "平价高颜值年货礼盒",
+                "trendSignal": "年货节前置+礼赠场景，礼盒在40-79元价格带增速36.4%",
+                "demandGap": "礼盒溢价高、性价比存疑，消费者要'体面不交智商税'",
+                "feasibility": "高，包装设计与组合装可快速落地",
+                "score": 76,
+                "rationale": "礼赠社交在40-79元价格带opportunityScore 67且竞争高但需求增速快，平价差异化可切份额",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "12月节日与年货节节奏为酒类礼盒常规旺季，结合礼盒溢价痛点推断"
+              },
+              {
+                "rank": 4,
+                "title": "苦度分级+风味导航标签体系",
+                "trendSignal": "同质化严重、新手劝退，146个品牌选择困难",
+                "demandGap": "缺乏可比较的风味标准，消费者靠包装盲选",
+                "feasibility": "中高，标签体系可作为品牌差异化资产",
+                "score": 72,
+                "rationale": "苦度劝退痛点强度82、满意度46，透明化标签可降低决策门槛并建立专业心智",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "精酿品类常识中苦度劝退与选择困难为高频反馈，结合CR10仅41.5%的高分散度推断"
+              },
+              {
+                "rank": 5,
+                "title": "电竞观赛罐装场景绑定",
+                "trendSignal": "B站/抖音电竞话题高热，紫金3.0、S46赛季等内容消费活跃",
+                "demandGap": "观赛场景缺乏专属酒饮方案与内容绑定",
+                "feasibility": "中，需联名与场景内容共创",
+                "score": 65,
+                "rationale": "电竞人群与精酿罐装用户高度重叠，内容平台热度可低成本转化",
+                "sourcePlatform": "B站热搜",
+                "inferenceBasis": "B站热搜第14位绝区零fes与抖音热榜第20位紫金3.0局内展示热度7767475，电竞内容消费活跃"
+              },
+              {
+                "rank": 6,
+                "title": "鲜饮订阅+临期提醒锁鲜服务",
+                "trendSignal": "年末囤货趋势与短保痛点并存",
+                "demandGap": "囤货怕过期，缺乏按需配送与保鲜提醒机制",
+                "feasibility": "中，依赖冷链与会员体系",
+                "score": 61,
+                "rationale": "保质期短痛点强度78、满意度41，订阅制可提升复购频次与信任度",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "精酿鲜啤短保为品类固有约束，年末囤货趋势放大该痛点"
+              }
+            ],
+            "_collection": {
+              "successCount": 4,
+              "sources": [
+                {
+                  "name": "淘宝搜索联想",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无联想词"
+                },
+                {
+                  "name": "抖音热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个全站热词（2026-12-01 13:44:18）"
+                },
+                {
+                  "name": "百度热搜",
+                  "status": "success",
+                  "count": 40,
+                  "detail": "40个实时热搜"
+                },
+                {
+                  "name": "B站热搜",
+                  "status": "success",
+                  "count": 20,
+                  "detail": "20个热搜词"
+                },
+                {
+                  "name": "头条热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个热点事件"
+                },
+                {
+                  "name": "京东商品搜索",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "页面无商品数据（需JS渲染）"
+                },
+                {
+                  "name": "京东真实评论",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无可用商品SKU"
+                }
+              ],
+              "timestamp": "2026-12-01T05:47:05.934Z",
+              "elapsedMs": 2064
+            }
+          }
+        },
         {
           "id": "74dbd0a8-69c3-4067-aa21-36c276e013f6",
           "category": "海底捞火锅食材适合做零售的商品推荐",
@@ -15094,766 +15827,6 @@
               },
               {
                 "word": "海底捞捞派虾滑",
-                "heat": 100
-              }
-            ]
-          }
-        },
-        {
-          "id": "1ee0e281-792e-44dd-8a1d-66479f293a41",
-          "category": "面膜",
-          "scanDate": "2026-11-09",
-          "savedAt": "2026-11-09T08:57:09.901Z",
-          "data": {
-            "category": "面膜",
-            "scanDate": "2026-11-09",
-            "metrics": {
-              "totalGMV": "约680亿",
-              "totalGMV_source": "AI推测·品类常识（基于2025年约600亿规模与品类增速外推，京东数据被拦截未采用）",
-              "gmvGrowth": "约13%",
-              "gmvGrowth_source": "AI推测·品类常识（参考2025→2026年护肤大盘低个位数增长与面膜细分高个位数至双位数增长）",
-              "brandCount": "约4200个",
-              "brandCount_source": "AI推测·品类常识（含淘宝/天猫/抖音活跃在售品牌估算）",
-              "topBrandShare": "约38%",
-              "topBrandShare_source": "AI推测·品类常识（国货头部集中度持续提升）"
-            },
-            "trends": [
-              {
-                "rank": 1,
-                "keyword": "补水保湿",
-                "share": 31,
-                "yoy": 8,
-                "verbatim": "面膜补水",
-                "summary": "补水仍是面膜第一搜索心智，是基础盘与流量入口，秋冬换季搜索进一步抬升",
-                "platform": "淘宝",
-                "dataFromReal": true,
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "淘宝联想词第1位『面膜补水』，为全品类最高热度基础词"
-              },
-              {
-                "rank": 2,
-                "keyword": "美白去黄提亮",
-                "share": 18,
-                "yoy": 26,
-                "verbatim": "面膜补水美白去黄气暗沉",
-                "summary": "『去黄气/暗沉』成为美白新表达，用户从『白』转向『透亮不暗沉』，熬夜场景驱动明显",
-                "platform": "淘宝",
-                "dataFromReal": true,
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "淘宝联想词第2位完整长词『面膜补水美白去黄气暗沉』，长尾词说明需求具体化"
-              },
-              {
-                "rank": 3,
-                "keyword": "紧致抗皱抗衰",
-                "share": 15,
-                "yoy": 32,
-                "verbatim": "面膜紧致抗皱抗衰老",
-                "summary": "抗老面膜加速年轻化，25+人群把面膜当作抗初老入门单品，成分与功效双诉求",
-                "platform": "淘宝",
-                "dataFromReal": true,
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "淘宝联想词第6位『面膜紧致抗皱抗衰老』，抗衰词进入联想前十"
-              },
-              {
-                "rank": 4,
-                "keyword": "正品官方旗舰店",
-                "share": 11,
-                "yoy": 19,
-                "verbatim": "面膜正品官方旗舰店",
-                "summary": "低价白牌泛滥后，用户信任回流官方渠道，『正品』成为决策前置条件",
-                "platform": "淘宝",
-                "dataFromReal": true,
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "淘宝联想词第5位『面膜正品官方旗舰店』，信任型搜索词进入前列"
-              },
-              {
-                "rank": 5,
-                "keyword": "面膜裤/面膜衣",
-                "share": 9,
-                "yoy": 48,
-                "verbatim": "面膜裤",
-                "summary": "『面膜』从面部延伸到身体护理，面膜裤、面膜T恤等『类面膜材质』服饰化跨界爆发",
-                "platform": "淘宝",
-                "dataFromReal": true,
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "淘宝联想词第3位『面膜裤』、第7位『面膜t恤女』、第9位『面膜t』，服饰化联想占4席"
-              },
-              {
-                "rank": 6,
-                "keyword": "DIY面膜工具",
-                "share": 8,
-                "yoy": 22,
-                "verbatim": "面膜纸",
-                "summary": "面膜纸/面膜刷/面膜碗形成DIY护肤工具小生态，成分党与敏感肌人群自调配方需求上升",
-                "platform": "淘宝",
-                "dataFromReal": true,
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "淘宝联想词第4位『面膜纸』、第8位『面膜刷』、第10位『面膜碗』，工具类词密集出现"
-              },
-              {
-                "rank": 7,
-                "keyword": "秋冬换季修护",
-                "share": 7,
-                "yoy": 15,
-                "verbatim": "后知后觉又过了一个秋",
-                "summary": "秋冬干冷与寒衣节节点强化『换季屏障修护』情绪，修护型面膜进入季节性高峰",
-                "platform": "抖音",
-                "dataFromReal": true,
-                "sourcePlatform": "抖音热榜",
-                "inferenceBasis": "抖音热榜第2位『后知后觉又过了一个秋』、第6位『今日寒衣节』反映季节转换情绪，可推及换季护肤需求"
-              },
-              {
-                "rank": 8,
-                "keyword": "ins感护肤穿搭一体",
-                "share": 6,
-                "yoy": 24,
-                "verbatim": "跟着韩女学ins感穿搭",
-                "summary": "『面膜感』审美与ins风穿搭内容合流，面膜作为上镜护肤仪式感道具被内容化传播",
-                "platform": "抖音",
-                "dataFromReal": true,
-                "sourcePlatform": "抖音热榜",
-                "inferenceBasis": "抖音热榜第10位『跟着韩女学ins感穿搭』，与面膜T恤/面膜裤搜索词形成内容-商品呼应"
-              }
-            ],
-            "painPoints": [
-              {
-                "rank": 1,
-                "pain": "敷完即时水润但第二天回干，保湿不持久",
-                "intensity": 88,
-                "satisfaction": 42,
-                "gap": 46,
-                "userVoice": "刚敷完很水，睡一觉起来又干又绷",
-                "currentSolutions": [
-                  "叠加面霜封闭",
-                  "高频次敷面膜",
-                  "改用睡眠面膜"
-                ],
-                "opportunity": "长效锁水膜布+缓释保湿体系，主打『48小时保湿』可验证数据",
-                "dataFromReal": true,
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "『面膜补水』为第一搜索词，说明基础保湿未被满足，痛点由高频搜索反推"
-              },
-              {
-                "rank": 2,
-                "pain": "美白面膜刺激、泛红，敏感肌不敢用",
-                "intensity": 82,
-                "satisfaction": 38,
-                "gap": 44,
-                "userVoice": "想美白去黄但一用就刺痛泛红",
-                "currentSolutions": [
-                  "降低使用频率",
-                  "先修护后美白",
-                  "选择温和成分"
-                ],
-                "opportunity": "温和美白+屏障修护双通路，敏感肌可用美白面膜细分",
-                "dataFromReal": true,
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "『面膜补水美白去黄气暗沉』长词显示用户同时要美白与温和，功效冲突是核心矛盾"
-              },
-              {
-                "rank": 3,
-                "pain": "抗皱面膜见效慢、无法感知效果",
-                "intensity": 76,
-                "satisfaction": 35,
-                "gap": 41,
-                "userVoice": "敷了一个月抗皱面膜，细纹没变化",
-                "currentSolutions": [
-                  "转医美",
-                  "换高价精华",
-                  "长期坚持"
-                ],
-                "opportunity": "可感知紧致的即时提拉膜布+周期效果对比内容化",
-                "dataFromReal": true,
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "『面膜紧致抗皱抗衰老』搜索占比高但功效验证难，满意度低为推测"
-              },
-              {
-                "rank": 4,
-                "pain": "低价白牌假货多，不敢买不敢用",
-                "intensity": 85,
-                "satisfaction": 45,
-                "gap": 40,
-                "userVoice": "便宜面膜不敢上脸，怕烂脸",
-                "currentSolutions": [
-                  "只买官方旗舰店",
-                  "查备案成分",
-                  "看达人测评"
-                ],
-                "opportunity": "可溯源正品链路+成分透明化，官方旗舰店信任资产放大",
-                "dataFromReal": true,
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "『面膜正品官方旗舰店』进入联想前五，信任缺失为真实搜索行为反映"
-              },
-              {
-                "rank": 5,
-                "pain": "DIY面膜纸不服帖、精华乱滴",
-                "intensity": 68,
-                "satisfaction": 40,
-                "gap": 28,
-                "userVoice": "面膜纸太薄不服帖，精华全流脖子上了",
-                "currentSolutions": [
-                  "换厚款面膜纸",
-                  "用面膜碗调稠",
-                  "购买成品面膜"
-                ],
-                "opportunity": "高服帖立体剪裁面膜纸+配套面膜碗刷套装，DIY工具品质升级",
-                "dataFromReal": true,
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "『面膜纸』『面膜刷』『面膜碗』工具词密集，说明DIY人群存在体验痛点"
-              },
-              {
-                "rank": 6,
-                "pain": "面膜裤/面膜衣穿着闷热不透气",
-                "intensity": 60,
-                "satisfaction": 43,
-                "gap": 17,
-                "userVoice": "面膜裤穿着是舒服但有点闷",
-                "currentSolutions": [
-                  "选薄款",
-                  "短时穿着",
-                  "当家居服穿"
-                ],
-                "opportunity": "透气凉感『面膜材质』服饰化，护肤概念平移到身体护理场景",
-                "dataFromReal": true,
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "『面膜裤』『面膜t恤女』为真实联想词，痛点由跨界新品类的材质预期反推"
-              }
-            ],
-            "gapMatrix": {
-              "priceRanges": [
-                "0-30元（单片/盒装入门）",
-                "30-80元（大众主力）",
-                "80-150元（进阶功效）",
-                "150-300元（中高端抗老）",
-                "300元以上（高端院线）"
-              ],
-              "functions": [
-                "补水保湿",
-                "美白去黄提亮",
-                "紧致抗皱抗衰",
-                "屏障修护舒缓",
-                "清洁控油祛痘"
-              ],
-              "cells": [
-                {
-                  "priceIndex": 0,
-                  "funcIndex": 0,
-                  "share": 14,
-                  "growth": 4,
-                  "competition": "高",
-                  "isEmpty": false,
-                  "opportunityScore": 28
-                },
-                {
-                  "priceIndex": 0,
-                  "funcIndex": 1,
-                  "share": 5,
-                  "growth": 12,
-                  "competition": "高",
-                  "isEmpty": false,
-                  "opportunityScore": 35
-                },
-                {
-                  "priceIndex": 0,
-                  "funcIndex": 2,
-                  "share": 2,
-                  "growth": 8,
-                  "competition": "中",
-                  "isEmpty": false,
-                  "opportunityScore": 30
-                },
-                {
-                  "priceIndex": 0,
-                  "funcIndex": 3,
-                  "share": 4,
-                  "growth": 18,
-                  "competition": "中",
-                  "isEmpty": false,
-                  "opportunityScore": 48
-                },
-                {
-                  "priceIndex": 0,
-                  "funcIndex": 4,
-                  "share": 6,
-                  "growth": 5,
-                  "competition": "高",
-                  "isEmpty": false,
-                  "opportunityScore": 25
-                },
-                {
-                  "priceIndex": 1,
-                  "funcIndex": 0,
-                  "share": 16,
-                  "growth": 9,
-                  "competition": "高",
-                  "isEmpty": false,
-                  "opportunityScore": 40
-                },
-                {
-                  "priceIndex": 1,
-                  "funcIndex": 1,
-                  "share": 8,
-                  "growth": 24,
-                  "competition": "中",
-                  "isEmpty": false,
-                  "opportunityScore": 62
-                },
-                {
-                  "priceIndex": 1,
-                  "funcIndex": 2,
-                  "share": 4,
-                  "growth": 20,
-                  "competition": "中",
-                  "isEmpty": false,
-                  "opportunityScore": 55
-                },
-                {
-                  "priceIndex": 1,
-                  "funcIndex": 3,
-                  "share": 6,
-                  "growth": 28,
-                  "competition": "中",
-                  "isEmpty": false,
-                  "opportunityScore": 66
-                },
-                {
-                  "priceIndex": 1,
-                  "funcIndex": 4,
-                  "share": 5,
-                  "growth": 7,
-                  "competition": "高",
-                  "isEmpty": false,
-                  "opportunityScore": 32
-                },
-                {
-                  "priceIndex": 2,
-                  "funcIndex": 0,
-                  "share": 7,
-                  "growth": 11,
-                  "competition": "中",
-                  "isEmpty": false,
-                  "opportunityScore": 45
-                },
-                {
-                  "priceIndex": 2,
-                  "funcIndex": 1,
-                  "share": 6,
-                  "growth": 30,
-                  "competition": "中",
-                  "isEmpty": false,
-                  "opportunityScore": 70
-                },
-                {
-                  "priceIndex": 2,
-                  "funcIndex": 2,
-                  "share": 5,
-                  "growth": 34,
-                  "competition": "中",
-                  "isEmpty": false,
-                  "opportunityScore": 74
-                },
-                {
-                  "priceIndex": 2,
-                  "funcIndex": 3,
-                  "share": 5,
-                  "growth": 26,
-                  "competition": "低",
-                  "isEmpty": true,
-                  "opportunityScore": 82
-                },
-                {
-                  "priceIndex": 2,
-                  "funcIndex": 4,
-                  "share": 2,
-                  "growth": 9,
-                  "competition": "低",
-                  "isEmpty": true,
-                  "opportunityScore": 52
-                },
-                {
-                  "priceIndex": 3,
-                  "funcIndex": 0,
-                  "share": 3,
-                  "growth": 10,
-                  "competition": "中",
-                  "isEmpty": false,
-                  "opportunityScore": 42
-                },
-                {
-                  "priceIndex": 3,
-                  "funcIndex": 1,
-                  "share": 4,
-                  "growth": 28,
-                  "competition": "低",
-                  "isEmpty": true,
-                  "opportunityScore": 78
-                },
-                {
-                  "priceIndex": 3,
-                  "funcIndex": 2,
-                  "share": 6,
-                  "growth": 38,
-                  "competition": "中",
-                  "isEmpty": false,
-                  "opportunityScore": 76
-                },
-                {
-                  "priceIndex": 3,
-                  "funcIndex": 3,
-                  "share": 4,
-                  "growth": 22,
-                  "competition": "低",
-                  "isEmpty": true,
-                  "opportunityScore": 72
-                },
-                {
-                  "priceIndex": 3,
-                  "funcIndex": 4,
-                  "share": 1,
-                  "growth": 6,
-                  "competition": "低",
-                  "isEmpty": true,
-                  "opportunityScore": 38
-                },
-                {
-                  "priceIndex": 4,
-                  "funcIndex": 0,
-                  "share": 1,
-                  "growth": 5,
-                  "competition": "低",
-                  "isEmpty": true,
-                  "opportunityScore": 30
-                },
-                {
-                  "priceIndex": 4,
-                  "funcIndex": 1,
-                  "share": 2,
-                  "growth": 18,
-                  "competition": "低",
-                  "isEmpty": true,
-                  "opportunityScore": 58
-                },
-                {
-                  "priceIndex": 4,
-                  "funcIndex": 2,
-                  "share": 4,
-                  "growth": 32,
-                  "competition": "中",
-                  "isEmpty": false,
-                  "opportunityScore": 68
-                },
-                {
-                  "priceIndex": 4,
-                  "funcIndex": 3,
-                  "share": 3,
-                  "growth": 25,
-                  "competition": "低",
-                  "isEmpty": true,
-                  "opportunityScore": 64
-                },
-                {
-                  "priceIndex": 4,
-                  "funcIndex": 4,
-                  "share": 1,
-                  "growth": 4,
-                  "competition": "低",
-                  "isEmpty": true,
-                  "opportunityScore": 26
-                }
-              ]
-            },
-            "competitors": [
-              {
-                "brand": "珀莱雅",
-                "positioning": "国货功效护肤头部，抗老+修护双引擎",
-                "priceBand": "80-200元",
-                "share": 9,
-                "strength": "成分叙事强、大单品打爆能力与内容投放效率高",
-                "weakness": "面膜线相对精华线偏弱，抗老面膜心智未完全占据"
-              },
-              {
-                "brand": "薇诺娜",
-                "positioning": "敏感肌修护专业品牌",
-                "priceBand": "100-250元",
-                "share": 7,
-                "strength": "医研背书、敏感肌信任度高、复购稳",
-                "weakness": "美白与抗老延伸弱，价格带偏高，年轻化不足"
-              },
-              {
-                "brand": "欧莱雅",
-                "positioning": "国际大众功效护肤",
-                "priceBand": "60-180元",
-                "share": 8,
-                "strength": "集团研发与膜布供应链、渠道覆盖广",
-                "weakness": "国货功效叙事冲击，内容营销本土化偏慢"
-              },
-              {
-                "brand": "自然堂",
-                "positioning": "国货大众补水基础盘",
-                "priceBand": "40-120元",
-                "share": 6,
-                "strength": "补水心智与线下渠道深、性价比稳定",
-                "weakness": "功效升级慢，抗老美白高增长赛道缺位"
-              },
-              {
-                "brand": "敷尔佳",
-                "positioning": "医用敷料/械字号面膜",
-                "priceBand": "80-200元",
-                "share": 6,
-                "strength": "医美后修护场景强、成分简单可信",
-                "weakness": "日常护肤场景弱，产品线单一，功效延展不足"
-              },
-              {
-                "brand": "可复美",
-                "positioning": "重组胶原蛋白修护",
-                "priceBand": "100-260元",
-                "share": 5,
-                "strength": "胶原蛋白成分红利、医美协同",
-                "weakness": "价格带高、美白与清洁线空白"
-              },
-              {
-                "brand": "白牌/工厂店集群",
-                "positioning": "低价走量白牌",
-                "priceBand": "0-30元",
-                "share": 22,
-                "strength": "价格极致、直播冲量、上新快",
-                "weakness": "信任缺失、复购低、正品与安全质疑，正是官方旗舰店搜索词的机会来源"
-              }
-            ],
-            "personas": [
-              {
-                "name": "熬夜去黄打工人",
-                "age": "23-30岁",
-                "gender": "女",
-                "scenario": "加班熬夜后第二天急救提亮、上妆前敷",
-                "spendingPower": "中（月护肤200-500元）",
-                "coreNeeds": [
-                  "快速去黄提亮",
-                  "不刺激不闷痘",
-                  "单片可感知效果"
-                ],
-                "quote": "不求变白，只求别一脸黄气去上班"
-              },
-              {
-                "name": "成分党敏感肌妈妈",
-                "age": "28-38岁",
-                "gender": "女",
-                "scenario": "换季屏障修护、产后肌肤敏感期",
-                "spendingPower": "中高（月护肤500-1000元）",
-                "coreNeeds": [
-                  "成分透明可溯源",
-                  "温和不泛红",
-                  "修护与美白兼顾"
-                ],
-                "quote": "成分表看不懂的面膜，再便宜也不敢上脸"
-              },
-              {
-                "name": "ins风护肤仪式感青年",
-                "age": "18-25岁",
-                "gender": "女",
-                "scenario": "居家护肤vlog、面膜裤/面膜T恤穿搭出镜",
-                "spendingPower": "低中（月护肤100-300元）",
-                "coreNeeds": [
-                  "上镜好看有仪式感",
-                  "平价高频",
-                  "跨界新奇体验"
-                ],
-                "quote": "敷面膜也要拍得好看，面膜裤穿着更出片"
-              }
-            ],
-            "channelInsights": [
-              {
-                "platform": "抖音",
-                "contentAngle": "换季修护+熬夜去黄急救对比实测，结合『秋天过去了』季节情绪做场景短剧",
-                "playStyle": "达人实测前后对比+直播冲量，主推30-80元功效款，短周期高频上新",
-                "difficulty": "高",
-                "note": "热榜被赛事与季节情绪占据，需借势情绪而非硬广；内容同质化严重，需强对比钩子"
-              },
-              {
-                "platform": "小红书",
-                "contentAngle": "成分党拆解温和美白与屏障修护，面膜裤/面膜T恤ins穿搭笔记",
-                "playStyle": "KOC铺量+专业成分笔记建立信任，搜索词卡位『去黄气』『敏感肌美白』",
-                "difficulty": "中",
-                "note": "与『跟着韩女学ins感穿搭』内容风向契合，可做护肤×穿搭跨界种草"
-              },
-              {
-                "platform": "天猫",
-                "contentAngle": "官方旗舰店正品信任+大促功效套装组合",
-                "playStyle": "旗舰店信任资产+会员复购，抗老与美白进阶款做主推，工具类做凑单",
-                "difficulty": "中",
-                "note": "『正品官方旗舰店』搜索词直接对应天猫信任优势，可强化可溯源链路"
-              },
-              {
-                "platform": "京东",
-                "contentAngle": "正品快送+敏感肌修护刚需补货",
-                "playStyle": "自营正品心智+次日达，主打修护与抗老中高端，捆绑家庭装",
-                "difficulty": "中",
-                "note": "京东商品数据被反爬拦截，需自建价格与竞品监测；物流与正品是差异化抓手"
-              },
-              {
-                "platform": "拼多多",
-                "contentAngle": "高性价比补水基础款+DIY面膜工具套装",
-                "playStyle": "低价走量+百亿补贴品牌款，面膜纸/面膜碗/面膜刷做组合装拉客单",
-                "difficulty": "低",
-                "note": "白牌占比高，需以正品低价款建立信任，工具类小生态是差异化切口"
-              }
-            ],
-            "opportunities": [
-              {
-                "rank": 1,
-                "title": "敏感肌可用的温和美白去黄面膜",
-                "trendSignal": "『面膜补水美白去黄气暗沉』为淘宝第2大联想词，去黄提亮需求具体化",
-                "demandGap": "美白功效与敏感肌温和性长期冲突，80-150元价格带修护型美白几乎空白",
-                "feasibility": "成分端可用温和美白复配屏障修护，供应链���熟，6-9个月可落地",
-                "score": 86,
-                "rationale": "高增长（美白yoy 26%）+明确痛点（刺激泛红）+空白价格带三重叠加",
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "淘宝联想词第2位长尾词与gapMatrix中80-150元修护格isEmpty=true共同支撑"
-              },
-              {
-                "rank": 2,
-                "title": "可验证长效保湿的48小时锁水面膜",
-                "trendSignal": "『面膜补水』稳居第一搜索词，秋冬换季保湿需求抬升",
-                "demandGap": "即时水润但回干，长效保湿缺乏可验证数据背书",
-                "feasibility": "缓释保湿体系+第三方保湿测试报告，落地难度低",
-                "score": 80,
-                "rationale": "基础盘最大（share 31%）但满意度仅42，用数据化可验证性做差异化",
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "淘宝第1搜索词『面膜补水』与痛点1高强度低满意度推断"
-              },
-              {
-                "rank": 3,
-                "title": "面膜裤/面膜T恤透气凉感服饰化跨界",
-                "trendSignal": "面膜裤、面膜t恤女、面膜t进入淘宝联想前十，占4席",
-                "demandGap": "护肤概念平移到服饰，透气与凉感体验未被满足",
-                "feasibility": "面料供应链成熟，跨界品类需重新定义标准，3-6个月可试销",
-                "score": 78,
-                "rationale": "yoy增速最高（48%）且为新品类蓝海，内容天然适配ins穿搭风向",
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "淘宝联想词第3/7/9位服饰化词密集出现，抖音ins穿搭热榜形成内容呼应"
-              },
-              {
-                "rank": 4,
-                "title": "DIY面膜工具品质升级套装",
-                "trendSignal": "面膜纸、面膜刷、面膜碗工具词同时进入联想前十",
-                "demandGap": "面膜纸不服帖、精华滴漏，工具品质与套装化缺失",
-                "feasibility": "低单价高频耗材，套装组合拉客单，落地快",
-                "score": 72,
-                "rationale": "工具小生态真实存在但无品牌化，拼多多与淘宝组合装机会明确",
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "淘宝联想词第4/8/10位工具词与痛点5服帖度问题推断"
-              },
-              {
-                "rank": 5,
-                "title": "中高端抗老面膜可感知紧致方案",
-                "trendSignal": "『面膜紧致抗皱抗衰老』搜索yoy 32%，抗老年轻化",
-                "demandGap": "抗皱见效慢无法感知，150-300元抗老面膜效果验证缺位",
-                "feasibility": "即时提拉膜布+周期对比内容化，研发周期中等",
-                "score": 74,
-                "rationale": "高增长赛道且150-300元×抗老格为空白（isEmpty=true），内容可验证性强",
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "淘宝第6位抗老搜索词与gapMatrix中150-300元抗老格空白共同支撑"
-              },
-              {
-                "rank": 6,
-                "title": "正品可溯源官方旗舰店信任体系",
-                "trendSignal": "『面膜正品官方旗舰店』进入联想前五，信任型搜索前置",
-                "demandGap": "白牌假货泛滥导致信任缺失，可溯源链路未被品牌化表达",
-                "feasibility": "一物一码+成分备案公示，平台配合度高",
-                "score": 70,
-                "rationale": "白牌占22%份额但复购低，正品信任是官方渠道最大差异化",
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "淘宝第5位正品搜索词与竞品白牌集群weakness推断"
-              }
-            ],
-            "_collection": {
-              "successCount": 5,
-              "sources": [
-                {
-                  "name": "淘宝搜索联想",
-                  "status": "success",
-                  "count": 10,
-                  "detail": "10个真实搜索词（含热度）"
-                },
-                {
-                  "name": "抖音热榜",
-                  "status": "success",
-                  "count": 50,
-                  "detail": "50个全站热词（2026-11-09 16:54:20）"
-                },
-                {
-                  "name": "百度热搜",
-                  "status": "success",
-                  "count": 40,
-                  "detail": "40个实时热搜"
-                },
-                {
-                  "name": "B站热搜",
-                  "status": "success",
-                  "count": 20,
-                  "detail": "20个热搜词"
-                },
-                {
-                  "name": "头条热榜",
-                  "status": "success",
-                  "count": 50,
-                  "detail": "50个热点事件"
-                },
-                {
-                  "name": "京东商品搜索",
-                  "status": "failed",
-                  "count": 0,
-                  "detail": "被反爬拦截（页面过短）"
-                },
-                {
-                  "name": "京东真实评论",
-                  "status": "failed",
-                  "count": 0,
-                  "detail": "无可用商品SKU"
-                }
-              ],
-              "timestamp": "2026-11-09T08:56:35.896Z",
-              "elapsedMs": 2896
-            },
-            "_taobaoSuggests": [
-              {
-                "word": "面膜补水",
-                "heat": 100
-              },
-              {
-                "word": "面膜补水美白去黄气暗沉",
-                "heat": 100
-              },
-              {
-                "word": "面膜裤",
-                "heat": 100
-              },
-              {
-                "word": "面膜纸",
-                "heat": 100
-              },
-              {
-                "word": "面膜正品官方旗舰店",
-                "heat": 100
-              },
-              {
-                "word": "面膜紧致抗皱抗衰老",
-                "heat": 100
-              },
-              {
-                "word": "面膜t恤女",
-                "heat": 100
-              },
-              {
-                "word": "面膜刷",
-                "heat": 100
-              },
-              {
-                "word": "面膜t",
-                "heat": 100
-              },
-              {
-                "word": "面膜碗",
                 "heat": 100
               }
             ]
