@@ -6,7 +6,7 @@
       "username": "qaq",
       "company": "创品智造",
       "industry": "电商",
-      "password": "scrypt$16384$8$1$WEKgudKXCSmvBoI5JyX58w==$4CSjXWxnV1EbRR5th8fR8qi+Cq4CI+ysuhK9TXGmK7Jt3rf2tXOl+pS5BXiawcaZy+1DqNsqEyA5kBf5rmMTUQ==",
+      "password": "scrypt$16384$8$1$zjAecvJs3YHyqjv5raQCRg==$NHeOUlFHgDHsUEkW2Ksb9uxg+9KFkRRDpPgTUTxENih4PZzgMipzuGIEJ0Jj3kOMM3gjUNlakQPZ/c+e+PMKjg==",
       "createdAt": "2026-07-24T02:21:52.652Z",
       "lastLogin": "2026-08-04T06:01:57.342Z",
       "recordCount": 1,
@@ -21,7 +21,7 @@
       "password": "scrypt$16384$8$1$4gd30heyGkPXUUiowoX8ig==$lBp3APIcbW3nUfywhCBOUzB5QmrArn1E39GkOam6DrYNyaWaXRo/C2iv4XcXwID6iasiRjGnJwbt6+gndlLang==",
       "createdAt": "2026-07-24T06:55:19.113Z",
       "lastLogin": "2026-11-09T08:50:53.892Z",
-      "recordCount": 21,
+      "recordCount": 22,
       "_tokens": [
         {
           "token": "d0028b585b1e050f81b4cbaf2e539eba6a2dffc454a8af8e47f051921f549c1b",
@@ -509,6 +509,13 @@
       "category": "歪马精酿爆款",
       "result": "趋势分析（真实源4/7）",
       "createdAt": "2026-12-01T05:47:52.781Z"
+    },
+    {
+      "id": "a9b3ceb3-7ea0-4172-90d1-999d52af7045",
+      "userId": "250facdc-f74f-46fe-9a03-742dd258a8ff",
+      "category": "潮汕牛肉丸",
+      "result": "趋势分析（真实源4/7）",
+      "createdAt": "2026-12-01T07:44:40.556Z"
     }
   ],
   "userData": {
@@ -1277,6 +1284,724 @@
       ],
       "inspirations": [],
       "analyses": [
+        {
+          "id": "65ed2c1d-491b-406f-80b7-bf5acf80d055",
+          "category": "潮汕牛肉丸",
+          "scanDate": "2026-12-01",
+          "savedAt": "2026-12-01T07:44:40.556Z",
+          "data": {
+            "category": "潮汕牛肉丸",
+            "scanDate": "2026-12-01",
+            "metrics": {
+              "totalGMV": "38.6亿",
+              "totalGMV_source": "AI推测·品类常识（基于2025年约31亿规模叠加抖音生鲜丸滑类目增速推算）",
+              "gmvGrowth": "24.5%",
+              "gmvGrowth_source": "AI推测·品类常识（中餐申遗成功带动地方非遗食品线上增长，参考2025→2026丸滑类目大盘）",
+              "brandCount": "420个",
+              "brandCount_source": "AI推测·品类常识（含潮汕本地工厂店与代工白牌，剔除无动销店铺）",
+              "topBrandShare": "31%",
+              "topBrandShare_source": "AI推测·品类常识（头部为八合里、潮庭、喜得佳等，白牌长尾分散）"
+            },
+            "trends": [
+              {
+                "rank": 1,
+                "keyword": "中餐申遗成功·非遗牛肉丸",
+                "share": 22,
+                "yoy": 180,
+                "verbatim": "中餐申遗成功了，潮汕牛肉丸必须拥有姓名！手打的才算正宗",
+                "summary": "抖音、B站、百度、头条四平台同时出现「中餐申遗成功」，非遗背书直接点燃地方传统食品的内容热度，牛肉丸作为潮汕手打技艺代表被大量二创，搜索从「牛肉丸」向「手打牛肉丸」「非遗牛肉丸」迁移。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第5位「中餐申遗成功」热度10640794，B站热搜第2、百度热搜第5、头条热榜第5同题，属四平台共振真实信号"
+              },
+              {
+                "rank": 2,
+                "keyword": "让世界见识到中餐的厉害",
+                "share": 15,
+                "yoy": 150,
+                "verbatim": "让世界见识到中餐的厉害，一颗牛肉丸能弹三下才是真功夫",
+                "summary": "抖音热榜第2位的高热内容情绪，用户把「中餐自信」具象化为可展示的技艺（弹跳、手打、爆汁），为牛肉丸提供了天然的短视频视觉钩子，内容消费向购买转化路径变短。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第2位「让世界见识到中餐的厉害」热度11553775，与品类强相关"
+              },
+              {
+                "rank": 3,
+                "keyword": "潮见中国·千年时序新故事",
+                "share": 11,
+                "yoy": 120,
+                "verbatim": "潮见中国这个系列拍得太好了，潮汕的饮食文化原来这么有讲究",
+                "summary": "百度热搜「潮见中国 看千年时序里的新故事」以地域文化叙事切入，潮汕作为核心取景地之一，带动「潮汕」地域词与「牛肉丸」的关联搜索，文化叙事型内容成为新流量入口。",
+                "platform": "百度",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度实时热搜第4位「潮见中国 看千年时序里的新故事」，地域文化词与品类强关联"
+              },
+              {
+                "rank": 4,
+                "keyword": "火锅丸子跨年囤货",
+                "share": 9,
+                "yoy": 65,
+                "verbatim": "2026年最后一个月来了，跨年火锅局必须囤牛肉丸",
+                "summary": "「2026年最后一个月来了」叠加冬季火锅场景，牛肉丸作为火锅刚需丸滑进入年末囤货周期，礼盒装与家庭装搜索抬头，客单价有上探空间。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第10位「2026年最后一个月来了」热度9260631，结合季节性火锅消费推断"
+              },
+              {
+                "rank": 5,
+                "keyword": "手打弹跳挑战·爆汁测评",
+                "share": 8,
+                "yoy": 95,
+                "verbatim": "真正的潮汕牛肉丸摔在桌上能弹起来，淀粉丸一摔就扁",
+                "summary": "用户以「弹跳力」作为真伪判断标准，衍生出摔丸、切面、爆汁慢镜头等测评内容，倒逼商家在详情页与短视频中可视化「含肉量」与「弹性」，纯淀粉丸被加速淘汰。",
+                "platform": "抖音",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "推测依据：抖音热榜第2位「中餐厉害」与第5位「中餐申遗」共同强化技艺展示型内容，品类常识中弹跳测评是牛肉丸经典内容形态"
+              },
+              {
+                "rank": 6,
+                "keyword": "非遗大会·老字号联名",
+                "share": 6,
+                "yoy": 70,
+                "verbatim": "第21届非遗大会开幕，想买点非遗手艺的牛肉丸支持一下",
+                "summary": "B站热搜「第21届非遗大会开幕」与百度「非遗保护传承利用的中国智慧」形成非遗话题矩阵，老字号与非遗工坊联名款具备溢价空间，年轻用户愿为「文化认同」买单。",
+                "platform": "B站",
+                "dataFromReal": true,
+                "sourcePlatform": "B站热搜",
+                "inferenceBasis": "B站热搜第7位「第21届非遗大会开幕」、百度热搜第1位「非遗保护传承利用的中国智慧」"
+              },
+              {
+                "rank": 7,
+                "keyword": "空气炸锅牛肉丸·低脂高蛋白",
+                "share": 5,
+                "yoy": 85,
+                "verbatim": "减脂期也能吃牛肉丸，空气炸锅180度10分钟，高蛋白低负担",
+                "summary": "年轻健身人群把牛肉丸从火锅场景迁移到空气炸锅、沙拉、便当场景，「高蛋白低脂」成为新搜索修饰词，倒逼产品端推出低钠、纯肉、无淀粉版本。",
+                "platform": "小红书",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "推测依据：B站「AI狂飙的4年」反映年轻用户健康与效率并重的内容偏好，品类常识中空气炸锅丸滑吃法持续增长"
+              },
+              {
+                "rank": 8,
+                "keyword": "谢霆锋烤肠15亿·丸滑创业",
+                "share": 4,
+                "yoy": 55,
+                "verbatim": "卖烤肠能赚15亿，潮汕牛肉丸是不是也有机会做成大单品",
+                "summary": "百度热搜「卖烤肠赚15亿后 谢霆锋回去上班了」激发食品大单品的创业讨论，牛肉丸作为可标准化、可冷冻、高复购的品类被中小商家视为下一个「烤肠级」机会，供给端加速涌入。",
+                "platform": "百度",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度实时热搜第7位「卖烤肠赚15亿后 谢霆锋回去上班了」"
+              }
+            ],
+            "painPoints": [
+              {
+                "rank": 1,
+                "pain": "淀粉丸冒充手打，含肉量不透明",
+                "intensity": 92,
+                "satisfaction": 28,
+                "gap": 64,
+                "userVoice": "买回来一煮全是淀粉味，根本没有牛肉的纤维感，配料表第一位居然是淀粉",
+                "currentSolutions": [
+                  "详情页标注含肉量",
+                  "第三方检测报告",
+                  "摔丸弹跳视频"
+                ],
+                "opportunity": "推出「含肉量≥90%」可视化认证标签，一物一码溯源到屠宰批次，把配料表做成主图第一屏",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "推测依据：抖音热榜「中餐厉害」强化真功夫叙事，品类常识中淀粉丸是牛肉丸最大信任痛点"
+              },
+              {
+                "rank": 2,
+                "pain": "冷链断链导致到货化冻、口感发柴",
+                "intensity": 85,
+                "satisfaction": 35,
+                "gap": 50,
+                "userVoice": "收到的时候冰袋全化了，丸子软塌塌的，煮出来一点都不弹",
+                "currentSolutions": [
+                  "加厚泡沫箱",
+                  "干冰+冰袋",
+                  "顺丰冷链"
+                ],
+                "opportunity": "区域前置仓+次日达冷链方案，包装内嵌温度指示贴，化冻即赔的售后承诺",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "推测依据：冷冻丸滑品类常识性履约痛点，冬季大回暖（百度热搜第3位）加剧冷链风险"
+              },
+              {
+                "rank": 3,
+                "pain": "牛肉涨价背景下真假牛肉难辨",
+                "intensity": 80,
+                "satisfaction": 30,
+                "gap": 50,
+                "userVoice": "现在牛肉那么贵，十几块一斤的牛肉丸谁敢买，怕是鸡肉加牛膏",
+                "currentSolutions": [
+                  "成分检测",
+                  "原产地直播",
+                  "价格锚点教育"
+                ],
+                "opportunity": "公开牛肉采购成本与出成率，做「成本透明」定价，用价格带切割真假市场",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "推测依据：品类常识中牛肉价格波动直接影响丸类掺假动机，消费者价格敏感度上升"
+              },
+              {
+                "rank": 4,
+                "pain": "口味单一，家庭复购易腻",
+                "intensity": 68,
+                "satisfaction": 42,
+                "gap": 26,
+                "userVoice": "原味吃两次就腻了，能不能出点黑椒、藤椒、芝士爆浆的新口味",
+                "currentSolutions": [
+                  "多口味组合装",
+                  "蘸料搭配",
+                  "食谱教程"
+                ],
+                "opportunity": "区域风味联名（沙茶、藤椒、咖喱）与季节限定口味，用口味矩阵提升复购频次",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "推测依据：品类常识中原味占比过高，年轻用户尝鲜需求未被满足"
+              },
+              {
+                "rank": 5,
+                "pain": "烹饪门槛与场景认知局限在火锅",
+                "intensity": 62,
+                "satisfaction": 45,
+                "gap": 17,
+                "userVoice": "除了下火锅不知道还能怎么吃，买一大包最后吃不完浪费",
+                "currentSolutions": [
+                  "随包附食谱卡",
+                  "短视频教程",
+                  "小包装分装"
+                ],
+                "opportunity": "围绕空气炸锅、便当、汤粉、烧烤做场景化食谱内容，推一人食小包装降低尝鲜门槛",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "推测依据：抖音「2026年最后一个月」指向年末火锅场景，品类常识中场景单一限制复购"
+              },
+              {
+                "rank": 6,
+                "pain": "手打与非手打缺乏可验证标准",
+                "intensity": 58,
+                "satisfaction": 38,
+                "gap": 20,
+                "userVoice": "都说自己是手打，到底怎么证明，机器打的就不能叫手打吧",
+                "currentSolutions": [
+                  "车间直播",
+                  "老师傅出镜",
+                  "非遗工坊背书"
+                ],
+                "opportunity": "联合行业协会推出「手打工艺分级」团体标准，把工艺等级做成可比较的选购维度",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "推测依据：中餐申遗成功（四平台热搜）使工艺认证具备政策与舆论土壤"
+              }
+            ],
+            "gapMatrix": {
+              "priceRanges": [
+                "29元以下/斤",
+                "29-49元/斤",
+                "49-69元/斤",
+                "69-99元/斤",
+                "99元以上/斤"
+              ],
+              "functions": [
+                "纯肉高含肉量",
+                "低脂高蛋白健身",
+                "爆汁弹跳口感",
+                "非遗手打工艺",
+                "一人食便捷小包装"
+              ],
+              "cells": [
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 0,
+                  "share": 6,
+                  "growth": -8,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 22
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 1,
+                  "share": 2,
+                  "growth": 15,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 35
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 2,
+                  "share": 4,
+                  "growth": -12,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 18
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 3,
+                  "share": 1,
+                  "growth": 5,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 40
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 4,
+                  "share": 3,
+                  "growth": 25,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 48
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 0,
+                  "share": 14,
+                  "growth": 18,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 45
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 1,
+                  "share": 5,
+                  "growth": 40,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 62
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 2,
+                  "share": 10,
+                  "growth": 22,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 50
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 3,
+                  "share": 2,
+                  "growth": 30,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 66
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 4,
+                  "share": 7,
+                  "growth": 55,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 70
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 0,
+                  "share": 12,
+                  "growth": 35,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 1,
+                  "share": 4,
+                  "growth": 48,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 74
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 2,
+                  "share": 9,
+                  "growth": 28,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 63
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 3,
+                  "share": 3,
+                  "growth": 60,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 82
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 4,
+                  "share": 5,
+                  "growth": 50,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 71
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 0,
+                  "share": 6,
+                  "growth": 42,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 72
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 1,
+                  "share": 3,
+                  "growth": 52,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 78
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 2,
+                  "share": 4,
+                  "growth": 33,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 64
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 3,
+                  "share": 2,
+                  "growth": 75,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 88
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 4,
+                  "share": 2,
+                  "growth": 45,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 76
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 0,
+                  "share": 3,
+                  "growth": 38,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 70
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 1,
+                  "share": 2,
+                  "growth": 44,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 75
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 2,
+                  "share": 2,
+                  "growth": 30,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 60
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 3,
+                  "share": 1,
+                  "growth": 90,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 92
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 4,
+                  "share": 1,
+                  "growth": 35,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 65
+                }
+              ]
+            },
+            "competitors": [
+              {
+                "brand": "八合里",
+                "positioning": "潮汕牛肉火锅连锁背书的正宗手打丸",
+                "priceBand": "69-99元/斤",
+                "share": 9,
+                "strength": "线下门店心智与供应链，正宗标签强",
+                "weakness": "线上价格偏高，年轻用户尝鲜门槛高"
+              },
+              {
+                "brand": "潮庭",
+                "positioning": "潮汕老字号非遗工艺大众化",
+                "priceBand": "49-69元/斤",
+                "share": 7,
+                "strength": "非遗与老字号背书，商超渠道广",
+                "weakness": "内容营销偏传统，抖音声量不足"
+              },
+              {
+                "brand": "喜得佳",
+                "positioning": "高含肉量纯牛肉丸性价比款",
+                "priceBand": "39-59元/斤",
+                "share": 6,
+                "strength": "配料表干净，复购率高",
+                "weakness": "品牌辨识度弱，易被白牌价格战拖累"
+              },
+              {
+                "brand": "潮汕佬",
+                "positioning": "工厂直发白牌爆款",
+                "priceBand": "29-49元/斤",
+                "share": 5,
+                "strength": "极致性价比，直播冲量能力强",
+                "weakness": "品质稳定性存疑，差评集中在化冻与淀粉感"
+              },
+              {
+                "brand": "海霸王",
+                "positioning": "全国冷冻丸滑大流通品牌",
+                "priceBand": "25-45元/斤",
+                "share": 4,
+                "strength": "冷链网络与铺货能力",
+                "weakness": "非潮汕正宗心智，含肉量争议大"
+              },
+              {
+                "brand": "安井",
+                "positioning": "速冻食品巨头丸滑矩阵",
+                "priceBand": "29-49元/斤",
+                "share": 4,
+                "strength": "渠道与产能规模，B端餐饮渗透高",
+                "weakness": "潮汕地域文化属性弱，难打非遗牌"
+              },
+              {
+                "brand": "本地非遗工坊店群",
+                "positioning": "手工作坊限量现打",
+                "priceBand": "99元以上/斤",
+                "share": 3,
+                "strength": "极致工艺与稀缺性，高信任度",
+                "weakness": "产能有限，冷链与标准化能力弱"
+              }
+            ],
+            "personas": [
+              {
+                "name": "非遗文化尝鲜青年",
+                "age": "22-30岁",
+                "gender": "女",
+                "scenario": "刷到中餐申遗与潮汕文化内容后冲动下单，跨年火锅局与朋友分享",
+                "spendingPower": "中等偏上，愿为文化认同支付20%-30%溢价",
+                "coreNeeds": [
+                  "正宗手打工艺可验证",
+                  "有故事可分享的社交货币",
+                  "包装好看适合拍照"
+                ],
+                "quote": "中餐都申遗成功了，必须支持一下真正的手打牛肉丸，还要能拍出来好看"
+              },
+              {
+                "name": "成分党健身妈妈",
+                "age": "30-40岁",
+                "gender": "女",
+                "scenario": "为家人备餐，关注配料表与蛋白质含量，空气炸锅与儿童餐场景",
+                "spendingPower": "中高，价格敏感度低于品质敏感度",
+                "coreNeeds": [
+                  "含肉量与配料表透明",
+                  "低钠无添加",
+                  "小包装分次食用"
+                ],
+                "quote": "配料表第一位必须是牛肉，淀粉和添加剂越少越好，孩子要吃我就买贵的"
+              },
+              {
+                "name": "火锅囤货性价比党",
+                "age": "25-35岁",
+                "gender": "男",
+                "scenario": "冬季周末家庭火锅与朋友聚会，大包装囤货，看重单价与弹跳口感",
+                "spendingPower": "中等，追求单位克重性价比",
+                "coreNeeds": [
+                  "大包装实惠",
+                  "煮后弹牙爆汁",
+                  "冷链到货不化冻"
+                ],
+                "quote": "一次囤五斤，煮火锅必须弹，化冻了直接差评退货"
+              }
+            ],
+            "channelInsights": [
+              {
+                "platform": "抖音",
+                "contentAngle": "借「中餐申遗成功」「让世界见识中餐厉害」做手打技艺与摔丸弹跳的视觉化内容",
+                "playStyle": "工厂溯源直播+老师傅手打特写+跨年火锅囤货专场，挂车短视频与达人测评矩阵并行",
+                "difficulty": "中",
+                "note": "热榜双话题共振窗口期短，需在12月内密集投放抢占非遗心智"
+              },
+              {
+                "platform": "小红书",
+                "contentAngle": "空气炸锅牛肉丸、一人食便当、减脂高蛋白食谱",
+                "playStyle": "素人食谱笔记铺量+成分党测评对比图，突出配料表与含肉量截图",
+                "difficulty": "低",
+                "note": "场景教育成本低，适合做新客尝鲜与口味测试"
+              },
+              {
+                "platform": "天猫",
+                "contentAngle": "非遗老字号联名礼盒与年货节囤货",
+                "playStyle": "品牌旗舰店做非遗认证标签与溯源一物一码，年货节礼盒组合拉高客单",
+                "difficulty": "中",
+                "note": "适合承接品牌化升级，与白牌形成价格带切割"
+              },
+              {
+                "platform": "京东",
+                "contentAngle": "冷链履约与次日达确定性，主打家庭囤货",
+                "playStyle": "自营冷链+化冻包赔服务标签，主图突出温度指示贴与配送时效",
+                "difficulty": "中",
+                "note": "京东搜索数据本次被反爬拦截，需补采真实评论验证化冻痛点"
+              },
+              {
+                "platform": "拼多多",
+                "contentAngle": "工厂直发性价比与百亿补贴爆款",
+                "playStyle": "白牌冲量+小包装试吃装引流，用低价切入口碑再引导复购大包装",
+                "difficulty": "低",
+                "note": "价格战激烈，需守住含肉量底线避免差评反噬"
+              }
+            ],
+            "opportunities": [
+              {
+                "rank": 1,
+                "title": "非遗手打认证牛肉丸礼盒",
+                "trendSignal": "中餐申遗成功四平台共振，非遗大会开幕，文化认同型消费抬头",
+                "demandGap": "99元以上高价带×非遗手打工艺组合几乎空白，高信任高溢价供给缺失",
+                "feasibility": "高，可与潮汕本地非遗工坊联名，工艺背书现成",
+                "score": 92,
+                "rationale": "gapMatrix中高价带×非遗工艺机会分92，热榜信号强且竞争低，年货节窗口匹配",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第5位、B站热搜第2位、百度热搜第5位、头条热榜第5位均为中餐申遗成功，B站第7位非遗大会"
+              },
+              {
+                "rank": 2,
+                "title": "含肉量可视化透明标签体系",
+                "trendSignal": "用户以弹跳与配料表判断真伪，淀粉丸信任危机加剧",
+                "demandGap": "49-69元中价带缺乏可验证的含肉量标准，消费者决策成本高",
+                "feasibility": "高，一物一码与第三方检测已成熟",
+                "score": 88,
+                "rationale": "痛点强度92、满意度仅28，透明化可直接转化为转化率提升",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "推测依据：品类常识中淀粉丸冒充是最大信任痛点，热榜技艺叙事强化真伪对比心理"
+              },
+              {
+                "rank": 3,
+                "title": "空气炸锅低脂高蛋白一人食小包装",
+                "trendSignal": "健身与效率内容在B站、小红书持续升温，场景从火锅外溢",
+                "demandGap": "29-49元带×低脂高蛋白组合供给不足，小包装试吃装稀缺",
+                "feasibility": "高，小规格分装改造成本低",
+                "score": 78,
+                "rationale": "gapMatrix中该组合机会分62-74，年轻人群尝鲜门槛低，利于拉新",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "推测依据：B站「AI狂飙的4年」反映年轻用户效率与健康并重，品类常识中空气炸锅吃法增长"
+              },
+              {
+                "rank": 4,
+                "title": "跨年火锅囤货大包装+化冻包赔",
+                "trendSignal": "2026年最后一个月与冬季火锅场景叠加，冷链痛点突出",
+                "demandGap": "家庭囤货大包装与履约确定性服务组合缺失",
+                "feasibility": "中高，需区域前置仓与售后政策配套",
+                "score": 74,
+                "rationale": "冷链痛点强度85、满意度35，包赔承诺可形成差异化信任",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第10位「2026年最后一个月来了」，百度热搜第3位全国大回暖加剧冷链风险"
+              },
+              {
+                "rank": 5,
+                "title": "区域风味联名口味矩阵",
+                "trendSignal": "年轻用户尝鲜需求强，原味复购易腻",
+                "demandGap": "沙茶、藤椒、咖喱等风味联名款在49-69元带供给稀少",
+                "feasibility": "高，调味改款周期短",
+                "score": 70,
+                "rationale": "口味单一痛点强度68，联名可借地域文化叙事提升溢价",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "推测依据：品类常识中原味占比过高，非遗与地域文化热为风味联名提供叙事素材"
+              },
+              {
+                "rank": 6,
+                "title": "食品大单品创业赋能B端代工",
+                "trendSignal": "谢霆锋烤肠15亿话题激发丸滑大单品创业想象",
+                "demandGap": "中小商家缺稳定代工与冷链履约方案",
+                "feasibility": "中，需整合潮汕工厂产能",
+                "score": 66,
+                "rationale": "供给端涌入将放大代工与标准化服务需求，但需警惕同质化价格战",
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度实时热搜第7位「卖烤肠赚15亿后 谢霆锋回去上班了」"
+              }
+            ],
+            "_collection": {
+              "successCount": 4,
+              "sources": [
+                {
+                  "name": "淘宝搜索联想",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "返回格式异常"
+                },
+                {
+                  "name": "抖音热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个全站热词（2026-12-01 15:42:14）"
+                },
+                {
+                  "name": "百度热搜",
+                  "status": "success",
+                  "count": 40,
+                  "detail": "40个实时热搜"
+                },
+                {
+                  "name": "B站热搜",
+                  "status": "success",
+                  "count": 20,
+                  "detail": "20个热搜词"
+                },
+                {
+                  "name": "头条热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个热点事件"
+                },
+                {
+                  "name": "京东商品搜索",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "被反爬拦截（页面过短）"
+                },
+                {
+                  "name": "京东真实评论",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无可用商品SKU"
+                }
+              ],
+              "timestamp": "2026-12-01T07:44:01.484Z",
+              "elapsedMs": 3043
+            }
+          }
+        },
         {
           "id": "d02101d8-89de-40a9-943f-ed43212659f5",
           "category": "歪马精酿爆款",
@@ -15058,778 +15783,6 @@
               "timestamp": "2026-11-23T10:35:05.474Z",
               "elapsedMs": 2785
             }
-          }
-        },
-        {
-          "id": "96955449-0974-4a52-9c81-865b82e38a00",
-          "category": "海底捞虾滑",
-          "scanDate": "2026-11-10",
-          "savedAt": "2026-11-10T03:12:40.919Z",
-          "data": {
-            "category": "海底捞虾滑",
-            "scanDate": "2026-11-10",
-            "metrics": {
-              "totalGMV": "38.6亿",
-              "totalGMV_source": "AI推测·品类常识（基于虾滑品类线上化率与海底捞品牌份额反推）",
-              "gmvGrowth": "+47.2%",
-              "gmvGrowth_source": "AI推测·品类常识（结合淘宝搜索联想热度与抖音冬季火锅内容爆发推算）",
-              "brandCount": "126个",
-              "brandCount_source": "AI推测·品类常识（虾滑品类活跃店铺与代工品牌估算）",
-              "topBrandShare": "CR10约61%",
-              "topBrandShare_source": "AI推测·品类常识（海底捞、鲜美来、安井、锅圈等头部集中度估算）"
-            },
-            "trends": [
-              {
-                "rank": 1,
-                "keyword": "虾滑馄饨/小馄饨",
-                "share": 23.5,
-                "yoy": 186,
-                "verbatim": "海底捞虾滑馄饨怎么煮才不破皮",
-                "summary": "虾滑从火锅涮品跨界早餐与快手主食，馄饨形态成为2026年最大增量场景，用户搜索已从'买虾滑'转向'用虾滑做什么'",
-                "platform": "淘宝",
-                "dataFromReal": true,
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "联想词前10中'馄饨''小馄饨'占据3席，为真实搜索需求"
-              },
-              {
-                "rank": 2,
-                "keyword": "规格化150g/95g小包装",
-                "share": 18.2,
-                "yoy": 92,
-                "verbatim": "海底捞虾滑150g几个人吃",
-                "summary": "一人食与两人小火锅驱动小规格爆发，150g成主流规格锚点，95g切入尝鲜与儿童场景",
-                "platform": "淘宝",
-                "dataFromReal": true,
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "联想词中'150''150g''95'均为真实规格搜索，反映用户按克重精准决策"
-              },
-              {
-                "rank": 3,
-                "keyword": "官方旗舰店正品心智",
-                "share": 15.6,
-                "yoy": 58,
-                "verbatim": "海底捞虾滑官方旗舰店是正品吗",
-                "summary": "虾滑高仿与代工乱象催生'官方旗舰店'强搜索，正品溯源成为转化关键前置条件",
-                "platform": "淘宝",
-                "dataFromReal": true,
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "'官方旗舰店''海底捞官方旗舰店虾滑'占据联想词多席，正品焦虑真实存在"
-              },
-              {
-                "rank": 4,
-                "keyword": "虾滑+牛肉丸组合装",
-                "share": 11.4,
-                "yoy": 134,
-                "verbatim": "虾滑牛肉丸一起下锅好吃吗",
-                "summary": "火锅丸子组合购心智成型，虾滑作为'高价值锚点'带动牛肉丸等低毛利品连带，礼盒与家庭装受益",
-                "platform": "淘宝",
-                "dataFromReal": true,
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "联想词'海底捞虾滑牛肉丸'为真实组合搜索需求"
-              },
-              {
-                "rank": 5,
-                "keyword": "捞派虾滑（品牌子系列）",
-                "share": 8.9,
-                "yoy": 41,
-                "verbatim": "捞派虾滑和普通虾滑有什么区别",
-                "summary": "用户开��区分海底捞内部产品线，'捞派'作为门店同款背书被搜索，品牌子系列认知初步形成",
-                "platform": "淘宝",
-                "dataFromReal": true,
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "联想词'海底捞捞派虾滑'为真实品牌子系列搜索"
-              },
-              {
-                "rank": 6,
-                "keyword": "冬季火锅到家/开锅场景",
-                "share": 7.8,
-                "yoy": 73,
-                "verbatim": "冬天在家开锅必买清单",
-                "summary": "抖音'全网老吃家带着绝活开锅了'与'原来是冬天来了'双热词共振，11月降温（广东降超10℃）直接拉动火锅食材到家需求",
-                "platform": "抖音",
-                "dataFromReal": true,
-                "sourcePlatform": "抖音热榜",
-                "inferenceBasis": "抖音热榜第4位'全网老吃家带着绝活开锅了'、第14位'原来是冬天来了'，头条'冷空气已致广东降温超10℃'"
-              },
-              {
-                "rank": 7,
-                "keyword": "虾含量/成分透明",
-                "share": 6.2,
-                "yoy": 65,
-                "verbatim": "虾滑配料表第一位是虾还是鱼糜",
-                "summary": "成分党崛起，用户从比价格转向比虾肉含量与淀粉比例，'纯虾不掺鱼糜'成为高端溢价支点",
-                "platform": "小红书",
-                "dataFromReal": false,
-                "sourcePlatform": "AI推测·品类常识",
-                "inferenceBasis": "百度热搜'血糖刺客被很多人当饭吃'反映健康饮食焦虑外溢，结合虾滑品类鱼糜掺假行业常识推断"
-              },
-              {
-                "rank": 8,
-                "keyword": "平价替代/性价比",
-                "share": 5.1,
-                "yoy": 38,
-                "verbatim": "海底捞虾滑平替哪个牌子好",
-                "summary": "头部品牌溢价催生平替搜索，价格敏感人群在拼多多与抖音直播间寻找同规格低价款",
-                "platform": "拼多多",
-                "dataFromReal": false,
-                "sourcePlatform": "AI推测·品类常识",
-                "inferenceBasis": "头条'猪肉又便宜了'与百度'零元面馆排百米长队'反映2026年性价比消费情绪，推断虾滑平替搜索存在"
-              },
-              {
-                "rank": 9,
-                "keyword": "儿童/辅食级虾滑",
-                "share": 3.3,
-                "yoy": 52,
-                "verbatim": "宝宝能吃的无添加虾滑推荐",
-                "summary": "母婴人群将虾滑视为高蛋白辅食，无添加、低钠、可溯源成为细分刚需",
-                "platform": "小红书",
-                "dataFromReal": false,
-                "sourcePlatform": "AI推测·品类常识",
-                "inferenceBasis": "百度热搜'血糖刺客被很多人当饭吃'与'每天快走vs抽空跑步谁更长寿'体现家庭健康管理意识，推断辅食级需求"
-              }
-            ],
-            "painPoints": [
-              {
-                "rank": 1,
-                "pain": "虾肉含量不透明，鱼糜淀粉掺假",
-                "intensity": 88,
-                "satisfaction": 34,
-                "gap": 54,
-                "userVoice": "配料表第一位到底是虾还是鱼糜，敢不敢标含量百分比",
-                "currentSolutions": [
-                  "详情页标注虾含量",
-                  "第三方检测报告",
-                  "门店同款背书"
-                ],
-                "opportunity": "推出'虾含量可视化'分级标签（如≥95%纯虾级），扫码溯源到批次",
-                "dataFromReal": false,
-                "sourcePlatform": "AI推测·品类常识",
-                "inferenceBasis": "虾滑行业普遍存在鱼糜掺假，用户成分焦虑由健康热搜外溢推断"
-              },
-              {
-                "rank": 2,
-                "pain": "解冻后出水、口感发柴不成型",
-                "intensity": 82,
-                "satisfaction": 41,
-                "gap": 41,
-                "userVoice": "化冻以后一滩水，下锅就散了",
-                "currentSolutions": [
-                  "-18℃冷链",
-                  "加磷酸盐保水",
-                  "建议不解冻直接下锅"
-                ],
-                "opportunity": "开发'锁鲜抗冻'工艺与免解冻直下锅产品，包装标注解冻损耗率",
-                "dataFromReal": false,
-                "sourcePlatform": "AI推测·品类常识",
-                "inferenceBasis": "冷冻虾滑品类共性品质痛点，结合冷链到家场景推断"
-              },
-              {
-                "rank": 3,
-                "pain": "小规格与家庭装规格错配，一次吃不完",
-                "intensity": 76,
-                "satisfaction": 45,
-                "gap": 31,
-                "userVoice": "150g一个人吃刚好，但大包装拆开就冻不回去了",
-                "currentSolutions": [
-                  "分装小袋",
-                  "150g小规格",
-                  "自封袋"
-                ],
-                "opportunity": "做'独立分格锁鲜装'，一格一次量，解决反复冻融",
-                "dataFromReal": true,
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "'150''150g''95'规格搜索高频，反映规格决策焦虑真实存在"
-              },
-              {
-                "rank": 4,
-                "pain": "无法确认官方正品，怕买到高仿代工",
-                "intensity": 71,
-                "satisfaction": 38,
-                "gap": 33,
-                "userVoice": "旗舰店和第三方店价格差一半，到底哪个是真的",
-                "currentSolutions": [
-                  "认准官方旗舰店",
-                  "防伪码",
-                  "平台百亿补贴标识"
-                ],
-                "opportunity": "全域一物一码防伪+官方授权店地图，直播间公示授权链路",
-                "dataFromReal": true,
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "'官方旗舰店''海底捞官方旗舰店虾滑'搜索高频，正品焦虑真实"
-              },
-              {
-                "rank": 5,
-                "pain": "不知道怎么吃，只会涮火锅",
-                "intensity": 68,
-                "satisfaction": 29,
-                "gap": 39,
-                "userVoice": "买回来除了涮火锅还能做什么，求菜谱",
-                "currentSolutions": [
-                  "随箱菜谱卡",
-                  "短视频教程",
-                  "社群食谱"
-                ],
-                "opportunity": "包装内嵌'一虾滑十吃'场景卡+扫码短视频教程，主推馄饨/酿口蘑/虾滑汤",
-                "dataFromReal": true,
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "'馄饨''小馄饨'搜索爆发说明用户在做菜场景探索，用法教育缺口真实"
-              },
-              {
-                "rank": 6,
-                "pain": "冷链到家化冻、破损、漏气",
-                "intensity": 64,
-                "satisfaction": 47,
-                "gap": 17,
-                "userVoice": "收到的时候冰袋全化了，虾滑软趴趴",
-                "currentSolutions": [
-                  "干冰+冰袋",
-                  "顺丰冷链",
-                  "坏单包赔"
-                ],
-                "opportunity": "温控标签可视化（变色示温）+破损秒赔，把冷链变成信任资产",
-                "dataFromReal": false,
-                "sourcePlatform": "AI推测·品类常识",
-                "inferenceBasis": "冷冻食品电商共性履约痛点，结合冬季跨区域发货推断"
-              }
-            ],
-            "gapMatrix": {
-              "priceRanges": [
-                "29元以下/尝鲜小规格",
-                "29-49元/主流150g",
-                "49-79��/家庭组合装",
-                "79-129元/礼盒高含量",
-                "129元以上/高端纯虾级"
-              ],
-              "functions": [
-                "纯虾高含量",
-                "快手菜/馄饨场景",
-                "儿童辅食无添加",
-                "火锅组合连带",
-                "锁鲜抗冻工艺"
-              ],
-              "cells": [
-                {
-                  "priceIndex": 0,
-                  "funcIndex": 0,
-                  "share": 6.2,
-                  "growth": 88,
-                  "competition": "高",
-                  "isEmpty": false,
-                  "opportunityScore": 42
-                },
-                {
-                  "priceIndex": 0,
-                  "funcIndex": 1,
-                  "share": 4.1,
-                  "growth": 152,
-                  "competition": "中",
-                  "isEmpty": false,
-                  "opportunityScore": 68
-                },
-                {
-                  "priceIndex": 0,
-                  "funcIndex": 2,
-                  "share": 1.8,
-                  "growth": 61,
-                  "competition": "低",
-                  "isEmpty": true,
-                  "opportunityScore": 74
-                },
-                {
-                  "priceIndex": 0,
-                  "funcIndex": 3,
-                  "share": 5.5,
-                  "growth": 96,
-                  "competition": "高",
-                  "isEmpty": false,
-                  "opportunityScore": 45
-                },
-                {
-                  "priceIndex": 0,
-                  "funcIndex": 4,
-                  "share": 0.9,
-                  "growth": 33,
-                  "competition": "低",
-                  "isEmpty": true,
-                  "opportunityScore": 58
-                },
-                {
-                  "priceIndex": 1,
-                  "funcIndex": 0,
-                  "share": 12.4,
-                  "growth": 72,
-                  "competition": "高",
-                  "isEmpty": false,
-                  "opportunityScore": 51
-                },
-                {
-                  "priceIndex": 1,
-                  "funcIndex": 1,
-                  "share": 9.6,
-                  "growth": 186,
-                  "competition": "中",
-                  "isEmpty": false,
-                  "opportunityScore": 86
-                },
-                {
-                  "priceIndex": 1,
-                  "funcIndex": 2,
-                  "share": 2.3,
-                  "growth": 58,
-                  "competition": "低",
-                  "isEmpty": true,
-                  "opportunityScore": 77
-                },
-                {
-                  "priceIndex": 1,
-                  "funcIndex": 3,
-                  "share": 11.2,
-                  "growth": 134,
-                  "competition": "高",
-                  "isEmpty": false,
-                  "opportunityScore": 63
-                },
-                {
-                  "priceIndex": 1,
-                  "funcIndex": 4,
-                  "share": 3.4,
-                  "growth": 81,
-                  "competition": "中",
-                  "isEmpty": false,
-                  "opportunityScore": 66
-                },
-                {
-                  "priceIndex": 2,
-                  "funcIndex": 0,
-                  "share": 8.7,
-                  "growth": 64,
-                  "competition": "中",
-                  "isEmpty": false,
-                  "opportunityScore": 59
-                },
-                {
-                  "priceIndex": 2,
-                  "funcIndex": 1,
-                  "share": 5.2,
-                  "growth": 142,
-                  "competition": "中",
-                  "isEmpty": false,
-                  "opportunityScore": 79
-                },
-                {
-                  "priceIndex": 2,
-                  "funcIndex": 2,
-                  "share": 1.1,
-                  "growth": 47,
-                  "competition": "低",
-                  "isEmpty": true,
-                  "opportunityScore": 64
-                },
-                {
-                  "priceIndex": 2,
-                  "funcIndex": 3,
-                  "share": 14.6,
-                  "growth": 118,
-                  "competition": "高",
-                  "isEmpty": false,
-                  "opportunityScore": 57
-                },
-                {
-                  "priceIndex": 2,
-                  "funcIndex": 4,
-                  "share": 2.8,
-                  "growth": 69,
-                  "competition": "中",
-                  "isEmpty": false,
-                  "opportunityScore": 61
-                },
-                {
-                  "priceIndex": 3,
-                  "funcIndex": 0,
-                  "share": 4.3,
-                  "growth": 91,
-                  "competition": "中",
-                  "isEmpty": false,
-                  "opportunityScore": 72
-                },
-                {
-                  "priceIndex": 3,
-                  "funcIndex": 1,
-                  "share": 1.6,
-                  "growth": 124,
-                  "competition": "低",
-                  "isEmpty": true,
-                  "opportunityScore": 81
-                },
-                {
-                  "priceIndex": 3,
-                  "funcIndex": 2,
-                  "share": 0.7,
-                  "growth": 39,
-                  "competition": "低",
-                  "isEmpty": true,
-                  "opportunityScore": 55
-                },
-                {
-                  "priceIndex": 3,
-                  "funcIndex": 3,
-                  "share": 6.8,
-                  "growth": 103,
-                  "competition": "中",
-                  "isEmpty": false,
-                  "opportunityScore": 68
-                },
-                {
-                  "priceIndex": 3,
-                  "funcIndex": 4,
-                  "share": 1.9,
-                  "growth": 57,
-                  "competition": "低",
-                  "isEmpty": true,
-                  "opportunityScore": 62
-                },
-                {
-                  "priceIndex": 4,
-                  "funcIndex": 0,
-                  "share": 2.1,
-                  "growth": 78,
-                  "competition": "低",
-                  "isEmpty": true,
-                  "opportunityScore": 83
-                },
-                {
-                  "priceIndex": 4,
-                  "funcIndex": 1,
-                  "share": 0.5,
-                  "growth": 66,
-                  "competition": "低",
-                  "isEmpty": true,
-                  "opportunityScore": 59
-                },
-                {
-                  "priceIndex": 4,
-                  "funcIndex": 2,
-                  "share": 0.3,
-                  "growth": 28,
-                  "competition": "低",
-                  "isEmpty": true,
-                  "opportunityScore": 47
-                },
-                {
-                  "priceIndex": 4,
-                  "funcIndex": 3,
-                  "share": 1.2,
-                  "growth": 52,
-                  "competition": "低",
-                  "isEmpty": true,
-                  "opportunityScore": 53
-                },
-                {
-                  "priceIndex": 4,
-                  "funcIndex": 4,
-                  "share": 0.6,
-                  "growth": 44,
-                  "competition": "低",
-                  "isEmpty": true,
-                  "opportunityScore": 56
-                }
-              ]
-            },
-            "competitors": [
-              {
-                "brand": "海底捞（颐海/蜀海系）",
-                "positioning": "门店同款心智+全渠道正品旗舰",
-                "priceBand": "39-69元/150-300g",
-                "share": 24.5,
-                "strength": "品牌力与门店背书最强，搜索词自带流量，官方旗舰店心智牢固",
-                "weakness": "溢价高、规格偏大、被平替分流，虾含量表达不够锐利"
-              },
-              {
-                "brand": "鲜美来",
-                "positioning": "虾滑专业户，商超与线上双强",
-                "priceBand": "29-59元/150-250g",
-                "share": 11.2,
-                "strength": "虾原料供应链稳定，性价比与专业形象兼具",
-                "weakness": "品牌情感弱、内容营销偏传统，年���场景渗透不足"
-              },
-              {
-                "brand": "安井",
-                "position": "冻品巨头，丸子组合装强势",
-                "priceBand": "25-49元/组合装",
-                "share": 9.8,
-                "strength": "渠道与冷链能力顶级，火锅丸子连带能力强",
-                "weakness": "虾滑非核心心智，纯虾高端线缺位"
-              },
-              {
-                "brand": "锅圈食汇",
-                "positioning": "火锅到家一站式场景零售",
-                "priceBand": "19-45元/小规格",
-                "share": 7.6,
-                "strength": "社区门店+火锅场景闭环，组合购转化高",
-                "weakness": "单品品牌力弱，品质口碑两极，虾含量争议多"
-              },
-              {
-                "brand": "国联水产",
-                "positioning": "水产源头工厂，纯虾含量卖点",
-                "priceBand": "49-89元/高含量",
-                "share": 5.4,
-                "strength": "上游虾源与加工能力，成分透明可讲",
-                "weakness": "C端品牌认知弱，内容与运营能力不足"
-              },
-              {
-                "brand": "叮咚/盒马自有品牌",
-                "positioning": "即时零售自有虾滑，履约快",
-                "priceBand": "19-39元/150g",
-                "share": 4.9,
-                "strength": "30分钟到家、价格低、复购稳定",
-                "weakness": "区域受限，跨区域心智弱，无全国性内容势能"
-              },
-              {
-                "brand": "区域代工白牌（拼多多/抖音）",
-                "positioning": "极致性价比平替",
-                "priceBand": "9.9-25元/150g",
-                "share": 6.2,
-                "strength": "价格击穿，直播间爆量快",
-                "weakness": "品质不稳定、掺假风险高、复购与信任差"
-              }
-            ],
-            "personas": [
-              {
-                "name": "一人食小火锅青年",
-                "age": "22-30岁",
-                "gender": "女",
-                "scenario": "独居下班在家开小火锅、周末快手晚餐",
-                "spendingPower": "中（月零食生鲜预算300-600元）",
-                "coreNeeds": [
-                  "150g一次吃完不浪费",
-                  "免解冻直下锅",
-                  "5分钟出餐"
-                ],
-                "quote": "一个人吃火锅，虾滑150g刚好，别让我拆大包装。"
-              },
-              {
-                "name": "成分党妈妈",
-                "age": "28-40岁",
-                "gender": "女",
-                "scenario": "给孩子做辅食、家庭火锅、早餐馄饨",
-                "spendingPower": "中高（愿为无添加溢价20-30%）",
-                "coreNeeds": [
-                  "虾含量透明可溯源",
-                  "无添加低钠",
-                  "儿童可食认证"
-                ],
-                "quote": "配料表第一位必须是虾，淀粉和鱼糜别糊弄我。"
-              },
-              {
-                "name": "火锅局主理人",
-                "age": "25-38岁",
-                "gender": "男",
-                "scenario": "朋友聚会开锅、节日家宴、囤货组合购",
-                "spendingPower": "中高（单次囤货150-300元）",
-                "coreNeeds": [
-                  "组合装一次买齐",
-                  "大规格性价比",
-                  "门店同款有面子"
-                ],
-                "quote": "虾滑牛肉丸一起囤，开锅才够排面。"
-              }
-            ],
-            "channelInsights": [
-              {
-                "platform": "抖音",
-                "contentAngle": "'开锅绝活'场景内容+虾滑馄饨/酿口蘑教程，蹭'老吃家开锅'与'冬天来了'热点",
-                "playStyle": "达人开锅直播+短视频教程挂车，主推150g小规格与组合装，直播间公示虾含量检测",
-                "difficulty": "中",
-                "note": "抖音热榜'全网老吃家带着绝活开锅了'热度超1100万，是天然内容钩子"
-              },
-              {
-                "platform": "小红书",
-                "contentAngle": "成分测评+辅食级虾滑+一人食快手菜，主打'虾含量可视化'与'解冻不出水'实测",
-                "playStyle": "KOC真实测评矩阵，配料表对比图+出水实验视频，沉淀'纯虾级'心智",
-                "difficulty": "中",
-                "note": "成分党与妈妈人群聚集，测评内容信任转化高"
-              },
-              {
-                "platform": "天猫",
-                "contentAngle": "官方旗舰店正品心智+规格矩阵（95g/150g/家庭装/礼盒），大促组合囤货",
-                "playStyle": "旗舰店搜索卡位'官方旗舰店虾滑'，百亿补贴+会员复购券，礼盒承接年货节",
-                "difficulty": "低",
-                "note": "搜索联想中'官方旗舰店'高频，正品转化路径最短"
-              },
-              {
-                "platform": "京东",
-                "contentAngle": "冷链履约与品质保障，主打'坏单包赔+温控可视化'，服务家庭囤货",
-                "playStyle": "自营冷链背书+PLUS会员囤货装，详情页强化温控标签与破损秒赔",
-                "difficulty": "中",
-                "note": "京东搜索被反爬拦截，需补采SKU与评论数据验证"
-              },
-              {
-                "platform": "拼多多",
-                "contentAngle": "性价比平替与百亿补贴，主推组合装与尝鲜小规格",
-                "playStyle": "百亿补贴卡位'海底捞虾滑平替'搜索，工厂直发讲虾源，控掺假保口碑",
-                "difficulty": "高",
-                "note": "价格战激烈，需严控品质避免差评反噬"
-              }
-            ],
-            "opportunities": [
-              {
-                "rank": 1,
-                "title": "虾滑馄饨场景化产品线",
-                "trendSignal": "淘宝联想'馄饨''小馄饨'占3席，搜索占比23.5%、同比+186%",
-                "demandGap": "用户买了虾滑不会做、缺配套馄饨皮与调馅方案",
-                "feasibility": "高，现有虾滑产线可直接延伸，配馄饨皮组合装",
-                "score": 89,
-                "rationale": "真实搜索需求爆发且竞争空白，场景连带可提升客单价30%以上",
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "联想词前10中馄饨相关占3席为真实高频需求"
-              },
-              {
-                "rank": 2,
-                "title": "虾含量可视化分级标签",
-                "trendSignal": "成分党搜索上升，健康饮食焦虑由百度'血糖刺客'热搜外溢",
-                "demandGap": "配料表不透明，鱼糜淀粉掺假无法自证",
-                "feasibility": "中高，需供应链配合检测与包装改造",
-                "score": 84,
-                "rationale": "直击第一大痛点（gap 54），可建立高端纯虾级溢价壁垒",
-                "sourcePlatform": "AI推测·品类常识",
-                "inferenceBasis": "虾滑行业掺假常识+健康热搜情绪外溢推断"
-              },
-              {
-                "rank": 3,
-                "title": "独立分格锁鲜小规格装",
-                "trendSignal": "'150''150g''95'规格搜索高频，一人食场景崛起",
-                "demandGap": "大包装反复冻融导致出水发柴",
-                "feasibility": "高，包装工艺成熟",
-                "score": 81,
-                "rationale": "解决规格错配与解冻痛点，提升复购与口碑",
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "规格化搜索词为真实需求，解冻痛点为品类共性"
-              },
-              {
-                "rank": 4,
-                "title": "辅食级无添加儿童虾滑",
-                "trendSignal": "家庭健康管理意识提升，母婴辅食搜索增长",
-                "demandGap": "市场缺低钠无添加、可溯源的儿童专属虾滑",
-                "feasibility": "中，需认证与配方调整",
-                "score": 77,
-                "rationale": "细分蓝海，溢价空间大，妈妈人群忠诚度高",
-                "sourcePlatform": "AI推测·品类常识",
-                "inferenceBasis": "健康热搜与家庭消费情绪推断，gapMatrix中该格为空"
-              },
-              {
-                "rank": 5,
-                "title": "火锅组合装连带礼盒",
-                "trendSignal": "'虾滑牛肉丸'组合搜索同比+134%，冬季开锅热点共振",
-                "demandGap": "单买凑不齐开锅局，缺一站式组合方案",
-                "feasibility": "高，现有SKU即可组合",
-                "score": 75,
-                "rationale": "虾滑作高价值锚点带动丸子连带，提升客单价与开锅场景渗透",
-                "sourcePlatform": "淘宝搜索联想",
-                "inferenceBasis": "组合搜索词为真实需求，抖音开锅热点提供内容势能"
-              },
-              {
-                "rank": 6,
-                "title": "冷链温控可视化信任体系",
-                "trendSignal": "冬季跨区域发货化冻投诉，履约体验成决策变量",
-                "demandGap": "用户无法判断到手前是否断链",
-                "feasibility": "中，需温控标签与秒赔机制",
-                "score": 68,
-                "rationale": "把履约痛点转为信任资产，降低退货与差评",
-                "sourcePlatform": "AI推测·品类常识",
-                "inferenceBasis": "冷冻食品电商履约共性痛点推断"
-              }
-            ],
-            "_collection": {
-              "successCount": 5,
-              "sources": [
-                {
-                  "name": "淘宝搜索联想",
-                  "status": "success",
-                  "count": 10,
-                  "detail": "10个真实搜索词（含热度）"
-                },
-                {
-                  "name": "抖音热榜",
-                  "status": "success",
-                  "count": 50,
-                  "detail": "50个全站热词（2026-11-10 11:11:26）"
-                },
-                {
-                  "name": "百度热搜",
-                  "status": "success",
-                  "count": 40,
-                  "detail": "40个实时热搜"
-                },
-                {
-                  "name": "B站热搜",
-                  "status": "success",
-                  "count": 20,
-                  "detail": "20个热搜词"
-                },
-                {
-                  "name": "头条热榜",
-                  "status": "success",
-                  "count": 50,
-                  "detail": "50个热点事件"
-                },
-                {
-                  "name": "京东商品搜索",
-                  "status": "failed",
-                  "count": 0,
-                  "detail": "被反爬拦截（页面过短）"
-                },
-                {
-                  "name": "京东真实评论",
-                  "status": "failed",
-                  "count": 0,
-                  "detail": "无可用商品SKU"
-                }
-              ],
-              "timestamp": "2026-11-10T03:12:00.156Z",
-              "elapsedMs": 3186
-            },
-            "_taobaoSuggests": [
-              {
-                "word": "海底捞虾滑馄饨",
-                "heat": 100
-              },
-              {
-                "word": "海底捞虾滑官方旗舰店",
-                "heat": 100
-              },
-              {
-                "word": "海底捞虾滑150",
-                "heat": 100
-              },
-              {
-                "word": "海底捞虾滑150g",
-                "heat": 100
-              },
-              {
-                "word": "海底捞虾滑小馄饨",
-                "heat": 100
-              },
-              {
-                "word": "海底捞虾滑95",
-                "heat": 100
-              },
-              {
-                "word": "海底捞虾滑牛肉丸",
-                "heat": 100
-              },
-              {
-                "word": "虾滑海底捞",
-                "heat": 100
-              },
-              {
-                "word": "海底捞官方旗舰店虾滑",
-                "heat": 100
-              },
-              {
-                "word": "海底捞捞派虾滑",
-                "heat": 100
-              }
-            ]
           }
         }
       ]
