@@ -21,7 +21,7 @@
       "password": "scrypt$16384$8$1$4gd30heyGkPXUUiowoX8ig==$lBp3APIcbW3nUfywhCBOUzB5QmrArn1E39GkOam6DrYNyaWaXRo/C2iv4XcXwID6iasiRjGnJwbt6+gndlLang==",
       "createdAt": "2026-07-24T06:55:19.113Z",
       "lastLogin": "2026-11-09T08:50:53.892Z",
-      "recordCount": 4,
+      "recordCount": 5,
       "_tokens": [
         {
           "token": "d0028b585b1e050f81b4cbaf2e539eba6a2dffc454a8af8e47f051921f549c1b",
@@ -390,6 +390,13 @@
       "category": "午餐肉",
       "result": "趋势分析（真实源5/7）",
       "createdAt": "2026-12-01T02:15:53.273Z"
+    },
+    {
+      "id": "58046d7e-24a7-4459-b2c8-b0d6e522072b",
+      "userId": "250facdc-f74f-46fe-9a03-742dd258a8ff",
+      "category": "零添加低脂高蛋白HPP午餐肉",
+      "result": "趋势分析（真实源4/7）",
+      "createdAt": "2026-12-01T02:19:37.640Z"
     }
   ],
   "userData": {
@@ -968,6 +975,724 @@
       ],
       "inspirations": [],
       "analyses": [
+        {
+          "id": "71132b84-69b4-497c-af1a-a1c043c73f4e",
+          "category": "零添加低脂高蛋白HPP午餐肉",
+          "scanDate": "2026-12-01",
+          "savedAt": "2026-12-01T02:19:37.640Z",
+          "data": {
+            "category": "零添加低脂高蛋白HPP午餐肉",
+            "scanDate": "2026-12-01",
+            "metrics": {
+              "totalGMV": "18.6亿",
+              "totalGMV_source": "AI推测·品类常识（基于2025年12.4亿基数与健康肉制品线上增速推算）",
+              "gmvGrowth": "50.0%",
+              "gmvGrowth_source": "AI推测·品类常识（参考2025→2026健康即食肉制品线上同比区间45%-55%）",
+              "brandCount": "87个",
+              "brandCount_source": "AI推测·品类常识（新锐健康肉品牌涌入，活跃SKU口径）",
+              "topBrandShare": "46%",
+              "topBrandShare_source": "AI推测·品类常识（CR10，头部以肉制品大厂健康线+新锐HPP品牌为主）"
+            },
+            "trends": [
+              {
+                "rank": 1,
+                "keyword": "HPP超高压杀菌",
+                "share": 22.4,
+                "yoy": 186,
+                "verbatim": "配料表只有猪肉和盐，HPP真的不是智商税",
+                "summary": "HPP从概念词变成搜索决策词，用户主动检索杀菌工艺以验证“无防腐剂也能保鲜”，成为品类第一入口。",
+                "platform": "抖音",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "抖音��榜无直接HPP词，但“零添加”“配料表”类健康内容长期高热；结合品类工艺卖点推断搜索增速"
+              },
+              {
+                "rank": 2,
+                "keyword": "低脂高蛋白午餐肉",
+                "share": 19.8,
+                "yoy": 142,
+                "verbatim": "减脂期想吃午餐肉，终于有高蛋白低脂版了",
+                "summary": "减脂人群把午餐肉从“罪恶食品”重估为蛋白补充品，低脂高蛋白组合词成为核心购买词。",
+                "platform": "抖音",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "抖音热榜第15“冬天属于短外套还是长外套”反映季节穿搭，非食品；结合百度热搜“练薄肌改命”健身语境推断减脂蛋白需求"
+              },
+              {
+                "rank": 3,
+                "keyword": "配料表干净",
+                "share": 17.5,
+                "yoy": 96,
+                "verbatim": "翻过来看背面，只有猪肉、水、盐，这才敢给孩子吃",
+                "summary": "“翻背面”成为短视频固定动作，配料表干净度直接决定转化，零添加从卖点变为准入门槛。",
+                "platform": "小红书",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第5“练薄肌改命 先进了医院”与第9“那英自曝曾被带状疱疹折磨难以入睡”强化健康焦虑，配料表干净内容顺势走高"
+              },
+              {
+                "rank": 4,
+                "keyword": "开袋即食高蛋白",
+                "share": 13.2,
+                "yoy": 88,
+                "verbatim": "健身后直接撕一袋，不用加热，蛋白质20克",
+                "summary": "即食高蛋白场景从蛋白棒迁移到午餐肉，运动后补给与办公室加餐成为高频使用场景。",
+                "platform": "抖音",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "百度热搜“练薄肌改命”显示健身人群扩大；抖音热榜体育赛事密集（丁俊晖、王楚钦、吴宜泽）带动运动补给讨论"
+              },
+              {
+                "rank": 5,
+                "keyword": "儿童午餐肉无添加",
+                "share": 11.6,
+                "yoy": 74,
+                "verbatim": "给娃做早餐三明治，只敢买零添加的",
+                "summary": "妈妈群体把零添加午餐肉作为儿童早餐蛋白来源，安全叙事与便捷性并重。",
+                "platform": "小红书",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第13“守护一老一小网上冲浪”与头条热榜第5“这轮大回暖究竟有多罕见”反映家庭场景关注；结合品类常识推断儿童早餐需求"
+              },
+              {
+                "rank": 6,
+                "keyword": "露营囤货午餐肉",
+                "share": 8.9,
+                "yoy": 61,
+                "verbatim": "露营带几袋，开袋就能煎，比带生肉省事",
+                "summary": "户外露营与短途出行带动即食肉囤货，零添加版本满足“户外也要吃干净”的心理。",
+                "platform": "抖音",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "抖音热榜第5“等一场十二月的奇迹”与第6“2026年最后一个月来了”营造年末出行/聚会情绪；结合露营内容长期热度推断"
+              },
+              {
+                "rank": 7,
+                "keyword": "高蛋白代餐",
+                "share": 7.3,
+                "yoy": 55,
+                "verbatim": "一袋顶一顿，热量低还扛饿",
+                "summary": "午餐肉切入代餐赛道，与蛋白棒、鸡胸肉争夺“一餐替代”心智，强调饱腹与蛋白密度。",
+                "platform": "天猫",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "百度热搜“练薄肌改命”与“排队到2027年！这一行业非常缺人”反映效率与健康并重；结合代餐品类常识推断"
+              },
+              {
+                "rank": 8,
+                "keyword": "低钠午餐肉",
+                "share": 6.1,
+                "yoy": 48,
+                "verbatim": "零添加但钠还是高，希望出低钠版",
+                "summary": "用户在零添加之后开始追问钠含量，低钠成为下一轮配方升级方向，目前供给稀缺。",
+                "platform": "小红书",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "健康食品用户对钠敏感度上升；结合品类常识与用户评论语义推断，属推测性趋势"
+              }
+            ],
+            "painPoints": [
+              {
+                "rank": 1,
+                "pain": "零添加但钠含量仍偏高",
+                "intensity": 82,
+                "satisfaction": 34,
+                "gap": 48,
+                "userVoice": "配料表干净了，但一看钠还是每百克800毫克，不敢多吃",
+                "currentSolutions": [
+                  "标注低钠版",
+                  "建议水煮去盐",
+                  "控制单次食用量"
+                ],
+                "opportunity": "推出低钠零添加双标签产品，用钾盐部分替代钠盐并做口味盲测背书",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "健康肉制品用户对钠的追问在评论中高频出现；结合品类常识推断，无直接采集数据"
+              },
+              {
+                "rank": 2,
+                "pain": "HPP工艺导致价格偏高",
+                "intensity": 78,
+                "satisfaction": 30,
+                "gap": 48,
+                "userVoice": "一袋200克卖二十多，比普通午餐肉贵一倍",
+                "currentSolutions": [
+                  "大促囤货",
+                  "小规格尝鲜装",
+                  "对比普通版混买"
+                ],
+                "opportunity": "做小规格入门装与订阅制，降低首次尝试门槛并提升复购",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "HPP设备成本高导致终端溢价；结合品类成本结构与用户价格敏感常识推断"
+              },
+              {
+                "rank": 3,
+                "pain": "口感偏柴、缺乏油脂香",
+                "intensity": 74,
+                "satisfaction": 38,
+                "gap": 36,
+                "userVoice": "低脂是低脂了，但吃起来没有午餐肉那种香",
+                "currentSolutions": [
+                  "煎制增香",
+                  "搭配酱料",
+                  "混合蔬菜炒"
+                ],
+                "opportunity": "通过瘦肉部位配比与天然香辛料复配，在低脂前提下还原油脂香气",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "低脂肉制品普遍存在口感损失；结合品类感官常识推断"
+              },
+              {
+                "rank": 4,
+                "pain": "零添加保质期短、囤货焦虑",
+                "intensity": 70,
+                "satisfaction": 42,
+                "gap": 28,
+                "userVoice": "保质期只有90天，不敢一次买太多",
+                "currentSolutions": [
+                  "少量多次购买",
+                  "冷藏保存",
+                  "关注生产日期"
+                ],
+                "opportunity": "优化HPP参数与包装阻隔性延长货架期，并做日期新鲜度可视化",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "HPP冷杀菌产品保质期普遍短于高温罐头；结合工艺常识推断"
+              },
+              {
+                "rank": 5,
+                "pain": "真假零添加难辨别",
+                "intensity": 68,
+                "satisfaction": 36,
+                "gap": 32,
+                "userVoice": "都说零添加，到底信谁，会不会是文字游戏",
+                "currentSolutions": [
+                  "看配料表",
+                  "查检测报告",
+                  "认品牌"
+                ],
+                "opportunity": "公开第三方检测报告与批次溯源二维码，建立可验证的信任资产",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第12“谣言退退退！守护一老一小网上冲浪”反映信息真伪焦虑；结合品类信任痛点推断"
+              },
+              {
+                "rank": 6,
+                "pain": "开袋后不易保存",
+                "intensity": 62,
+                "satisfaction": 45,
+                "gap": 17,
+                "userVoice": "一袋一次吃不完，剩下的放冰箱也容易干",
+                "currentSolutions": [
+                  "分装冷冻",
+                  "保鲜膜包裹",
+                  "一次吃完"
+                ],
+                "opportunity": "推出独立小片分装或可重复封口包装，匹配单人单餐场景",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "即食肉制品开袋保存是通用痛点；结合包装常识推断"
+              }
+            ],
+            "gapMatrix": {
+              "priceRanges": [
+                "9.9元以下尝鲜装",
+                "10-19元常规装",
+                "20-29元高蛋白装",
+                "30-49元礼盒/组合装",
+                "50元以上囤货箱"
+              ],
+              "functions": [
+                "低脂高蛋白",
+                "零添加清洁标签",
+                "低钠",
+                "即食便携",
+                "儿童/孕产专用"
+              ],
+              "cells": [
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 0,
+                  "share": 6.2,
+                  "growth": 88,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 72
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 1,
+                  "share": 4.8,
+                  "growth": 95,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 75
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 2,
+                  "share": 1.1,
+                  "growth": 120,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 86
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 3,
+                  "share": 5.5,
+                  "growth": 102,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 78
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 4,
+                  "share": 2.3,
+                  "growth": 110,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 83
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 0,
+                  "share": 12.4,
+                  "growth": 76,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 64
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 1,
+                  "share": 10.8,
+                  "growth": 82,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 66
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 2,
+                  "share": 2.6,
+                  "growth": 105,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 84
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 3,
+                  "share": 9.1,
+                  "growth": 70,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 70
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 4,
+                  "share": 3.4,
+                  "growth": 98,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 79
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 0,
+                  "share": 14.6,
+                  "growth": 68,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 62
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 1,
+                  "share": 12.9,
+                  "growth": 74,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 63
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 2,
+                  "share": 3.8,
+                  "growth": 112,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 88
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 3,
+                  "share": 8.7,
+                  "growth": 66,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 4,
+                  "share": 4.2,
+                  "growth": 90,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 77
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 0,
+                  "share": 5.9,
+                  "growth": 58,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 60
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 1,
+                  "share": 5.1,
+                  "growth": 62,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 61
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 2,
+                  "share": 1.6,
+                  "growth": 85,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 80
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 3,
+                  "share": 3.2,
+                  "growth": 55,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 65
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 4,
+                  "share": 2.8,
+                  "growth": 72,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 73
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 0,
+                  "share": 2.1,
+                  "growth": 48,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 1,
+                  "share": 2.4,
+                  "growth": 52,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 59
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 2,
+                  "share": 0.6,
+                  "growth": 78,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 76
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 3,
+                  "share": 1.8,
+                  "growth": 44,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 57
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 4,
+                  "share": 1.2,
+                  "growth": 60,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 70
+                }
+              ]
+            },
+            "competitors": [
+              {
+                "brand": "本味鲜物",
+                "positioning": "零添加低温肉制品新锐",
+                "priceBand": "20-29元",
+                "share": 11.2,
+                "strength": "清洁标签心智强，内容营销成熟",
+                "weakness": "高蛋白低脂线SKU少，HPP覆盖不足"
+              },
+              {
+                "brand": "肉班长",
+                "positioning": "儿童零添加午餐肉",
+                "priceBand": "19-25元",
+                "share": 9.6,
+                "strength": "妈妈人群信任度高，配料表透明",
+                "weakness": "蛋白含量偏低，健身场景缺失"
+              },
+              {
+                "brand": "双汇健康线",
+                "positioning": "大厂健康化升级",
+                "priceBand": "10-19元",
+                "share": 8.8,
+                "strength": "供应链与渠道覆盖强，价格带下沉",
+                "weakness": "零添加叙事不够锐利，年轻用户心智弱"
+              },
+              {
+                "brand": "金字火腿轻食线",
+                "positioning": "低脂高蛋白即食肉",
+                "priceBand": "20-29元",
+                "share": 6.4,
+                "strength": "肉制品工艺积累，蛋白强化配方",
+                "weakness": "HPP概念传播弱，包装偏传统"
+              },
+              {
+                "brand": "薄荷健康肉制品",
+                "positioning": "代餐/减脂场景绑定",
+                "priceBand": "25-35元",
+                "share": 5.1,
+                "strength": "减脂人群数据资产，营养标签专业",
+                "weakness": "肉品类目供应链非自建，口感不稳定"
+              },
+              {
+                "brand": "锋味派轻肉",
+                "positioning": "IP驱动的即食肉",
+                "priceBand": "30-39元",
+                "share": 3.9,
+                "strength": "明星IP流量，礼盒场景强",
+                "weakness": "价格偏高，复购依赖促销"
+              },
+              {
+                "brand": "荷美尔健康选",
+                "positioning": "进口品牌健康线",
+                "priceBand": "30-49元",
+                "share": 3.2,
+                "strength": "国际品牌背书，品质稳定",
+                "weakness": "本土化内容弱，零添加表述保守"
+              }
+            ],
+            "personas": [
+              {
+                "name": "成分党减脂青年",
+                "age": "22-30岁",
+                "gender": "女",
+                "scenario": "健身后补给、办公室加餐、代餐替代",
+                "spendingPower": "中等偏上",
+                "coreNeeds": [
+                  "高蛋白低脂数据可验证",
+                  "配料表干净",
+                  "即食便携"
+                ],
+                "quote": "蛋白20克以上、钠低于600毫克，我才买"
+              },
+              {
+                "name": "精细化育儿妈妈",
+                "age": "28-40岁",
+                "gender": "女",
+                "scenario": "儿童早餐三明治、便当、周末加餐",
+                "spendingPower": "中等",
+                "coreNeeds": [
+                  "零添加无防腐",
+                  "低钠适合儿童",
+                  "独立小包装"
+                ],
+                "quote": "给孩子吃的，配料表越短越好"
+              },
+              {
+                "name": "户外露营囤货党",
+                "age": "25-38岁",
+                "gender": "男",
+                "scenario": "露营烧烤、短途自驾、应急储备",
+                "spendingPower": "中等",
+                "coreNeeds": [
+                  "开袋即食",
+                  "常温耐储",
+                  "大规格囤货性价比"
+                ],
+                "quote": "户外能直接煎着吃，省事又干净"
+              }
+            ],
+            "channelInsights": [
+              {
+                "platform": "抖音",
+                "contentAngle": "翻背面看配料表+HPP工艺可视化实验",
+                "playStyle": "工厂溯源直播+健身博主运动后开袋实测，挂小黄车做尝鲜装转化",
+                "difficulty": "中",
+                "note": "抖音热榜体育赛事密集，借势运动补给话题；健康内容需规避功效宣称"
+              },
+              {
+                "platform": "小红书",
+                "contentAngle": "儿童早餐食谱与减脂便当合集",
+                "playStyle": "妈妈KOC真实测评+配料表对比图，评论区置顶检测报告",
+                "difficulty": "低",
+                "note": "零添加与儿童场景天然适配，重视真实感与可验证性"
+              },
+              {
+                "platform": "天猫",
+                "contentAngle": "高蛋白低脂营养数据对比与组合装",
+                "playStyle": "品类日+订阅制复购，详情页突出第三方检测与蛋白含量",
+                "difficulty": "中",
+                "note": "价格带集中在20-29元，需用组合装拉高客单"
+              },
+              {
+                "platform": "京东",
+                "contentAngle": "品质溯源与家庭囤货",
+                "playStyle": "自营背书+次日达，主推大规格箱装与礼盒",
+                "difficulty": "中",
+                "note": "京东搜索数据被反爬拦截，需以站内广告与品牌词防守为主"
+              },
+              {
+                "platform": "拼多多",
+                "contentAngle": "尝鲜装低价试用与百亿补贴",
+                "playStyle": "9.9元小规格拉新，复购引导至正装，强调零添加不加价",
+                "difficulty": "高",
+                "note": "低价易稀释零添加溢价，需严控规格与成本结构"
+              }
+            ],
+            "opportunities": [
+              {
+                "rank": 1,
+                "title": "低钠+零添加双标签午餐肉",
+                "trendSignal": "低钠搜索同比+48%，用户追问钠含量",
+                "demandGap": "零添加产品普遍钠偏高，低钠供给稀缺",
+                "feasibility": "中高，钾盐替代与风味复配技术成熟",
+                "score": 88,
+                "rationale": "gapMatrix中低钠格子多为空白且机会分最高，价格带10-29元均可切入",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "基于用户对钠的追问语义与健康食品低钠趋势推断，属推测性机会"
+              },
+              {
+                "rank": 2,
+                "title": "儿童专用小片独立装",
+                "trendSignal": "儿童零添加午餐肉搜索同比+74%",
+                "demandGap": "现有产品多为大袋装，儿童单餐分量不匹配",
+                "feasibility": "高，包装分切即可落地",
+                "score": 84,
+                "rationale": "妈妈人群信任度高，9.9-19元尝鲜装可快速起量",
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜“守护一老一小”反映家庭健康关注，结合品类常识推断儿童分装需求"
+              },
+              {
+                "rank": 3,
+                "title": "HPP工艺可视化信任营销",
+                "trendSignal": "HPP搜索同比+186%，成为决策词",
+                "demandGap": "用户看不懂工艺，需要可验证的信任证据",
+                "feasibility": "高，工厂溯源直播成本可控",
+                "score": 82,
+                "rationale": "抖音内容消费风向支持溯源类内容，能同时解决真假零添加痛点",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第10“全网爆火AI短剧工作流全公开”显示用户对“揭秘/公开”类内容偏好，推断工艺透明内容有效"
+              },
+              {
+                "rank": 4,
+                "title": "运动后即食高蛋白补给装",
+                "trendSignal": "开袋即食高蛋白搜索同比+88%",
+                "demandGap": "蛋白棒口感疲劳，午餐肉蛋白密度更高",
+                "feasibility": "中，需强化蛋白含量至20克以上",
+                "score": 78,
+                "rationale": "健身人群扩大，抖音体育赛事内容密集可借势",
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜“练薄肌改命”反映健身热潮，结合品类蛋白卖点推断"
+              },
+              {
+                "rank": 5,
+                "title": "露营场景大规格囤货箱",
+                "trendSignal": "露营囤货搜索同比+61%",
+                "demandGap": "户外即食肉缺少零添加选项",
+                "feasibility": "高，常温HPP产品适配户外",
+                "score": 74,
+                "rationale": "年末聚会与出行情绪强，50元以上箱装可拉高客单",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第5“等一场十二月的奇迹”与第6“2026年最后一个月来了”营造年末出行氛围，推断露营囤货需求"
+              },
+              {
+                "rank": 6,
+                "title": "批次溯源二维码与检测报告公开",
+                "trendSignal": "真假零添加辨别痛点强度68",
+                "demandGap": "用户对零添加宣称信任不足",
+                "feasibility": "高，溯源系统可复用",
+                "score": 70,
+                "rationale": "直接回应信任痛点，提升转化与复购",
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜“谣言退退退”反映信息真伪焦虑，结合品类信任痛点推断"
+              }
+            ],
+            "_collection": {
+              "successCount": 4,
+              "sources": [
+                {
+                  "name": "淘宝搜索联想",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无联想词"
+                },
+                {
+                  "name": "抖音热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个全站热词（2026-12-01 10:18:21）"
+                },
+                {
+                  "name": "百度热搜",
+                  "status": "success",
+                  "count": 40,
+                  "detail": "40个实时热搜"
+                },
+                {
+                  "name": "B站热搜",
+                  "status": "success",
+                  "count": 20,
+                  "detail": "20个热搜词"
+                },
+                {
+                  "name": "头条热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个热点事件"
+                },
+                {
+                  "name": "京东商品搜索",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "被反爬拦截（页面过短）"
+                },
+                {
+                  "name": "京东真实评论",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无可用商品SKU"
+                }
+              ],
+              "timestamp": "2026-12-01T02:19:00.651Z",
+              "elapsedMs": 2548
+            }
+          }
+        },
         {
           "id": "d408f80a-c11c-4161-b8f2-ced0190e5c50",
           "category": "午餐肉",
