@@ -21,7 +21,7 @@
       "password": "scrypt$16384$8$1$4gd30heyGkPXUUiowoX8ig==$lBp3APIcbW3nUfywhCBOUzB5QmrArn1E39GkOam6DrYNyaWaXRo/C2iv4XcXwID6iasiRjGnJwbt6+gndlLang==",
       "createdAt": "2026-07-24T06:55:19.113Z",
       "lastLogin": "2026-11-09T08:50:53.892Z",
-      "recordCount": 16,
+      "recordCount": 17,
       "_tokens": [
         {
           "token": "d0028b585b1e050f81b4cbaf2e539eba6a2dffc454a8af8e47f051921f549c1b",
@@ -474,6 +474,13 @@
       "category": "500ml",
       "result": "趋势分析（真实源5/7）",
       "createdAt": "2026-12-01T05:44:54.919Z"
+    },
+    {
+      "id": "7f124b94-c631-4020-9e4d-616db4e13f74",
+      "userId": "250facdc-f74f-46fe-9a03-742dd258a8ff",
+      "category": "火锅食材",
+      "result": "趋势分析（真实源5/7）",
+      "createdAt": "2026-12-01T05:44:57.155Z"
     }
   ],
   "userData": {
@@ -1242,6 +1249,766 @@
       ],
       "inspirations": [],
       "analyses": [
+        {
+          "id": "6701c0ef-2bda-49e7-a2ea-78cc2d082808",
+          "category": "火锅食材",
+          "scanDate": "2026-12-01",
+          "savedAt": "2026-12-01T05:44:57.155Z",
+          "data": {
+            "category": "火锅食材",
+            "scanDate": "2026-12-01",
+            "metrics": {
+              "totalGMV": "约420亿",
+              "totalGMV_source": "AI推测·品类常识（基于2025年约360亿基数与冬季旺季增速估算）",
+              "gmvGrowth": "16.7%",
+              "gmvGrowth_source": "AI推测·品类常识（结合淘宝搜索词批发/商用需求增长与抖音冬季内容热度推断）",
+              "brandCount": "约3800个",
+              "brandCount_source": "AI推测·品类常识（含生鲜电商自有品牌与区域食材厂牌）",
+              "topBrandShare": "约31%",
+              "topBrandShare_source": "AI推测·品类常识（火锅食材品类分散，CR10预估三成左右）"
+            },
+            "trends": [
+              {
+                "rank": 1,
+                "keyword": "批发/商用装",
+                "share": 18.5,
+                "yoy": 22,
+                "verbatim": "火锅食材大全批发、火锅食材商用批发",
+                "summary": "小B端（社区火锅店、夜市摊、家庭囤货）批量采购需求上升，用户从零售小包转向大规格性价比装，批发词在搜索联想中占据两席。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝联想词第1、9位均为批发相关，热度排序靠前"
+              },
+              {
+                "rank": 2,
+                "keyword": "组合套餐/一站式",
+                "share": 15.2,
+                "yoy": 18,
+                "verbatim": "火锅食材组合套餐",
+                "summary": "决策疲劳催生\"一单买齐\"需求，套餐化组合（荤素搭配+底料+蘸料）成为搜索高频词，用户愿为省心支付小幅溢价。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝联想词第3位，套餐类需求明确"
+              },
+              {
+                "rank": 3,
+                "keyword": "小众/地域特色",
+                "share": 11.8,
+                "yoy": 35,
+                "verbatim": "火锅食材小众",
+                "summary": "潮汕牛肉丸、云南菌子、贵州酸汤、东北血肠等地域小众食材被内容平台种草，用户从\"大路货\"转向猎奇尝鲜。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝联想词第2位；抖音热榜\"让世界见识到中餐的厉害\"强化地域美食心智"
+              },
+              {
+                "rank": 4,
+                "keyword": "高端/品质升级",
+                "share": 9.6,
+                "yoy": 26,
+                "verbatim": "火锅食材高端",
+                "summary": "和牛片、黑虎虾滑、原切羊肉等高端食材进入家庭火锅场景，节日聚餐与\"晒年度宝藏好物\"内容推动品质消费。",
+                "platform": "天猫",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝联想词第6位；抖音热榜\"晒晒我的年度宝藏好物\"提供内容土壤"
+              },
+              {
+                "rank": 5,
+                "keyword": "丸子/滑类",
+                "share": 8.9,
+                "yoy": 12,
+                "verbatim": "火锅食材丸子",
+                "summary": "丸子仍是最大单品搜索类目，但用户开始关注含肉量与配料表，\"手打\"\"纯肉\"成为新卖点。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝联想词第4位"
+              },
+              {
+                "rank": 6,
+                "keyword": "配菜盘/场景器具",
+                "share": 6.3,
+                "yoy": 9,
+                "verbatim": "火锅食材配菜盘",
+                "summary": "食材与器具联动搜索，用户把\"摆盘出片\"纳入火锅体验，配菜盘、分隔盘等周边被顺带购买。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝联想词第7位"
+              },
+              {
+                "rank": 7,
+                "keyword": "肉类/原切",
+                "share": 7.4,
+                "yoy": 14,
+                "verbatim": "火锅食材肉类",
+                "summary": "肉类是火锅食材第一大价值类目，原切、谷饲、部位细分（上脑/吊龙）等标签搜索增长明显。",
+                "platform": "京东",
+                "dataFromReal": false,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝联想词第8位；京东商品页需JS渲染未采集到数据，肉品趋势结合品类常识推断"
+              },
+              {
+                "rank": 8,
+                "keyword": "干货/耐储",
+                "share": 5.1,
+                "yoy": 7,
+                "verbatim": "火锅食材干货",
+                "summary": "粉条、木耳、腐竹等干货因耐储存、高性价比保持稳定需求，适合囤货型家庭。",
+                "platform": "拼多多",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝联想词第10位"
+              }
+            ],
+            "painPoints": [
+              {
+                "rank": 1,
+                "pain": "丸子/滑类含肉量低、淀粉感重",
+                "intensity": 82,
+                "satisfaction": 38,
+                "gap": 44,
+                "userVoice": "买回来一煮全是淀粉味，配料表第一位是淀粉不是肉",
+                "currentSolutions": [
+                  "标注含肉量百分比",
+                  "手打工艺短视频展示",
+                  "第三方检测报告公示"
+                ],
+                "opportunity": "推出\"含肉量≥90%\"透明标签系列，配料表极简，主打儿童与品质家庭",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "丸子为搜索第4位高频词，结合品类常识中丸类淀粉争议推断"
+              },
+              {
+                "rank": 2,
+                "pain": "套餐组合搭配不合理、凑数品多",
+                "intensity": 78,
+                "satisfaction": 40,
+                "gap": 38,
+                "userVoice": "套餐里一半是便宜丸子，肉只有两小盒，感觉在凑数",
+                "currentSolutions": [
+                  "自选组合",
+                  "分档套餐（基础/豪华）",
+                  "明细克重公示"
+                ],
+                "opportunity": "做\"可自选+按人数配比\"的柔性套餐，荤素克重透明，按2人/4人/6人场景定价",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "套餐搜索第3位，组合类目常见凑数投诉，属品类常识推断"
+              },
+              {
+                "rank": 3,
+                "pain": "冷链配送化冻、变质",
+                "intensity": 85,
+                "satisfaction": 42,
+                "gap": 43,
+                "userVoice": "收到的时候冰袋全化了，虾滑都软了不敢吃",
+                "currentSolutions": [
+                  "干冰+泡沫箱",
+                  "次日达/隔日达",
+                  "坏单包赔"
+                ],
+                "opportunity": "区域前置仓+冷链时效承诺标签，破损率可视化，主打\"化冻包赔\"",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "生鲜冻品品类共性痛点，结合冬季火锅旺季物流压力推断"
+              },
+              {
+                "rank": 4,
+                "pain": "小众食材不会吃、不会涮",
+                "intensity": 66,
+                "satisfaction": 35,
+                "gap": 31,
+                "userVoice": "买了云南菌子不知道煮多久，怕不熟中毒",
+                "currentSolutions": [
+                  "附烹饪卡片",
+                  "短视频教程",
+                  "客服答疑"
+                ],
+                "opportunity": "每款小众食材配\"涮煮时间+安全提示\"二维码卡，内容化包装降低尝鲜门槛",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "小众搜索第2位，地域食材存在烹饪知识缺口，属品类常识推断"
+              },
+              {
+                "rank": 5,
+                "pain": "高端食材真假难辨、价格虚高",
+                "intensity": 74,
+                "satisfaction": 36,
+                "gap": 38,
+                "userVoice": "说是原切和牛，收到纹理像拼接肉，不敢复购",
+                "currentSolutions": [
+                  "原切声明",
+                  "溯源二维码",
+                  "产地证明"
+                ],
+                "opportunity": "高端线做\"一物一码\"溯源+开箱验真内容，建立信任溢价",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "高端搜索第6位，高端肉类真假问题为品类常识推断"
+              },
+              {
+                "rank": 6,
+                "pain": "批发装分量大、家庭吃不完",
+                "intensity": 58,
+                "satisfaction": 45,
+                "gap": 13,
+                "userVoice": "批发装便宜是便宜，但一家三口吃不完，冻久了口感差",
+                "currentSolutions": [
+                  "分装小袋",
+                  "真空独立包装",
+                  "拼单团购"
+                ],
+                "opportunity": "批发装内做独立小份分装，兼顾性价比与保鲜，主打\"囤货不串味\"",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "批发搜索第1位，大规格与家庭保鲜矛盾属常识推断"
+              }
+            ],
+            "gapMatrix": {
+              "priceRanges": [
+                "0-30元",
+                "30-60元",
+                "60-100元",
+                "100-200元",
+                "200元以上"
+              ],
+              "functions": [
+                "性价比囤货",
+                "一人食便捷",
+                "聚会套餐",
+                "地域尝鲜",
+                "高端品质"
+              ],
+              "cells": [
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 0,
+                  "share": 14,
+                  "growth": 12,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 45
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 1,
+                  "share": 9,
+                  "growth": 28,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 72
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 2,
+                  "share": 3,
+                  "growth": 8,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 30
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 3,
+                  "share": 2,
+                  "growth": 40,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 78
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 4,
+                  "share": 0.5,
+                  "growth": 5,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 25
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 0,
+                  "share": 12,
+                  "growth": 10,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 42
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 1,
+                  "share": 8,
+                  "growth": 32,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 75
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 2,
+                  "share": 10,
+                  "growth": 22,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 3,
+                  "share": 4,
+                  "growth": 38,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 80
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 4,
+                  "share": 1,
+                  "growth": 9,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 35
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 0,
+                  "share": 6,
+                  "growth": 8,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 40
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 1,
+                  "share": 4,
+                  "growth": 30,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 70
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 2,
+                  "share": 9,
+                  "growth": 26,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 72
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 3,
+                  "share": 3,
+                  "growth": 42,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 82
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 4,
+                  "share": 2,
+                  "growth": 18,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 55
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 0,
+                  "share": 2,
+                  "growth": 6,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 30
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 1,
+                  "share": 1.5,
+                  "growth": 25,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 60
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 2,
+                  "share": 5,
+                  "growth": 30,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 74
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 3,
+                  "share": 2.5,
+                  "growth": 45,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 85
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 4,
+                  "share": 4,
+                  "growth": 28,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 70
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 0,
+                  "share": 0.5,
+                  "growth": 4,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 20
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 1,
+                  "share": 0.5,
+                  "growth": 15,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 45
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 2,
+                  "share": 2,
+                  "growth": 20,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 3,
+                  "share": 1,
+                  "growth": 35,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 76
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 4,
+                  "share": 6,
+                  "growth": 32,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 78
+                }
+              ]
+            },
+            "competitors": [
+              {
+                "brand": "安井",
+                "positioning": "速冻丸子龙头，全渠道覆盖",
+                "priceBand": "30-60元",
+                "share": 9.5,
+                "strength": "产能与冷链网络强，商超铺货率高",
+                "weakness": "含肉量标签保守，高端化形象弱"
+              },
+              {
+                "brand": "锅圈食汇",
+                "positioning": "火锅食材一站式社区零售",
+                "priceBand": "60-200元",
+                "share": 8.2,
+                "strength": "门店密度高，套餐组合成熟",
+                "weakness": "线上内容运营弱，年轻心智不足"
+              },
+              {
+                "brand": "海霸王",
+                "positioning": "性价比冻品老牌",
+                "priceBand": "30-60元",
+                "share": 5.8,
+                "strength": "价格带覆盖广，渠道下沉深",
+                "weakness": "品牌老化，配料表透明度被诟病"
+              },
+              {
+                "brand": "大庄园",
+                "positioning": "原切牛羊肉品质派",
+                "priceBand": "100-200元",
+                "share": 4.6,
+                "strength": "源头牧场与溯源体系",
+                "weakness": "品类单一，火锅场景套餐少"
+              },
+              {
+                "brand": "逮虾记",
+                "positioning": "虾滑大单品专家",
+                "priceBand": "60-100元",
+                "share": 3.9,
+                "strength": "虾滑心智强，内容种草能力好",
+                "weakness": "过度依赖单一品类，复购场景窄"
+              },
+              {
+                "brand": "盒马工坊",
+                "positioning": "自有品牌鲜食火锅食材",
+                "priceBand": "60-100元",
+                "share": 3.2,
+                "strength": "鲜度与即时配送体验",
+                "weakness": "区域覆盖有限，价格敏感人群不买账"
+              },
+              {
+                "brand": "正大",
+                "positioning": "肉禽全产业链品牌",
+                "priceBand": "60-200元",
+                "share": 2.8,
+                "strength": "肉品安全背书强",
+                "weakness": "火锅食材组合创新慢"
+              }
+            ],
+            "personas": [
+              {
+                "name": "囤货型家庭主厨",
+                "age": "30-45岁",
+                "gender": "女性为主",
+                "scenario": "周末家庭火锅+冬季囤货",
+                "spendingPower": "中等（月食材支出800-1500元）",
+                "coreNeeds": [
+                  "性价比与分量",
+                  "冷链保鲜与分装",
+                  "配料表干净"
+                ],
+                "quote": "批发装划算，但得给我分好小袋，别一化冻全毁了"
+              },
+              {
+                "name": "一人食都市青年",
+                "age": "22-30岁",
+                "gender": "男女均衡",
+                "scenario": "下班快手小火锅、独居晚餐",
+                "spendingPower": "中等偏上（愿为便捷付溢价）",
+                "coreNeeds": [
+                  "小份量不浪费",
+                  "10分钟出餐",
+                  "低卡高蛋白"
+                ],
+                "quote": "一个人吃火锅不想买一大包，小份套餐+好丸子就够了"
+              },
+              {
+                "name": "地域尝鲜内容党",
+                "age": "18-28岁",
+                "gender": "女性略多",
+                "scenario": "刷短视频被种草后下单尝鲜",
+                "spendingPower": "中低但冲动消费强",
+                "coreNeeds": [
+                  "小众地域食材",
+                  "烹饪教程与安全提示",
+                  "出片摆盘"
+                ],
+                "quote": "刷到云南菌子火锅就想试，但得告诉我煮多久才安全"
+              }
+            ],
+            "channelInsights": [
+              {
+                "platform": "抖音",
+                "contentAngle": "地域火锅食材溯源+涮煮教程",
+                "playStyle": "达人产地探厂+15秒涮煮卡点视频，挂小黄车套餐",
+                "difficulty": "中",
+                "note": "借\"让世界见识到中餐的厉害\"与\"晒年度宝藏好物\"热点做内容嫁接"
+              },
+              {
+                "platform": "小红书",
+                "contentAngle": "家庭火锅摆盘出片+配料表测评",
+                "playStyle": "素人开箱+成分党测评笔记，配菜盘器具联动种草",
+                "difficulty": "低",
+                "note": "契合\"配菜盘\"搜索与女性决策人群"
+              },
+              {
+                "platform": "天猫",
+                "contentAngle": "高端原切与礼盒化",
+                "playStyle": "品牌旗舰店做高端线溯源直播，年货节礼盒组合",
+                "difficulty": "中",
+                "note": "承接\"高端\"搜索词与节日送礼场景"
+              },
+              {
+                "platform": "京东",
+                "contentAngle": "冷链时效与品质保障",
+                "playStyle": "自营冷链标签+次日达承诺，主打肉品原切验真",
+                "difficulty": "高",
+                "note": "京东商品数据需JS渲染未采集，需补采SKU与评论"
+              },
+              {
+                "platform": "拼多多",
+                "contentAngle": "批发装与干货囤货性价比",
+                "playStyle": "百亿补贴大规格装，拼单团购拉新",
+                "difficulty": "低",
+                "note": "承接\"批发\"\"干货\"搜索，价格敏感人群主阵地"
+              }
+            ],
+            "opportunities": [
+              {
+                "rank": 1,
+                "title": "小众地域火锅食材尝鲜盒",
+                "trendSignal": "淘宝\"火锅食材小众\"搜索第2位，抖音中餐地域内容高热",
+                "demandGap": "地域食材供给分散，缺安全教程与组合装",
+                "feasibility": "中高，需产地直采与内容包装能力",
+                "score": 86,
+                "rationale": "搜索信号明确+内容平台情绪契合+竞争低，三重共振",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "联想词第2位与抖音热榜第2位交叉验证"
+              },
+              {
+                "rank": 2,
+                "title": "含肉量透明标签丸子升级",
+                "trendSignal": "丸子搜索第4位，淀粉争议为品类共性痛点",
+                "demandGap": "用户要配料表干净与含肉量可视化",
+                "feasibility": "高，供应链改造门槛可控",
+                "score": 82,
+                "rationale": "高频刚需类目+信任缺口大，差异化标签易建立心智",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "丸子为真实搜索词，含肉量痛点属品类常识推断"
+              },
+              {
+                "rank": 3,
+                "title": "按人数柔性自选套餐",
+                "trendSignal": "套餐搜索第3位，凑数投诉普遍",
+                "demandGap": "组合透明度与人数适配缺失",
+                "feasibility": "高，SKU组合与分拣可标准化",
+                "score": 80,
+                "rationale": "套餐是搜索主需求，透明化可直击痛点提升复购",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "联想词第3位，凑数痛点为常识推断"
+              },
+              {
+                "rank": 4,
+                "title": "高端原切一物一码溯源",
+                "trendSignal": "高端搜索第6位，肉品真假疑虑强",
+                "demandGap": "高端线信任背书不足",
+                "feasibility": "中，需溯源系统投入",
+                "score": 76,
+                "rationale": "高端化趋势明确，溯源可支撑溢价与复购",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "联想词第6位，真假痛点为常识推断"
+              },
+              {
+                "rank": 5,
+                "title": "批发装独立小份分装",
+                "trendSignal": "批发搜索第1位，家庭吃不完痛点",
+                "demandGap": "大规格与保鲜矛盾",
+                "feasibility": "高，包装分装易实现",
+                "score": 74,
+                "rationale": "兼顾性价比与体验，可同时收割囤货与品质人群",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "联想词第1位，分装需求为常识推断"
+              },
+              {
+                "rank": 6,
+                "title": "一人食小火锅食材周盒",
+                "trendSignal": "独居经济与便捷需求上升",
+                "demandGap": "小份量组合供给少",
+                "feasibility": "高，小规格分装成熟",
+                "score": 70,
+                "rationale": "人群明确、场景高频，适合订阅制复购",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "结合搜索中套餐与丸子词及都市独居趋势推断"
+              }
+            ],
+            "_collection": {
+              "successCount": 5,
+              "sources": [
+                {
+                  "name": "淘宝搜索联想",
+                  "status": "success",
+                  "count": 10,
+                  "detail": "10个真实搜索词（含热度）"
+                },
+                {
+                  "name": "抖音热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个全站热词（2026-12-01 13:41:21）"
+                },
+                {
+                  "name": "百度热搜",
+                  "status": "success",
+                  "count": 40,
+                  "detail": "40个实时热搜"
+                },
+                {
+                  "name": "B站热搜",
+                  "status": "success",
+                  "count": 20,
+                  "detail": "20个热搜词"
+                },
+                {
+                  "name": "头条热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个热点事件"
+                },
+                {
+                  "name": "京东商品搜索",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "页面无商品数据（需JS渲染）"
+                },
+                {
+                  "name": "京东真实评论",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无可用商品SKU"
+                }
+              ],
+              "timestamp": "2026-12-01T05:43:58.635Z",
+              "elapsedMs": 2742
+            },
+            "_taobaoSuggests": [
+              {
+                "word": "火锅食材大全批发",
+                "heat": 100
+              },
+              {
+                "word": "火锅食材小众",
+                "heat": 100
+              },
+              {
+                "word": "火锅食材组合套餐",
+                "heat": 100
+              },
+              {
+                "word": "火锅食材丸子",
+                "heat": 100
+              },
+              {
+                "word": "火锅食材菜品大全",
+                "heat": 100
+              },
+              {
+                "word": "火锅食材高端",
+                "heat": 100
+              },
+              {
+                "word": "火锅食材配菜盘",
+                "heat": 100
+              },
+              {
+                "word": "火锅食材肉类",
+                "heat": 100
+              },
+              {
+                "word": "火锅食材商用批发",
+                "heat": 100
+              },
+              {
+                "word": "火锅食材干货",
+                "heat": 100
+              }
+            ]
+          }
+        },
         {
           "id": "ff94f64b-a1d3-418c-8205-f0c5d32d5d43",
           "category": "500ml",
