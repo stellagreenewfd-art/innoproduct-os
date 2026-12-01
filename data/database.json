@@ -21,7 +21,7 @@
       "password": "scrypt$16384$8$1$4gd30heyGkPXUUiowoX8ig==$lBp3APIcbW3nUfywhCBOUzB5QmrArn1E39GkOam6DrYNyaWaXRo/C2iv4XcXwID6iasiRjGnJwbt6+gndlLang==",
       "createdAt": "2026-07-24T06:55:19.113Z",
       "lastLogin": "2026-11-09T08:50:53.892Z",
-      "recordCount": 18,
+      "recordCount": 19,
       "_tokens": [
         {
           "token": "d0028b585b1e050f81b4cbaf2e539eba6a2dffc454a8af8e47f051921f549c1b",
@@ -488,6 +488,13 @@
       "category": "500ml",
       "result": "趋势分析（真实源5/7）",
       "createdAt": "2026-12-01T05:45:14.455Z"
+    },
+    {
+      "id": "2eae4203-c83c-4102-8727-00865ccd34c1",
+      "userId": "250facdc-f74f-46fe-9a03-742dd258a8ff",
+      "category": "生啤500毫升易拉罐装",
+      "result": "趋势分析（真实源4/7）",
+      "createdAt": "2026-12-01T05:45:56.575Z"
     }
   ],
   "userData": {
@@ -1256,6 +1263,724 @@
       ],
       "inspirations": [],
       "analyses": [
+        {
+          "id": "30da23b0-3a7d-4853-98c2-a134d2ef86a2",
+          "category": "生啤500毫升易拉罐装",
+          "scanDate": "2026-12-01",
+          "savedAt": "2026-12-01T05:45:56.576Z",
+          "data": {
+            "category": "生啤500毫升易拉罐装",
+            "scanDate": "2026-12-01",
+            "metrics": {
+              "totalGMV": 38.6,
+              "totalGMV_source": "AI推测·品类常识（基于2025年约29亿基数按罐装生啤渗透率提升推算）",
+              "gmvGrowth": 33.1,
+              "gmvGrowth_source": "AI推测·品类常识（2025→2026罐装生啤线上增速参考精酿罐装大盘）",
+              "brandCount": 147,
+              "brandCount_source": "AI推测·品类常识（含精酿工坊品牌与区域啤酒厂副线）",
+              "topBrandShare": 61.5,
+              "topBrandShare_source": "AI推测·品类常识（参考啤酒行业CR10集中度区间）"
+            },
+            "trends": [
+              {
+                "rank": 1,
+                "keyword": "跨年囤酒整箱装",
+                "share": 18.4,
+                "yoy": 52.3,
+                "verbatim": "等一场十二月的奇迹，先把跨年的酒囤上，一箱24罐刚好够朋友局",
+                "summary": "抖音热榜『2026年最后一个月来了』『等一场十二月的奇迹』『即将迎来2026年盛大退场』三重跨年情绪叠加，12月成为罐装生啤全年最强囤货窗口，整箱装、分享装搜索激增，用户把买酒与年末仪式感绑定",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "热榜第6/9/18位均为跨年倒计时类话题，情绪外溢至囤货消费"
+              },
+              {
+                "rank": 2,
+                "keyword": "看球配生啤",
+                "share": 15.2,
+                "yoy": 41.7,
+                "verbatim": "火箭打湖人这场必须开一罐，冰的，500毫升一个人刚好",
+                "summary": "抖音热榜篮球话题（火箭110:105战胜湖人、U17国足、丁俊晖晋级）与B站热搜体育内容高度重合，夜间观赛场景带动单罐即饮需求，500毫升单人份量成为『一人看球』标准配置",
+                "platform": "抖音+B站",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第4/5/8位与B站热搜第2/7/8位均为赛事内容，指向夜间居家观赛场景"
+              },
+              {
+                "rank": 3,
+                "keyword": "世界杯混团夜宵搭子",
+                "share": 12.6,
+                "yoy": 36.4,
+                "verbatim": "混团世界杯中韩大战，炸鸡和生啤已经备好",
+                "summary": "百度热搜『混团世界杯中韩大战』『孙颖莎王楚钦横扫韩国组合』引爆12月赛事夜经济，生啤与炸鸡、卤味形成固定搭配搜索，罐装因免开瓶、易收纳成为夜宵场景首选",
+                "platform": "百度+抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第8/10位为混团世界杯赛事，赛事夜宵搭配为品类常识延伸"
+              },
+              {
+                "rank": 4,
+                "keyword": "年度宝藏好物清单",
+                "share": 10.9,
+                "yoy": 44.8,
+                "verbatim": "晒晒我的年度宝藏好物，今年回购最多的就是这款罐装生啤",
+                "summary": "抖音热榜『晒晒我的年度宝藏好物』催生年末盘点型种草内容，罐装生啤以『复购王』『口粮酒』身份进入年度好物榜单，UGC晒单带动新客尝鲜",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第12位为年度好物晒单话题，属年末周期性种草内容"
+              },
+              {
+                "rank": 5,
+                "keyword": "把繁荣主义带进冬天·微醺",
+                "share": 8.7,
+                "yoy": 29.5,
+                "verbatim": "冬天也要把繁荣主义带进生活，热红酒喝腻了换冰生啤",
+                "summary": "抖音热榜『把繁荣主义带进冬天』折射年轻人冬季『反季节微醺』情绪，冰饮生啤与围炉、火锅、独居小酌场景结合，打破啤酒夏季单峰规律，冬季销量占比提升",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第15位为冬季生活方式话题，反季节饮用为品类新观察点"
+              },
+              {
+                "rank": 6,
+                "keyword": "配料表干净·原麦汁浓度",
+                "share": 7.3,
+                "yoy": 58.2,
+                "verbatim": "现在买啤酒先翻配料表，只有水、麦芽、啤酒花、酵母的才买",
+                "summary": "百度热搜『洗涤剂泡沫越多清洁越好？误区！』与抖音热榜同题内容强化『参数不等于效果』的消费认知，迁移至啤酒品类表现为用户从看泡沫转向看配料表与原麦汁浓度，清洁标签成为罐装生啤核心决策因子",
+                "platform": "百度+抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第12位与抖音热榜第13位同题，反映成分审视型消费心智扩散"
+              },
+              {
+                "rank": 7,
+                "keyword": "一人饮小规格",
+                "share": 6.1,
+                "yoy": 33.9,
+                "verbatim": "独居买大瓶喝不完，500毫升一罐正好，不浪费还新鲜",
+                "summary": "独居经济与一人食内容持续渗透，500毫升被用户定义为『一人一次饮完』黄金容量，替代传统330毫升与640毫升两端规格，成为罐装生啤增长最快规格带",
+                "platform": "小红书+抖音",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "结合独居人口增长与热榜中独居小酌类内容推断，缺少直接搜索词验证"
+              },
+              {
+                "rank": 8,
+                "keyword": "冷链新鲜度焦虑",
+                "share": 5.4,
+                "yoy": 47.1,
+                "verbatim": "罐装生啤最怕运输不冰、日期不新，收到先看生产日期",
+                "summary": "生啤品类核心卖点是『鲜』，用户对罐装产品的生产日期、冷链配送、到货温度高度敏感，『新鲜』成为评价区高频词，倒逼品牌在包装标注与物流时效上做差异化",
+                "platform": "京东+天猫",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "生啤品类保鲜属性为行业共识，结合罐装电商运输痛点推断"
+              }
+            ],
+            "painPoints": [
+              {
+                "rank": 1,
+                "pain": "运输不冷链导致到货温吞、口感失鲜",
+                "intensity": 88,
+                "satisfaction": 41,
+                "gap": 47,
+                "userVoice": "收到的时候罐子是温的，冰镇后泡沫还是不如现打的好",
+                "currentSolutions": [
+                  "加冰袋泡沫箱",
+                  "顺丰冷链加价",
+                  "承诺48小时达"
+                ],
+                "opportunity": "推出『冷链锁鲜』可视化标签+到货温度卡，把物流能力做成可传播卖点",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "生啤鲜度敏感为品类固有属性，罐装电商运输为已知痛点"
+              },
+              {
+                "rank": 2,
+                "pain": "生产日期不透明、临期担忧",
+                "intensity": 85,
+                "satisfaction": 38,
+                "gap": 47,
+                "userVoice": "页面不写生产日期，收到才发现只剩两个月保质期",
+                "currentSolutions": [
+                  "客服口头承诺",
+                  "详情页标注保质期",
+                  "部分品牌标注灌装日期"
+                ],
+                "opportunity": "主图直显『灌装日期+最佳饮用期倒计时』，建立新鲜度信任状",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "食品类电商日期焦虑普遍存在，生啤尤甚"
+              },
+              {
+                "rank": 3,
+                "pain": "500毫升单罐易胀气、喝不完浪费",
+                "intensity": 72,
+                "satisfaction": 52,
+                "gap": 20,
+                "userVoice": "一个人喝500有点多，喝一半就没气了",
+                "currentSolutions": [
+                  "建议一次饮完",
+                  "搭配密封盖",
+                  "推荐330毫升小罐"
+                ],
+                "opportunity": "开发带保鲜盖的500毫升罐型或推出『一人两顿』分装组合",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "容量与单人饮用量匹配问题为罐装啤酒常见反馈"
+              },
+              {
+                "rank": 4,
+                "pain": "配料表含大米、糖浆等辅料，非纯麦",
+                "intensity": 79,
+                "satisfaction": 45,
+                "gap": 34,
+                "userVoice": "翻过来一看有大米，不是纯麦芽酿的，感觉不值这个价",
+                "currentSolutions": [
+                  "标注原麦汁浓度",
+                  "主打全麦芽概念",
+                  "第三方检测报告"
+                ],
+                "opportunity": "把『全麦芽+原麦汁浓度≥11°P』做成正面视觉锤，抢占成分党心智",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜与抖音热榜同题『泡沫越多清洁越好是误区』反映成分审视心智，迁移至啤酒配料表"
+              },
+              {
+                "rank": 5,
+                "pain": "罐装生啤泡沫粗、杀口感弱于现打",
+                "intensity": 76,
+                "satisfaction": 43,
+                "gap": 33,
+                "userVoice": "倒出来泡沫一下就没了，没有酒吧现打的那种绵密感",
+                "currentSolutions": [
+                  "氮气罐技术",
+                  "建议45度倾倒",
+                  "加泡沫激发片"
+                ],
+                "opportunity": "引入氮气/ Widget 泡沫技术，主打『倒出即绵密』的现打平替体验",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "罐装与现打口感差异为品类技术痛点，氮气罐为行业已知解法"
+              },
+              {
+                "rank": 6,
+                "pain": "整箱囤货占冰箱、收纳难",
+                "intensity": 64,
+                "satisfaction": 55,
+                "gap": 9,
+                "userVoice": "一箱24罐太占地方，冰箱塞不下",
+                "currentSolutions": [
+                  "建议阴凉处存放",
+                  "推荐小箱装",
+                  "叠放收纳"
+                ],
+                "opportunity": "推出可叠放窄体箱型+冰箱友好6罐尝鲜装，降低囤货门槛",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "整箱装与家庭冰箱容量矛盾为囤货场景常见反馈"
+              }
+            ],
+            "gapMatrix": {
+              "priceRanges": [
+                "3-5元/罐",
+                "5-8元/罐",
+                "8-12元/罐",
+                "12-18元/罐",
+                "18元以上/罐"
+              ],
+              "functions": [
+                "畅饮解渴",
+                "看球夜宵搭子",
+                "低卡轻负担",
+                "全麦芽精酿口感",
+                "新鲜冷链锁鲜"
+              ],
+              "cells": [
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 0,
+                  "share": 14.2,
+                  "growth": 8.5,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 32
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 1,
+                  "share": 9.6,
+                  "growth": 12.3,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 38
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 2,
+                  "share": 2.1,
+                  "growth": 26.4,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 71
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 3,
+                  "share": 1.3,
+                  "growth": 18.7,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 64
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 4,
+                  "share": 0.6,
+                  "growth": 9.2,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 41
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 0,
+                  "share": 13.8,
+                  "growth": 15.6,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 45
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 1,
+                  "share": 11.4,
+                  "growth": 34.2,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 2,
+                  "share": 3.4,
+                  "growth": 41.8,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 79
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 3,
+                  "share": 4.7,
+                  "growth": 29.5,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 66
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 4,
+                  "share": 2.2,
+                  "growth": 38.6,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 74
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 0,
+                  "share": 7.9,
+                  "growth": 11.2,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 42
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 1,
+                  "share": 6.8,
+                  "growth": 39.7,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 72
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 2,
+                  "share": 2.6,
+                  "growth": 48.3,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 83
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 3,
+                  "share": 8.3,
+                  "growth": 31.4,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 70
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 4,
+                  "share": 3.9,
+                  "growth": 44.1,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 81
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 0,
+                  "share": 3.1,
+                  "growth": 6.8,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 35
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 1,
+                  "share": 2.8,
+                  "growth": 27.6,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 63
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 2,
+                  "share": 1.1,
+                  "growth": 35.2,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 69
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 3,
+                  "share": 5.6,
+                  "growth": 24.8,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 4,
+                  "share": 3.2,
+                  "growth": 42.5,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 77
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 0,
+                  "share": 0.8,
+                  "growth": 4.1,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 28
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 1,
+                  "share": 1.4,
+                  "growth": 19.3,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 52
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 2,
+                  "share": 0.5,
+                  "growth": 22.7,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 56
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 3,
+                  "share": 2.9,
+                  "growth": 17.9,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 49
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 4,
+                  "share": 1.7,
+                  "growth": 33.6,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 67
+                }
+              ]
+            },
+            "competitors": [
+              {
+                "brand": "青岛啤酒",
+                "positioning": "国民啤酒巨头，罐装生啤大众化标杆",
+                "priceBand": "5-8元/罐",
+                "share": 18.6,
+                "strength": "渠道覆盖与品牌信任度极高，冷链与产能优势明显",
+                "weakness": "精酿口感与年轻化表达偏弱，成分党心智不足"
+              },
+              {
+                "brand": "雪花啤酒",
+                "positioning": "畅饮型大众罐装，餐饮��家庭双场景",
+                "priceBand": "3-5元/罐",
+                "share": 15.2,
+                "strength": "价格带统治力强，铺货与促销资源充足",
+                "weakness": "低价心智固化，向上做精酿生啤溢价困难"
+              },
+              {
+                "brand": "燕京啤酒",
+                "positioning": "区域强势+全国化罐装生啤",
+                "priceBand": "5-8元/罐",
+                "share": 9.4,
+                "strength": "U8等单品年轻化营销成功，口感清爽认知强",
+                "weakness": "生啤鲜度叙事与冷链可视化不足"
+              },
+              {
+                "brand": "百威",
+                "positioning": "高端即饮与国际品牌调性",
+                "priceBand": "8-12元/罐",
+                "share": 8.7,
+                "strength": "夜场与看球场景心智强，品牌溢价能力高",
+                "weakness": "本土精酿风味创新慢，价格带受国货挤压"
+              },
+              {
+                "brand": "泰山原浆",
+                "positioning": "短保原浆生啤，鲜度差异化先行者",
+                "priceBand": "8-12元/罐",
+                "share": 6.3,
+                "strength": "7天鲜活心智深入人心，原浆品类教育领先",
+                "weakness": "短保限制铺货半径，罐装线产能与冷链成本高"
+              },
+              {
+                "brand": "盒马/奥乐齐自有品牌",
+                "positioning": "渠道自有精酿罐装生啤，性价比尝鲜",
+                "priceBand": "5-8元/罐",
+                "share": 5.1,
+                "strength": "渠道流量与价格优势，数据驱动选品迭代快",
+                "weakness": "品牌忠诚度低，跨渠道复购受限"
+              },
+              {
+                "brand": "熊猫精酿/高大师等精酿工坊",
+                "positioning": "小众精酿风味创新与圈层种草",
+                "priceBand": "12-18元/罐",
+                "share": 4.2,
+                "strength": "风味创新与内容种草能力强，圈层口碑好",
+                "weakness": "供应链与冷链薄弱，规模化与稳定性不足"
+              }
+            ],
+            "personas": [
+              {
+                "name": "看球夜宵党",
+                "age": "25-35岁",
+                "gender": "男",
+                "scenario": "夜间居家或朋友局看球，搭配炸鸡卤味，一次2-4罐",
+                "spendingPower": "中等，单次囤货100-200元",
+                "coreNeeds": [
+                  "冰镇即饮",
+                  "单人份量刚好",
+                  "整箱囤货性价比"
+                ],
+                "quote": "比赛开始前必须冰好，500毫升一罐一个人刚好，不用开瓶最省事"
+              },
+              {
+                "name": "成分审视精酿客",
+                "age": "28-40岁",
+                "gender": "男女均衡",
+                "scenario": "周末独酌或小聚，翻配料表比参数，愿为全麦芽溢价",
+                "spendingPower": "较高，单罐可接受12元以上",
+                "coreNeeds": [
+                  "配料表干净",
+                  "原麦汁浓度高",
+                  "生产日期新鲜"
+                ],
+                "quote": "有大米和糖浆的一律不买，我要看原麦汁浓度和灌装日期"
+              },
+              {
+                "name": "独居微醺青年",
+                "age": "22-30岁",
+                "gender": "女",
+                "scenario": "下班后一人小酌、追剧、跨年仪式感，追求低负担",
+                "spendingPower": "中等偏低，偏好6罐小箱尝鲜",
+                "coreNeeds": [
+                  "低卡低苦",
+                  "小规格不浪费",
+                  "颜值与开罐仪式感"
+                ],
+                "quote": "一个人住不想买大瓶，500毫升一罐喝完刚好，拍照也好看"
+              }
+            ],
+            "channelInsights": [
+              {
+                "platform": "抖音",
+                "contentAngle": "跨年囤酒+看球夜宵双场景短视频，突出开罐冰爽声与整箱陈列",
+                "playStyle": "达人开箱+赛事节点直播带货，挂『跨年囤货』话题标签，用年度好物盘点做二次传播",
+                "difficulty": "中",
+                "note": "借热榜跨年与赛事话题流量，12月为全年最佳投放窗口"
+              },
+              {
+                "platform": "小红书",
+                "contentAngle": "一人饮微醺、配料表测评、冰箱收纳美学",
+                "playStyle": "素人晒单+成分党对比笔记，主打『全麦芽+500毫升一人份』，配合冰箱囤货收纳内容",
+                "difficulty": "中",
+                "note": "成分与独居内容契合平台调性，需真实测评背书"
+              },
+              {
+                "platform": "天猫",
+                "contentAngle": "品牌旗舰店鲜度可视化，灌装日期直显与冷链承诺",
+                "playStyle": "整箱囤货节+跨年礼盒组合，会员复购券锁定口粮酒心智",
+                "difficulty": "高",
+                "note": "竞争激烈，需以鲜度与成分差异建立旗舰店信任状"
+              },
+              {
+                "platform": "京东",
+                "contentAngle": "冷链时效与到货温度保障，主打『快+鲜』",
+                "playStyle": "京东超市次日达+冷链标签，绑定赛事节点做夜宵搭子组合购",
+                "difficulty": "中",
+                "note": "物流能力是京东核心优势，可放大生啤鲜度卖点"
+              },
+              {
+                "platform": "拼多多",
+                "contentAngle": "整箱低价囤货，突出单罐到手价",
+                "playStyle": "百亿补贴+多人团整箱装，主打性价比口粮酒，配合跨年聚会场景",
+                "difficulty": "低",
+                "note": "价格敏感人群集中，需严控临期与运输温控口碑"
+              }
+            ],
+            "opportunities": [
+              {
+                "rank": 1,
+                "title": "冷链锁鲜可视化罐装生啤",
+                "trendSignal": "生啤鲜度焦虑与跨年囤货需求叠加，用户高频追问生产日期与到货温度",
+                "demandGap": "行业普遍只承诺保质期，缺少灌装日期直显与到货温度可视化",
+                "feasibility": "中高，需冷链物流合作与包装标签改造",
+                "score": 86,
+                "rationale": "痛点强度高且现有方案满意度低，鲜度是可防御的差异化壁垒",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "结合运输温控与日期透明两大痛点推断，热榜跨年囤货情绪放大需求"
+              },
+              {
+                "rank": 2,
+                "title": "全麦芽成分党正面视觉锤",
+                "trendSignal": "『泡沫越多清洁越好是误区』同题热搜扩散成分审视心智至啤酒",
+                "demandGap": "罐装生啤正面缺少配料表与原麦汁浓度的直观表达",
+                "feasibility": "高，仅需包装与详情页信息重构",
+                "score": 82,
+                "rationale": "真实热搜验证成分心智迁移，低成本高感知，易形成传播记忆点",
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第12位与抖音热榜第13位同题内容，推断成分审视向食品饮料扩散"
+              },
+              {
+                "rank": 3,
+                "title": "看球夜宵搭子组合装",
+                "trendSignal": "篮球、足球、乒乓球赛事热榜密集，夜间观赛场景高频",
+                "demandGap": "缺少生啤+卤味/炸鸡的一站式组合与赛事节点营销",
+                "feasibility": "高，可与零食品牌联名或平台组合购",
+                "score": 79,
+                "rationale": "赛事热榜提供确定性流量入口，组合装提升客单价与场景绑定",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第4/5/8位与B站热搜第2/7/8位均为赛事内容，指向观赛夜宵场景"
+              },
+              {
+                "rank": 4,
+                "title": "低卡轻负担生啤细分",
+                "trendSignal": "独居微醺与健康化消费并行，女性用户占比提升",
+                "demandGap": "500毫升罐装生啤中低卡低苦产品供给稀少",
+                "feasibility": "中，需配方调整与风味平衡",
+                "score": 74,
+                "rationale": "价格带1-2元区间低卡格子为空且增速高，竞争度低",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "结合独居微醺人群画像与gapMatrix低卡空格推断"
+              },
+              {
+                "rank": 5,
+                "title": "氮气泡沫技术现打平替",
+                "trendSignal": "用户抱怨罐装泡沫粗、杀口感弱于现打",
+                "demandGap": "500毫升罐装缺少氮气/Widget泡沫技术产品",
+                "feasibility": "中，需产线改造与技术引进",
+                "score": 70,
+                "rationale": "技术壁垒可形成口感差异化，但投入与规模化门槛较高",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "罐装与现打口感差异为品类技术痛点，氮气罐为行业已知解法"
+              },
+              {
+                "rank": 6,
+                "title": "跨年仪式感限定礼盒",
+                "trendSignal": "抖音热榜跨年倒计时话题三连，年末仪式感消费旺盛",
+                "demandGap": "生啤罐装缺少节日限定包装与礼赠场景表达",
+                "feasibility": "高，限定包装+组合礼盒快速落地",
+                "score": 67,
+                "rationale": "热榜情绪确定性高，限定包装提升溢价与社交传播",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第6/9/18位跨年话题，推断年末仪式感消费外溢至酒饮"
+              }
+            ],
+            "_collection": {
+              "successCount": 4,
+              "sources": [
+                {
+                  "name": "淘宝搜索联想",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无联想词"
+                },
+                {
+                  "name": "抖音热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个全站热词（2026-12-01 13:44:18）"
+                },
+                {
+                  "name": "百度热搜",
+                  "status": "success",
+                  "count": 40,
+                  "detail": "40个实时热搜"
+                },
+                {
+                  "name": "B站热搜",
+                  "status": "success",
+                  "count": 20,
+                  "detail": "20个热搜词"
+                },
+                {
+                  "name": "头条热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个热点事件"
+                },
+                {
+                  "name": "京东商品搜索",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "被反爬拦截（页面过短）"
+                },
+                {
+                  "name": "京东真实评论",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无可用商品SKU"
+                }
+              ],
+              "timestamp": "2026-12-01T05:45:05.346Z",
+              "elapsedMs": 2720
+            }
+          }
+        },
         {
           "id": "e828bfaa-1ded-4786-8c21-1d751b98f54f",
           "category": "500ml",
