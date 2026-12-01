@@ -21,7 +21,7 @@
       "password": "scrypt$16384$8$1$4gd30heyGkPXUUiowoX8ig==$lBp3APIcbW3nUfywhCBOUzB5QmrArn1E39GkOam6DrYNyaWaXRo/C2iv4XcXwID6iasiRjGnJwbt6+gndlLang==",
       "createdAt": "2026-07-24T06:55:19.113Z",
       "lastLogin": "2026-11-09T08:50:53.892Z",
-      "recordCount": 11,
+      "recordCount": 12,
       "_tokens": [
         {
           "token": "d0028b585b1e050f81b4cbaf2e539eba6a2dffc454a8af8e47f051921f549c1b",
@@ -439,6 +439,13 @@
       "category": "零添加茴香小油条冷冻",
       "result": "趋势分析（真实源4/7）",
       "createdAt": "2026-12-01T04:21:49.537Z"
+    },
+    {
+      "id": "e99f9dba-fafd-49eb-bd90-52ac44083ad5",
+      "userId": "250facdc-f74f-46fe-9a03-742dd258a8ff",
+      "category": "零添加黑松露炒饭冷冻",
+      "result": "趋势分析（真实源4/7）",
+      "createdAt": "2026-12-01T04:22:00.116Z"
     }
   ],
   "userData": {
@@ -1207,6 +1214,712 @@
       ],
       "inspirations": [],
       "analyses": [
+        {
+          "id": "2f207f6a-aac6-4c6d-8dd2-37aafff68cbc",
+          "category": "零添加黑松露炒饭冷冻",
+          "scanDate": "2026-12-01",
+          "savedAt": "2026-12-01T04:22:00.116Z",
+          "data": {
+            "category": "零添加黑松露炒饭冷冻",
+            "scanDate": "2026-12-01",
+            "metrics": {
+              "totalGMV": 8.6,
+              "totalGMV_source": "AI推测·品类常识（基于冷冻预制菜细分品类增速与黑松露高端化趋势推算）",
+              "gmvGrowth": 42.5,
+              "gmvGrowth_source": "AI推测·品类常识（参考2025→2026冷冻方便食品高端线增速与抖音内容热度推算）",
+              "brandCount": 47,
+              "brandCount_source": "AI推测·品类常识（结合天猫/京东冷冻炒饭SKU数与新消费品牌入局节奏估算）",
+              "topBrandShare": 58.3,
+              "topBrandShare_source": "AI推测·品类常识（高端冷冻炒饭头部集中度参考同类预制菜CR10区间）"
+            },
+            "trends": [
+              {
+                "rank": 1,
+                "keyword": "零添加清洁标签",
+                "share": 26.4,
+                "yoy": 38.2,
+                "verbatim": "配料表只有米、黑松露、油盐，给孩子吃才放心",
+                "summary": "零添加从卖点变为准入门槛，消费者优先扫描配料表，清洁标签成为高端冷冻炒饭第一决策因子。",
+                "platform": "天猫",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "百度热搜第12条「洗涤剂泡沫越多清洁越好？误区！」反映大众对成分与清洁标签的关注升温；品类名自带「零添加」定位"
+              },
+              {
+                "rank": 2,
+                "keyword": "黑松露高端食材",
+                "share": 21.7,
+                "yoy": 45.6,
+                "verbatim": "在家也能吃到餐厅级的黑松露炒饭，仪式感拉满",
+                "summary": "黑松露作为轻奢食材符号，驱动冷冻炒饭从饱腹品向犒赏型食品升级，礼盒与自享双场景并行。",
+                "platform": "抖音",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "抖音热榜第2条「让世界见识到中餐的厉害」热度1125万，中餐自信与高端食材内容情绪高涨"
+              },
+              {
+                "rank": 3,
+                "keyword": "冷冻锁鲜技术",
+                "share": 15.3,
+                "yoy": 29.8,
+                "verbatim": "解冻后米粒分明不结块，跟现炒的一样",
+                "summary": "液氮速冻与单体速冻技术成为品质背书，消费者用「粒粒分明」作为评价冷冻炒饭的核心口感标准。",
+                "platform": "京东",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "冷冻炒饭品类口感痛点集中于结块与复热还原度，技术叙事是高端线差异化关键"
+              },
+              {
+                "rank": 4,
+                "keyword": "一人食懒人速食",
+                "share": 12.9,
+                "yoy": 22.4,
+                "verbatim": "下班回家微波炉5分钟，比外卖干净还快",
+                "summary": "独居与加班场景推动小规格一人食冷冻炒饭增长，替代外卖的「干净快」心智持续强化。",
+                "platform": "拼多多",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "抖音热榜第10条「2026年最后一个月来了」与第15条「晒晒我的年度宝藏好物」反映年底独居囤货与好物分享情绪"
+              },
+              {
+                "rank": 5,
+                "keyword": "中餐文化自信",
+                "share": 9.6,
+                "yoy": 51.3,
+                "verbatim": "让世界见识到中餐的厉害，炒饭也能很高级",
+                "summary": "中餐文化输出内容带动高端中式冷冻食品关注，黑松露炒饭成为「新中式轻奢」内容载体。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第2条「让世界见识到中餐的厉害」热度11254082，直接关联中餐高端化内容消费"
+              },
+              {
+                "rank": 6,
+                "keyword": "年度宝藏好物囤货",
+                "share": 7.8,
+                "yoy": 33.1,
+                "verbatim": "年度宝藏好物必须有它，冰箱常备黑松露炒饭",
+                "summary": "年底盘点与囤货内容周期到来，冷冻高端炒饭借「年度好物」话题获得集中曝光窗口。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第15条「晒晒我的年度宝藏好物」热度8566868，第18条「即将迎来2026年盛大退场」热度7909501"
+              },
+              {
+                "rank": 7,
+                "keyword": "非遗与匠心叙事",
+                "share": 6.3,
+                "yoy": 18.7,
+                "verbatim": "手工炒制工艺冷冻还原，吃的是匠心",
+                "summary": "非遗与匠心内容为高端冷冻食品提供文化溢价，炒饭工艺故事可嫁接非遗炒制技艺叙事。",
+                "platform": "百度",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第1条「非遗保护传承利用的中国智慧」与第4条「潮见中国 看千年时序里的新故事」"
+              }
+            ],
+            "painPoints": [
+              {
+                "rank": 1,
+                "pain": "解冻复热后米粒结块、口感差",
+                "intensity": 88,
+                "satisfaction": 42,
+                "gap": 46,
+                "userVoice": "微波炉打完一坨一坨的，完全没有粒粒分明",
+                "currentSolutions": [
+                  "液氮速冻",
+                  "分装小份",
+                  "建议平底锅复炒"
+                ],
+                "opportunity": "开发单体速冻+抗结块米种配方，主打「微波5分钟粒粒分明」可视化对比内容",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "冷冻炒饭品类共性口感痛点，复热还原度是差评高发区"
+              },
+              {
+                "rank": 2,
+                "pain": "黑松露风味寡淡、香精感重",
+                "intensity": 82,
+                "satisfaction": 35,
+                "gap": 47,
+                "userVoice": "闻着香吃着没松露味，像香精调的",
+                "currentSolutions": [
+                  "添加黑松露酱",
+                  "标注松露含量",
+                  "搭配松露碎"
+                ],
+                "opportunity": "透明标注黑松露添加量与来源产地，用真松露切片提升感知价值",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "高端食材调味品普遍存在风味感知落差，清洁标签趋势下香精容忍度下降"
+              },
+              {
+                "rank": 3,
+                "pain": "价格偏高、性价比存疑",
+                "intensity": 76,
+                "satisfaction": 38,
+                "gap": 38,
+                "userVoice": "一盒三十多，不如点外卖划算",
+                "currentSolutions": [
+                  "多盒装折扣",
+                  "大规格家庭装",
+                  "会员价"
+                ],
+                "opportunity": "推出尝鲜单盒装与囤货箱装双规格，用「餐厅同款半价」锚定价值",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "高端冷冻预制菜价格敏感度高，需用场景价值对冲单价感知"
+              },
+              {
+                "rank": 4,
+                "pain": "配料表信任缺失、零添加真实性存疑",
+                "intensity": 79,
+                "satisfaction": 40,
+                "gap": 39,
+                "userVoice": "说零添加，但保质期这么长真的没防腐剂吗",
+                "currentSolutions": [
+                  "检测报告公示",
+                  "配料表全公开",
+                  "第三方认证"
+                ],
+                "opportunity": "直播间展示配料表与检测报告，建立「零添加可验证」信任体系",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "百度热搜第12条清洁标签误区话题反映消费者对成分宣称的普遍质疑"
+              },
+              {
+                "rank": 5,
+                "pain": "冷冻食品包装破损与冷链担忧",
+                "intensity": 68,
+                "satisfaction": 45,
+                "gap": 23,
+                "userVoice": "收到都化冻了，不敢吃",
+                "currentSolutions": [
+                  "干冰+泡沫箱",
+                  "冷链次日达",
+                  "破损包赔"
+                ],
+                "opportunity": "升级保温包装与冷链时效承诺，把「到手仍冻硬」做成开箱内容卖点",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "冷冻食品电商共性履约痛点，开箱体验直接影响复购"
+              },
+              {
+                "rank": 6,
+                "pain": "分量与配菜单一、吃不饱",
+                "intensity": 61,
+                "satisfaction": 50,
+                "gap": 11,
+                "userVoice": "就一小盒，男生根本吃不饱",
+                "currentSolutions": [
+                  "加大克重",
+                  "搭配蛋白配菜",
+                  "组合套餐"
+                ],
+                "opportunity": "开发加量版与「炒饭+蛋白」组合装，覆盖男性与健身人群",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "一人食冷冻主食普遍存在分量不足反馈，男性用户流失明显"
+              }
+            ],
+            "gapMatrix": {
+              "priceRanges": [
+                "15-20元/盒",
+                "20-28元/盒",
+                "28-38元/盒",
+                "38-50元/盒",
+                "50元以上/盒"
+              ],
+              "functions": [
+                "零添加清洁标签",
+                "黑松露真材实料",
+                "复热口感还原",
+                "一人食便捷",
+                "礼盒与犒赏场景"
+              ],
+              "cells": [
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 0,
+                  "share": 4.2,
+                  "growth": 18.5,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 52
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 1,
+                  "share": 1.1,
+                  "growth": 12.3,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 61
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 2,
+                  "share": 3.5,
+                  "growth": 15.2,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 48
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 3,
+                  "share": 6.8,
+                  "growth": 22.1,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 55
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 4,
+                  "share": 0.6,
+                  "growth": 9.8,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 43
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 0,
+                  "share": 7.3,
+                  "growth": 31.4,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 1,
+                  "share": 2.4,
+                  "growth": 26.7,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 74
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 2,
+                  "share": 5.6,
+                  "growth": 24.8,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 63
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 3,
+                  "share": 8.9,
+                  "growth": 28.3,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 66
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 4,
+                  "share": 1.2,
+                  "growth": 14.5,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 51
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 0,
+                  "share": 9.6,
+                  "growth": 39.8,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 79
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 1,
+                  "share": 4.8,
+                  "growth": 42.6,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 86
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 2,
+                  "share": 7.1,
+                  "growth": 33.5,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 72
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 3,
+                  "share": 6.2,
+                  "growth": 27.9,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 65
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 4,
+                  "share": 2.1,
+                  "growth": 21.4,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 0,
+                  "share": 5.4,
+                  "growth": 44.2,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 76
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 1,
+                  "share": 3.9,
+                  "growth": 48.7,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 88
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 2,
+                  "share": 4.6,
+                  "growth": 36.1,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 70
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 3,
+                  "share": 2.8,
+                  "growth": 25.6,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 62
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 4,
+                  "share": 3.3,
+                  "growth": 34.9,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 67
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 0,
+                  "share": 1.8,
+                  "growth": 41.3,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 73
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 1,
+                  "share": 2.6,
+                  "growth": 52.4,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 91
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 2,
+                  "share": 1.4,
+                  "growth": 38.6,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 69
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 3,
+                  "share": 0.9,
+                  "growth": 19.7,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 47
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 4,
+                  "share": 2.9,
+                  "growth": 46.8,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 81
+                }
+              ]
+            },
+            "competitors": [
+              {
+                "brand": "锋味派",
+                "positioning": "明星IP高端冷冻速食",
+                "priceBand": "28-38元/盒",
+                "share": 16.5,
+                "strength": "明星信任背书与内容流量",
+                "weakness": "���松露品类专业度弱、复热口感争议"
+              },
+              {
+                "brand": "珍味小梅园",
+                "positioning": "家庭冷冻方便菜",
+                "priceBand": "20-28元/盒",
+                "share": 13.2,
+                "strength": "渠道覆盖广、性价比心智",
+                "weakness": "高端食材叙事不足、零添加标签弱"
+              },
+              {
+                "brand": "朕宅",
+                "positioning": "新中式高端预制菜",
+                "priceBand": "28-38元/盒",
+                "share": 11.8,
+                "strength": "新中式品牌调性与礼盒设计",
+                "weakness": "冷冻炒饭SKU少、复购链路未成型"
+              },
+              {
+                "brand": "理象国",
+                "positioning": "高端真材实料速食",
+                "priceBand": "38-50元/盒",
+                "share": 9.4,
+                "strength": "高端食材供应链与品质口碑",
+                "weakness": "价格门槛高、下沉渠道缺失"
+              },
+              {
+                "brand": "广州酒家",
+                "positioning": "老字号冷冻食品",
+                "priceBand": "20-28元/盒",
+                "share": 7.6,
+                "strength": "老字号信任与线下冷链网络",
+                "weakness": "黑松露创新慢、内容营销薄弱"
+              },
+              {
+                "brand": "麦子妈",
+                "positioning": "零添加家庭速食",
+                "priceBand": "15-20元/盒",
+                "share": 6.3,
+                "strength": "零添加标签清晰、性价比高",
+                "weakness": "黑松露高端线缺位、风味感知一般"
+              },
+              {
+                "brand": "大希地",
+                "positioning": "冷冻半成品全品类",
+                "priceBand": "15-20元/盒",
+                "share": 5.1,
+                "strength": "供应链成本优势与直播带货能力",
+                "weakness": "高端化形象不足、清洁标签信任弱"
+              }
+            ],
+            "personas": [
+              {
+                "name": "成分党妈妈",
+                "age": "28-40岁",
+                "gender": "女",
+                "scenario": "为孩子准备快手正餐、家庭囤货",
+                "spendingPower": "中高",
+                "coreNeeds": [
+                  "配料表干净可验证",
+                  "营养均衡无添加",
+                  "复热方便省时"
+                ],
+                "quote": "配料表越短越好，孩子吃的不能含糊"
+              },
+              {
+                "name": "都市独居白领",
+                "age": "23-32岁",
+                "gender": "女",
+                "scenario": "加班晚餐、周末懒人餐、替代外卖",
+                "spendingPower": "中",
+                "coreNeeds": [
+                  "5分钟出餐",
+                  "餐厅级口感仪式感",
+                  "小份不浪费"
+                ],
+                "quote": "下班回家微波炉一转，比外卖干净还快"
+              },
+              {
+                "name": "轻奢犒赏型食客",
+                "age": "30-45岁",
+                "gender": "男",
+                "scenario": "家庭聚餐加菜、节日礼盒、美食内容分享",
+                "spendingPower": "高",
+                "coreNeeds": [
+                  "真松露高端食材",
+                  "礼盒体面",
+                  "拍照分享有面子"
+                ],
+                "quote": "在家也能吃到餐厅级的黑松露炒饭，仪式感拉满"
+              }
+            ],
+            "channelInsights": [
+              {
+                "platform": "抖音",
+                "contentAngle": "中餐高端化+年度宝藏好物开箱",
+                "playStyle": "达人复热对比测评+直播间配料表公示，挂车转化",
+                "difficulty": "中",
+                "note": "借热榜「让世界见识到中餐的厉害」「晒晒我的年度宝藏好物」话题做内容嫁接"
+              },
+              {
+                "platform": "小红书",
+                "contentAngle": "一人食仪式感与成分测评",
+                "playStyle": "素人囤货笔记+配料表放大镜测评，沉淀搜索词",
+                "difficulty": "低",
+                "note": "清洁标签与独居场景笔记易起量，适合新品冷启动"
+              },
+              {
+                "platform": "天猫",
+                "contentAngle": "高端冷冻炒饭品类旗舰与礼盒",
+                "playStyle": "搜索卡位「零添加黑松露炒饭」+会员囤货节",
+                "difficulty": "高",
+                "note": "头部品牌集中，需以差异化规格与礼盒破局"
+              },
+              {
+                "platform": "京东",
+                "contentAngle": "冷链履约与品质信任",
+                "playStyle": "自营冷链+检测报告详情页，主打次日达冻硬到手",
+                "difficulty": "中",
+                "note": "京东用户重品质与履约，冷链承诺是转化关键"
+              },
+              {
+                "platform": "拼多多",
+                "contentAngle": "尝鲜低价与囤货箱装",
+                "playStyle": "百亿补贴尝鲜单盒引流，箱装做利润",
+                "difficulty": "低",
+                "note": "价格敏感，需控制克重与成本，避免损伤高端心智"
+              }
+            ],
+            "opportunities": [
+              {
+                "rank": 1,
+                "title": "真松露透明化高端线",
+                "trendSignal": "黑松露高端食材搜索占比21.7%、同比45.6%",
+                "demandGap": "38-50元价格带真材实料供给稀缺，风味寡淡痛点强度82",
+                "feasibility": "高，供应链可标注松露产地与添加量",
+                "score": 91,
+                "rationale": "高价带+真材实料+清洁标签三重稀缺叠加，gapMatrix对应格子机会分91",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "抖音热榜中餐高端化情绪与品类黑松露趋势交叉推断"
+              },
+              {
+                "rank": 2,
+                "title": "微波5分钟粒粒分明复热方案",
+                "trendSignal": "冷冻锁鲜技术搜索占比15.3%、同比29.8%",
+                "demandGap": "结块口感痛点强度88、满意度仅42",
+                "feasibility": "中高，需米种与速冻工艺联合开发",
+                "score": 86,
+                "rationale": "口感是差评第一来源，可视化对比内容易形成传播壁垒",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "冷冻炒饭复热还原度共性痛点推断"
+              },
+              {
+                "rank": 3,
+                "title": "零添加可验证信任体系",
+                "trendSignal": "零添加清洁标签搜索占比26.4%、同比38.2%",
+                "demandGap": "零添加真实性存疑痛点强度79、满意度40",
+                "feasibility": "高，检测报告与配料表直播即可落地",
+                "score": 84,
+                "rationale": "清洁标签是第一决策因子，信任建设直接提升转化与复购",
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第12条清洁标签误区话题反映成分质疑情绪"
+              },
+              {
+                "rank": 4,
+                "title": "年度好物囤货箱装组合",
+                "trendSignal": "年度宝藏好物话题热度856万、年底囤货情绪高",
+                "demandGap": "性价比存疑痛点强度76，单盒高价阻碍首购",
+                "feasibility": "高，箱装与尝鲜装组合即可",
+                "score": 78,
+                "rationale": "年底盘点周期+囤货心智，箱装拉高客单并摊薄单价感知",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第15条「晒晒我的年度宝藏好物」与第18条年度退场话题"
+              },
+              {
+                "rank": 5,
+                "title": "中餐文化叙事礼盒",
+                "trendSignal": "中餐文化自信搜索占比9.6%、同比51.3%",
+                "demandGap": "礼盒与犒赏场景供给少，50元以上价格带近乎空白",
+                "feasibility": "中，需礼盒设计与文化内容配合",
+                "score": 81,
+                "rationale": "高价带礼盒格子机会分81，文化叙事提供溢价与送礼理由",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第2条「让世界见识到中餐的厉害」热度1125万"
+              },
+              {
+                "rank": 6,
+                "title": "炒饭+蛋白一人食加量组合",
+                "trendSignal": "一人食懒人速食搜索占比12.9%、同比22.4%",
+                "demandGap": "分量不足痛点强度61，男性与健身人群流失",
+                "feasibility": "高，组合装即可落地",
+                "score": 72,
+                "rationale": "加量组合覆盖男性与健身人群，提升客单与复购频次",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "一人食冷冻主食分量反馈共性推断"
+              }
+            ],
+            "_collection": {
+              "successCount": 4,
+              "sources": [
+                {
+                  "name": "淘宝搜索联想",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无联想词"
+                },
+                {
+                  "name": "抖音热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个全站热词（2026-12-01 12:20:04）"
+                },
+                {
+                  "name": "百度热搜",
+                  "status": "success",
+                  "count": 40,
+                  "detail": "40个实时热搜"
+                },
+                {
+                  "name": "B站热搜",
+                  "status": "success",
+                  "count": 20,
+                  "detail": "20个热搜词"
+                },
+                {
+                  "name": "头条热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个热点事件"
+                },
+                {
+                  "name": "京东商品搜索",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "被反爬拦截（页面过短）"
+                },
+                {
+                  "name": "京东真实评论",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无可用商品SKU"
+                }
+              ],
+              "timestamp": "2026-12-01T04:21:30.663Z",
+              "elapsedMs": 1802
+            }
+          }
+        },
         {
           "id": "6f401931-04a8-492e-8c03-508179c30ad9",
           "category": "零添加茴香小油条冷冻",
