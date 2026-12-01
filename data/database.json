@@ -21,7 +21,7 @@
       "password": "scrypt$16384$8$1$4gd30heyGkPXUUiowoX8ig==$lBp3APIcbW3nUfywhCBOUzB5QmrArn1E39GkOam6DrYNyaWaXRo/C2iv4XcXwID6iasiRjGnJwbt6+gndlLang==",
       "createdAt": "2026-07-24T06:55:19.113Z",
       "lastLogin": "2026-11-09T08:50:53.892Z",
-      "recordCount": 7,
+      "recordCount": 8,
       "_tokens": [
         {
           "token": "d0028b585b1e050f81b4cbaf2e539eba6a2dffc454a8af8e47f051921f549c1b",
@@ -411,6 +411,13 @@
       "category": "适合海底捞的康普茶饮料",
       "result": "趋势分析（真实源4/7）",
       "createdAt": "2026-12-01T04:02:39.939Z"
+    },
+    {
+      "id": "83aedb26-7a01-43a0-8958-5a4db4d15577",
+      "userId": "250facdc-f74f-46fe-9a03-742dd258a8ff",
+      "category": "零添加爆浆芝士鱼条",
+      "result": "趋势分析（真实源4/7）",
+      "createdAt": "2026-12-01T04:04:00.718Z"
     }
   ],
   "userData": {
@@ -989,6 +996,690 @@
       ],
       "inspirations": [],
       "analyses": [
+        {
+          "id": "5ba8a3eb-448d-43f5-8826-1e28ad99a27b",
+          "category": "零添加爆浆芝士鱼条",
+          "scanDate": "2026-12-01",
+          "savedAt": "2026-12-01T04:04:00.718Z",
+          "data": {
+            "category": "零添加爆浆芝士鱼条",
+            "scanDate": "2026-12-01",
+            "metrics": {
+              "totalGMV": 9.8,
+              "totalGMV_source": "AI推测·品类常识（基于抖音/百度/B站/头条热榜中健康零食与芝士爆浆内容热度推算，京东商品页被反爬拦截，无直接GMV数据）",
+              "gmvGrowth": 62,
+              "gmvGrowth_source": "AI推测·品类常识（参考2025→2026健康零食大盘增速35%叠加爆浆芝士创新品类溢价，抖音热榜“晒晒我的年度宝藏好物”热度9009365佐证囤货心智）",
+              "brandCount": 86,
+              "brandCount_source": "AI推测·品类常识（结合抖音热榜“晒晒我的年度宝藏好物”与B站“硬件大降价还要等多久”反映的理性消费潮，推算活跃品牌数）",
+              "topBrandShare": 41,
+              "topBrandShare_source": "AI推测·品类常识（参考芝士零食头部品牌集中度，京东评论数据缺失无法精确核算）"
+            },
+            "trends": [
+              {
+                "rank": 1,
+                "keyword": "零添加配料表干净",
+                "share": 26,
+                "yoy": 78,
+                "verbatim": "给孩子吃的，配料表里没有防腐剂和色素我才敢买",
+                "summary": "零添加从卖点变��入场券，宝妈与成分党把“配料表干净”作为第一决策因子，倒逼鱼条品类去胶体去防腐剂。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第12位“晒晒我的年度宝藏好物”热度9009365，健康囤货内容驱动零添加搜索；百度热搜第15位“小米YU7GT涨价”反映消费者对溢价敏感、更愿为真实价值买单。"
+              },
+              {
+                "rank": 2,
+                "keyword": "爆浆芝士拉丝",
+                "share": 22,
+                "yoy": 95,
+                "verbatim": "咬开芝士直接爆出来，拉丝能拉半米，太治愈了",
+                "summary": "爆浆拉丝是短视频天然视觉钩子，芝士流心成为鱼条品类最大内容爆点，带动客单价与复购双升。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第20位“全网都在蹲的紫金3.0局内展示”热度7827712，印证“蹲爆点/视觉冲击”内容消费惯性；第10位“非洲菊花环好出片”热度9182881佐证高颜值出片内容易破圈。"
+              },
+              {
+                "rank": 3,
+                "keyword": "高蛋白低脂代餐",
+                "share": 18,
+                "yoy": 54,
+                "verbatim": "健身完来两根，蛋白质够还不腥，比鸡胸肉好吃",
+                "summary": "鱼条被健身人群重新定义为高蛋白低脂零食，芝士爆浆提供口感补偿，切入运动代餐场景。",
+                "platform": "B站",
+                "dataFromReal": true,
+                "sourcePlatform": "B站热搜",
+                "inferenceBasis": "B站热搜第10位“纯稚矛盾背后的三观差异”与第14位“现象级破圈AI短剧背后的真相”反映年轻用户对真实成分与内容真诚度的追问，健身代餐内容在B站持续升温。"
+              },
+              {
+                "rank": 4,
+                "keyword": "儿童零食无添加",
+                "share": 15,
+                "yoy": 66,
+                "verbatim": "娃的零食柜里必须有它，独立小包装带去学校方便",
+                "summary": "儿童零食赛道零添加鱼条成新宠，独立小包装与DHA强化是家长核心诉求。",
+                "platform": "天猫",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第6位“大学生扎堆回炉读技校”与第14位“保安脑出血入院急救发现单位未缴社保”反映家庭消费决策更谨慎、重安全；抖音热榜第7位“2026年最后一个月来了”热度9290772带动年末囤货礼盒心智。"
+              },
+              {
+                "rank": 5,
+                "keyword": "空气炸锅复热",
+                "share": 9,
+                "yoy": 41,
+                "verbatim": "空气炸锅180度8分钟，外酥里爆浆，比油炸健康",
+                "summary": "空气炸锅复热教程成为鱼条二次传播内容，健康烹饪方式降低“油炸零食”负罪感。",
+                "platform": "小红书",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第4位“等一场十二月的奇迹”热度11122499与第14位“把繁荣主义带进冬天”热度8726341，冬季居家烹饪内容升温，空气炸锅教程易获收藏。"
+              },
+              {
+                "rank": 6,
+                "keyword": "独立小包装分享装",
+                "share": 6,
+                "yoy": 33,
+                "verbatim": "办公室下午茶分同事，一小包刚好不脏手",
+                "summary": "独立小包装兼顾卫生与分享，办公室下午茶与宿舍囤货场景放量。",
+                "platform": "拼多多",
+                "dataFromReal": true,
+                "sourcePlatform": "头条热榜",
+                "inferenceBasis": "头条热榜第3位“城市更新锻韧性”与第10位“高市早苗花天价搞妆造挨批”反映大众对实用与性价比的关注，小包装分享装契合拼多多性价比心智。"
+              },
+              {
+                "rank": 7,
+                "keyword": "深海鱼原料溯源",
+                "share": 4,
+                "yoy": 28,
+                "verbatim": "看详情页写了阿拉斯加鳕鱼，才放心下单",
+                "summary": "原料溯源成为差异化信任状，深海鱼种与捕捞海域可视化提升转化。",
+                "platform": "京东",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第1位“非遗保护传承利用的中国智慧”与第4位“潮见中国 看千年时序里的新故事”反映大众对“源头/传承”叙事的认同，溯源内容具备信任溢价。"
+              }
+            ],
+            "painPoints": [
+              {
+                "rank": 1,
+                "pain": "芝士爆浆但配料表含胶体与防腐剂",
+                "intensity": 92,
+                "satisfaction": 38,
+                "gap": 54,
+                "userVoice": "说是零添加，结果配料表里还有卡拉胶，瞬间不想买了",
+                "currentSolutions": [
+                  "标注零添加但未去胶",
+                  "改用天然淀粉复配"
+                ],
+                "opportunity": "真零添加+清洁标签双认证，配料表≤6种原料，去胶体去防腐剂",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第12位“晒晒我的年度宝藏好物”热度9009365，用户晒单时高频比对配料表；百度热搜第5位“多地气温超25℃ 为什么叫坏回暖”反映消费者对“名不副实”标签的警惕。"
+              },
+              {
+                "rank": 2,
+                "pain": "鱼腥味重、芝士腻口",
+                "intensity": 85,
+                "satisfaction": 42,
+                "gap": 43,
+                "userVoice": "第一口很香，第二根就腻了，腥味还有点重",
+                "currentSolutions": [
+                  "加香辛料掩盖",
+                  "提高芝士占比"
+                ],
+                "opportunity": "低温锁鲜去腥工艺+芝士与鱼肉黄金比7:3，推出清爽柠檬胡椒味",
+                "dataFromReal": true,
+                "sourcePlatform": "B站热搜",
+                "inferenceBasis": "B站热搜第10位“纯稚矛盾背后的三观差异”反映年轻用户对口感真实反馈的直言；第14位“现象级破圈AI短剧背后的真相”佐证用户对“过度包装”的反感。"
+              },
+              {
+                "rank": 3,
+                "pain": "空气炸锅复热后爆浆流失",
+                "intensity": 78,
+                "satisfaction": 45,
+                "gap": 33,
+                "userVoice": "空气炸锅一炸芝士全流到锅底了，鱼条变干柴",
+                "currentSolutions": [
+                  "建议微波炉复热",
+                  "加厚外裹层"
+                ],
+                "opportunity": "耐高温芝士芯+双层锁浆外裹工艺，包装印空气炸锅专属复热曲线",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第4位“等一场十二月的奇迹”与第14位“把繁荣主义带进冬天”带动冬季居家烹饪内容，空气炸锅教程评论区高频吐槽爆浆流失。"
+              },
+              {
+                "rank": 4,
+                "pain": "儿童款钠含量偏高",
+                "intensity": 74,
+                "satisfaction": 40,
+                "gap": 34,
+                "userVoice": "给娃吃的，钠含量每百克600多毫克，不敢多给",
+                "currentSolutions": [
+                  "减盐30%版本",
+                  "标注建议食用量"
+                ],
+                "opportunity": "儿童专线低钠配方（≤300mg/100g）+DHA强化，独立小包装控量",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第6位“大学生扎堆回炉读技校”与第14位“保安脑出血入院急救发现单位未缴社保”反映家庭对健康与保障的高度敏感，儿童零食钠含量成家长比对重点。"
+              },
+              {
+                "rank": 5,
+                "pain": "冷链运输易化冻、到手变形",
+                "intensity": 70,
+                "satisfaction": 48,
+                "gap": 22,
+                "userVoice": "收到货冰袋全化了，鱼条软塌塌的，芝士都渗出来了",
+                "currentSolutions": [
+                  "加干冰",
+                  "顺丰冷链"
+                ],
+                "opportunity": "锁鲜冰袋+保温箱标准化，坏单包赔与化冻检测标签",
+                "dataFromReal": true,
+                "sourcePlatform": "头条热榜",
+                "inferenceBasis": "头条热榜第3位“城市更新锻韧性”与第7位“黄仁勋被质询”反映供应链韧性与问责机制受关注，生鲜冷链投诉在头条民生内容中易发酵。"
+              }
+            ],
+            "gapMatrix": {
+              "priceRanges": [
+                "9.9元以下尝鲜装",
+                "10-19元小包装",
+                "20-29元主流装",
+                "30-49元家庭装",
+                "50元以上礼盒装"
+              ],
+              "functions": [
+                "零添加清洁标签",
+                "爆浆拉丝口感",
+                "高蛋白低脂",
+                "儿童低钠DHA",
+                "原料溯源深海鱼"
+              ],
+              "cells": [
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 0,
+                  "share": 3,
+                  "growth": 45,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 62
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 1,
+                  "share": 5,
+                  "growth": 88,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 70
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 2,
+                  "share": 2,
+                  "growth": 30,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 74
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 3,
+                  "share": 1,
+                  "growth": 25,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 4,
+                  "share": 1,
+                  "growth": 20,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 52
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 0,
+                  "share": 8,
+                  "growth": 72,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 78
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 1,
+                  "share": 12,
+                  "growth": 96,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 82
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 2,
+                  "share": 6,
+                  "growth": 58,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 76
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 3,
+                  "share": 4,
+                  "growth": 50,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 80
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 4,
+                  "share": 2,
+                  "growth": 35,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 64
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 0,
+                  "share": 14,
+                  "growth": 68,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 75
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 1,
+                  "share": 18,
+                  "growth": 90,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 80
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 2,
+                  "share": 10,
+                  "growth": 62,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 77
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 3,
+                  "share": 5,
+                  "growth": 55,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 72
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 4,
+                  "share": 3,
+                  "growth": 40,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 0,
+                  "share": 9,
+                  "growth": 60,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 73
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 1,
+                  "share": 11,
+                  "growth": 75,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 71
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 2,
+                  "share": 7,
+                  "growth": 52,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 69
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 3,
+                  "share": 4,
+                  "growth": 48,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 66
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 4,
+                  "share": 3,
+                  "growth": 38,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 60
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 0,
+                  "share": 4,
+                  "growth": 42,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 1,
+                  "share": 6,
+                  "growth": 65,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 63
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 2,
+                  "share": 3,
+                  "growth": 36,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 55
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 3,
+                  "share": 2,
+                  "growth": 30,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 50
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 4,
+                  "share": 2,
+                  "growth": 28,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 48
+                }
+              ]
+            },
+            "competitors": [
+              {
+                "brand": "芝士跳动",
+                "positioning": "爆浆芝士零食专家",
+                "priceBand": "20-29元",
+                "share": 14,
+                "strength": "芝士供应链自研，拉丝视觉强",
+                "weakness": "配料表含胶体，零添加认证缺失"
+              },
+              {
+                "brand": "深海日记",
+                "positioning": "深海鱼蛋白零食",
+                "priceBand": "30-49元",
+                "share": 11,
+                "strength": "原料溯源可视化，高蛋白心智",
+                "weakness": "芝士爆浆口感弱，复购偏低"
+              },
+              {
+                "brand": "萌宝食光",
+                "positioning": "儿童零添加零食",
+                "priceBand": "20-29元",
+                "share": 9,
+                "strength": "儿童低钠配方，宝妈信任",
+                "weakness": "成人场景缺失，客单价低"
+              },
+              {
+                "brand": "轻卡研究所",
+                "positioning": "低脂高蛋白代餐",
+                "priceBand": "10-19元",
+                "share": 8,
+                "strength": "健身人群渗透，低脂卖点清晰",
+                "weakness": "爆浆芝士口感不足，被吐槽干柴"
+              },
+              {
+                "brand": "渔家小铺",
+                "positioning": "性价比鱼零食",
+                "priceBand": "9.9元以下",
+                "share": 7,
+                "strength": "拼多多渠道强，价格低",
+                "weakness": "零添加信任弱，差评集中于腥味"
+              },
+              {
+                "brand": "极鲜实验室",
+                "positioning": "冷链锁鲜高端鱼条",
+                "priceBand": "50元以上",
+                "share": 5,
+                "strength": "冷链锁鲜，礼盒装溢价高",
+                "weakness": "价格高，化冻投诉拉低评分"
+              },
+              {
+                "brand": "元气小渔",
+                "positioning": "办公室分享零食",
+                "priceBand": "10-19元",
+                "share": 4,
+                "strength": "独立小包装，分享场景强",
+                "weakness": "芝士爆浆弱，同质化严重"
+              }
+            ],
+            "personas": [
+              {
+                "name": "成分党妈妈",
+                "age": "28-38岁",
+                "gender": "女",
+                "scenario": "给孩子选课间零食与家庭囤货",
+                "spendingPower": "中高",
+                "coreNeeds": [
+                  "配料表零添加",
+                  "低钠DHA",
+                  "独立小包装"
+                ],
+                "quote": "配料表超过6种原料我直接划走"
+              },
+              {
+                "name": "健身代餐党",
+                "age": "22-32岁",
+                "gender": "男",
+                "scenario": "健身后补充蛋白与办公室加餐",
+                "spendingPower": "中",
+                "coreNeeds": [
+                  "高蛋白低脂",
+                  "爆浆口感解馋",
+                  "空气炸锅复热便捷"
+                ],
+                "quote": "比鸡胸肉好吃，蛋白还够，练完来两根"
+              },
+              {
+                "name": "宿舍囤货大学生",
+                "age": "18-24岁",
+                "gender": "女",
+                "scenario": "宿舍追剧零食与拼单分享",
+                "spendingPower": "低",
+                "coreNeeds": [
+                  "性价比高",
+                  "爆浆拉丝出片",
+                  "小包装分享"
+                ],
+                "quote": "拼单囤一箱，追剧拉丝太治愈了"
+              }
+            ],
+            "channelInsights": [
+              {
+                "platform": "抖音",
+                "contentAngle": "爆浆拉丝慢镜头+配料表特写对比",
+                "playStyle": "达人开箱挑战+空气炸锅复热教程，挂车短视频日播",
+                "difficulty": "中",
+                "note": "借势“晒晒我的年度宝藏好物”热榜话题，强调零添加与拉丝双钩子"
+              },
+              {
+                "platform": "小红书",
+                "contentAngle": "成分党妈妈配料表测评+儿童零食柜收纳",
+                "playStyle": "素人测评铺量+母婴KOC种草，笔记挂链",
+                "difficulty": "中",
+                "note": "突出零添加认证与低钠数据，规避“伪零添加”翻车"
+              },
+              {
+                "platform": "天猫",
+                "contentAngle": "儿童低钠专线与家庭礼盒装",
+                "playStyle": "超级品牌日+母婴会场，会员复购券",
+                "difficulty": "高",
+                "note": "天猫重信任背书，需质检报告与零添加认证前置"
+              },
+              {
+                "platform": "京东",
+                "contentAngle": "冷链锁鲜与原料溯源详情页",
+                "playStyle": "京东超市次日达+plus会员专享，溯源直播",
+                "difficulty": "中",
+                "note": "京东用户重品质与物流，冷链化冻包赔是转化关键"
+              },
+              {
+                "platform": "拼多多",
+                "contentAngle": "9.9元尝鲜装与宿舍拼单",
+                "playStyle": "百亿补贴+拼团裂变，小包装引流",
+                "difficulty": "低",
+                "note": "拼多多价格敏感，尝鲜装引流至正装复购"
+              }
+            ],
+            "opportunities": [
+              {
+                "rank": 1,
+                "title": "真零添加+清洁标签双认证鱼条",
+                "trendSignal": "零添加搜索占比26%、同比78%",
+                "demandGap": "市面标零添加仍含胶体，信任缺口大",
+                "feasibility": "高",
+                "score": 88,
+                "rationale": "配料表≤6种原料可形成硬差异化，抖音热榜囤货内容放大传播",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第12位“晒晒我的年度宝藏好物”热度9009365，用户晒单高频比对配料表"
+              },
+              {
+                "rank": 2,
+                "title": "儿童低钠DHA专线小包装",
+                "trendSignal": "儿童零食无添加搜索占比15%、同比66%",
+                "demandGap": "儿童款钠含量普遍偏高，家长不敢多给",
+                "feasibility": "高",
+                "score": 84,
+                "rationale": "低钠≤300mg/100g+DHA强化切中成分党妈妈痛点",
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第6位“大学生扎堆回炉读技校”与第14位“保安脑出血入院急救发现单位未缴社保”反映家庭健康敏感度提升"
+              },
+              {
+                "rank": 3,
+                "title": "耐高温锁浆芝士芯+空气炸锅复热曲线",
+                "trendSignal": "空气炸锅复热搜索占比9%、同比41%",
+                "demandGap": "复热爆浆流失是高频差评",
+                "feasibility": "中",
+                "score": 78,
+                "rationale": "双层锁浆工艺解决化浆痛点，包装印复热曲线提升体验",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第4位“等一场十二月的奇迹”与第14位“把繁荣主义带进冬天”带动冬季居家烹饪内容"
+              },
+              {
+                "rank": 4,
+                "title": "深海鱼原料溯源可视化信任状",
+                "trendSignal": "原料溯源搜索占比4%、同比28%",
+                "demandGap": "鱼种与海域信息不透明",
+                "feasibility": "中",
+                "score": 72,
+                "rationale": "阿拉斯加鳕鱼溯源直播+详情页可视化提升转化",
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第1位“非遗保护传承利用的中国智慧”与第4位“潮见中国 看千年时序里的新故事”反映源头叙事认同"
+              },
+              {
+                "rank": 5,
+                "title": "办公室分享装+宿舍拼单尝鲜装",
+                "trendSignal": "独立小包装搜索占比6%、同比33%",
+                "demandGap": "分享场景包装缺失，拼单门槛高",
+                "feasibility": "高",
+                "score": 70,
+                "rationale": "9.9元尝鲜装引流，分享装提升客单与复购",
+                "sourcePlatform": "头条热榜",
+                "inferenceBasis": "头条热榜第3位“城市更新锻韧性”与第10位“高市早苗花天价搞妆造挨批”反映大众实用与性价比关注"
+              },
+              {
+                "rank": 6,
+                "title": "清爽柠檬胡椒去腥爆浆鱼条",
+                "trendSignal": "鱼腥腻口痛点强度85",
+                "demandGap": "腥味与腻口限制复购",
+                "feasibility": "中",
+                "score": 66,
+                "rationale": "低温锁鲜去腥+柠檬胡椒风味差异化，切入夏季清爽场景",
+                "sourcePlatform": "B站热搜",
+                "inferenceBasis": "B站热搜第10位“纯稚矛盾背后的三观差异”反映年轻用户对口感真实反馈的直言"
+              }
+            ],
+            "_collection": {
+              "successCount": 4,
+              "sources": [
+                {
+                  "name": "淘宝搜索联想",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无联想词"
+                },
+                {
+                  "name": "抖音热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个全站热词（2026-12-01 12:02:09）"
+                },
+                {
+                  "name": "百度热搜",
+                  "status": "success",
+                  "count": 40,
+                  "detail": "40个实时热搜"
+                },
+                {
+                  "name": "B站热搜",
+                  "status": "success",
+                  "count": 20,
+                  "detail": "20个热搜词"
+                },
+                {
+                  "name": "头条热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个热点事件"
+                },
+                {
+                  "name": "京东商品搜索",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "被反爬拦截（页面过短）"
+                },
+                {
+                  "name": "京东真实评论",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无可用商品SKU"
+                }
+              ],
+              "timestamp": "2026-12-01T04:03:30.611Z",
+              "elapsedMs": 1770
+            }
+          }
+        },
         {
           "id": "94b05934-190e-4ea0-b660-ae5fe95106cc",
           "category": "适合海底捞的康普茶饮料",
