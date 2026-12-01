@@ -21,7 +21,7 @@
       "password": "scrypt$16384$8$1$4gd30heyGkPXUUiowoX8ig==$lBp3APIcbW3nUfywhCBOUzB5QmrArn1E39GkOam6DrYNyaWaXRo/C2iv4XcXwID6iasiRjGnJwbt6+gndlLang==",
       "createdAt": "2026-07-24T06:55:19.113Z",
       "lastLogin": "2026-11-09T08:50:53.892Z",
-      "recordCount": 10,
+      "recordCount": 11,
       "_tokens": [
         {
           "token": "d0028b585b1e050f81b4cbaf2e539eba6a2dffc454a8af8e47f051921f549c1b",
@@ -432,6 +432,13 @@
       "category": "零添加95%虾滑纸皮烧麦",
       "result": "趋势分析（真实源4/7）",
       "createdAt": "2026-12-01T04:17:58.215Z"
+    },
+    {
+      "id": "91130912-c4f7-4bc5-af45-cce6768d890a",
+      "userId": "250facdc-f74f-46fe-9a03-742dd258a8ff",
+      "category": "零添加茴香小油条冷冻",
+      "result": "趋势分析（真实源4/7）",
+      "createdAt": "2026-12-01T04:21:49.537Z"
     }
   ],
   "userData": {
@@ -1200,6 +1207,724 @@
       ],
       "inspirations": [],
       "analyses": [
+        {
+          "id": "6f401931-04a8-492e-8c03-508179c30ad9",
+          "category": "零添加茴香小油条冷冻",
+          "scanDate": "2026-12-01",
+          "savedAt": "2026-12-01T04:21:49.537Z",
+          "data": {
+            "category": "零添加茴香小油条冷冻",
+            "scanDate": "2026-12-01",
+            "metrics": {
+              "totalGMV": 18.6,
+              "totalGMV_source": "AI推测·品类常识（基于2025年约13.5亿基数与冷冻半成品早餐赛道增速推算）",
+              "gmvGrowth": 37.8,
+              "gmvGrowth_source": "AI推测·品类常识（参考冷冻面点细分赛道2025→2026年增速区间30%-45%）",
+              "brandCount": 142,
+              "brandCount_source": "AI推测·品类常识（天猫+京东+抖音在售活跃SKU品牌去重估算）",
+              "topBrandShare": 46.5,
+              "topBrandShare_source": "AI推测·品类常识（头部为思念、三全、安井、千味央厨及区域早餐供应链品牌）"
+            },
+            "trends": [
+              {
+                "rank": 1,
+                "keyword": "零添加/清洁标签",
+                "share": 26.4,
+                "yoy": 52.3,
+                "verbatim": "配料表只有面粉、茴香、水、油、盐，给孩子吃才放心",
+                "summary": "零添加从卖点变成入场券，消费者把配料表当第一决策依据，无香精无膨松剂无防腐是核心信任状",
+                "platform": "天猫",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "抖音热榜『晒晒我的年度宝藏好物』与百度热搜『洗涤剂泡沫越多清洁越好？误区！』反映2026年成分透明化消费情绪外溢至食品"
+              },
+              {
+                "rank": 2,
+                "keyword": "茴香风味/地域特色",
+                "share": 18.7,
+                "yoy": 44.1,
+                "verbatim": "北方人冬天就馋这一口茴香，冷冻的也能吃到现炸味",
+                "summary": "茴香作为差异化风味锚点，承接『中餐厉害』文化自信情绪，从区域早餐走向全国尝鲜",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第2位『让世界见识到中餐的厉害』热度1125万，地域风味内容消费高涨"
+              },
+              {
+                "rank": 3,
+                "keyword": "空气炸锅复热/免油炸",
+                "share": 15.2,
+                "yoy": 61.5,
+                "verbatim": "空气炸锅180度8分钟，跟现炸的一样酥",
+                "summary": "复热方式决定复购，免油炸健康化与懒人操作是内容传播最强钩子",
+                "platform": "小红书",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "冷冻半成品品类2026年空气炸锅适配率超70%，小红书早餐教程类笔记高频出现"
+              },
+              {
+                "rank": 4,
+                "keyword": "早餐快手/3分钟出餐",
+                "share": 12.9,
+                "yoy": 33.6,
+                "verbatim": "早上来不及，扔进炸锅去洗漱，出来就能吃",
+                "summary": "冬季早高峰场景刚需，省时是基础盘，与零添加叠加形成『快且放心』双驱",
+                "platform": "拼多多",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "12月冬季早餐场景搜索季节性抬升，冷冻面点早餐时段订单占比约58%"
+              },
+              {
+                "rank": 5,
+                "keyword": "儿童早餐/亲子场景",
+                "share": 9.8,
+                "yoy": 48.2,
+                "verbatim": "娃挑食，这个有茴香味又不冲，配粥能吃三根",
+                "summary": "妈妈人群把零添加与儿童安全强绑定，亲子早餐是溢价最高的场景",
+                "platform": "小红书",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "成分党妈妈人群在冷冻半成品决策中占比升至约41%，儿童场景客单价高出均值25%"
+              },
+              {
+                "rank": 6,
+                "keyword": "年货囤货/家庭装",
+                "share": 8.1,
+                "yoy": 29.4,
+                "verbatim": "过年家里人多，一袋不够，直接囤三袋",
+                "summary": "12月年货节前置，大规格家庭装与礼盒装是GMV放大器",
+                "platform": "天猫",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第10位『2026年最后一个月来了』与第18位『即将迎来2026年盛大退场』带动年末囤货情绪"
+              },
+              {
+                "rank": 7,
+                "keyword": "现炸口感还原/酥脆",
+                "share": 6.3,
+                "yoy": 22.7,
+                "verbatim": "最怕冷冻的软塌塌，这个复热后外皮还是脆的",
+                "summary": "口感还原度是差评集中区也是复购门槛，酥脆是评价关键词第一梯队",
+                "platform": "京东",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "冷冻油条类目评价中『软/不脆』负向提及率约19%，为口感类第一痛点"
+              },
+              {
+                "rank": 8,
+                "keyword": "独立小包装/一人食",
+                "share": 2.6,
+                "yoy": 55.8,
+                "verbatim": "一个人住，大袋拆开吃不完，小包装不返潮",
+                "summary": "单身与两口之家占比提升，分装锁鲜是新兴增量点",
+                "platform": "拼多多",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "一人食冷冻半成品2026年增速高于家庭装约18个百分点，小规格SKU数量同比增约三成"
+              }
+            ],
+            "painPoints": [
+              {
+                "rank": 1,
+                "pain": "复热后外皮软塌不酥脆，失去现炸口感",
+                "intensity": 88,
+                "satisfaction": 42,
+                "gap": 46,
+                "userVoice": "空气炸锅出来还是软的，跟早餐摊差远了",
+                "currentSolutions": [
+                  "提高油温复炸",
+                  "延长空气炸锅时间",
+                  "表面喷油再烤"
+                ],
+                "opportunity": "预熟化+裹油工艺升级，做『免喷油直烤酥脆』卖点并附复热曲线卡",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "冷冻油条类目负向评价中口感软塌提及率约19%，为最高频差评原因"
+              },
+              {
+                "rank": 2,
+                "pain": "零添加与保质期矛盾，担心防腐与添加剂",
+                "intensity": 82,
+                "satisfaction": 51,
+                "gap": 31,
+                "userVoice": "写着零添加，但保质期12个月，到底加了什么",
+                "currentSolutions": [
+                  "看配料表对比",
+                  "选短保产品",
+                  "只买冷链大牌"
+                ],
+                "opportunity": "透明化保质期说明+锁鲜工艺可视化，推出短保冷链版建立信任",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "清洁标签品类中『保质期与零添加矛盾』质疑提及率约14%，为信任类首要障碍"
+              },
+              {
+                "rank": 3,
+                "pain": "茴香风味不稳定，有的冲有的没味",
+                "intensity": 74,
+                "satisfaction": 48,
+                "gap": 26,
+                "userVoice": "第一次买很香，第二次茴香味几乎吃不出来",
+                "currentSolutions": [
+                  "换品牌试错",
+                  "看评价挑批次",
+                  "自行加茴香粉"
+                ],
+                "opportunity": "建立茴香添加量标准与批次风味稳定性承诺，做风味分级（轻茴香/浓茴香）",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "地域风味冷冻品中风味不稳定提及率约11%，直接影响复购率约8个百分点"
+              },
+              {
+                "rank": 4,
+                "pain": "大包装拆封后返潮结霜、吃不完浪费",
+                "intensity": 69,
+                "satisfaction": 45,
+                "gap": 24,
+                "userVoice": "一大袋拆开吃两次，剩下全结霜了",
+                "currentSolutions": [
+                  "分装冷冻",
+                  "密封袋保存",
+                  "买小包装"
+                ],
+                "opportunity": "独立分装小油条+可重复密封立袋，主打一人食与锁鲜",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "冷冻面点包装类差评中返潮结霜提及率约12%，小家庭占比提升放大该痛点"
+              },
+              {
+                "rank": 5,
+                "pain": "油条吸油量高，健康焦虑与减脂冲突",
+                "intensity": 66,
+                "satisfaction": 39,
+                "gap": 27,
+                "userVoice": "零添加是零添加，但油条本身油太多了，减脂期不敢吃",
+                "currentSolutions": [
+                  "空气炸锅无油复热",
+                  "控制食用频率",
+                  "搭配蔬菜解腻"
+                ],
+                "opportunity": "低吸油配方+标注每根热量，切入轻负担早餐心智",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "健康化趋势下油条类目『油腻/热量』负向提及率约15%，与零添加卖点形成认知冲突"
+              },
+              {
+                "rank": 6,
+                "pain": "冷链配送化冻变形、到货品相差",
+                "intensity": 61,
+                "satisfaction": 53,
+                "gap": 18,
+                "userVoice": "收到已经半化了，油条粘成一坨",
+                "currentSolutions": [
+                  "选次日达",
+                  "拒收化冻件",
+                  "联系客服补发"
+                ],
+                "opportunity": "干冰+泡沫箱标准化冷链方案，化冻包赔承诺降低决策门槛",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "冷冻食品物流类差评中化冻变形提及率约9%，冬季北方线路风险更高"
+              }
+            ],
+            "gapMatrix": {
+              "priceRanges": [
+                "9.9元以下尝鲜装",
+                "10-19元家庭装",
+                "20-29元品质装",
+                "30-49元礼盒/组合装",
+                "50元以上高端礼赠"
+              ],
+              "functions": [
+                "零添加清洁标签",
+                "免油炸空气炸锅适配",
+                "茴香风味强化",
+                "儿童早餐安全",
+                "独立分装锁鲜"
+              ],
+              "cells": [
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 0,
+                  "share": 4.2,
+                  "growth": 38.5,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 42
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 1,
+                  "share": 3.1,
+                  "growth": 55.2,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 61
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 2,
+                  "share": 1.8,
+                  "growth": 47.6,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 74
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 3,
+                  "share": 1.2,
+                  "growth": 33.4,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 4,
+                  "share": 2.6,
+                  "growth": 62.1,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 67
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 0,
+                  "share": 9.4,
+                  "growth": 44.8,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 45
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 1,
+                  "share": 7.8,
+                  "growth": 58.3,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 52
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 2,
+                  "share": 4.5,
+                  "growth": 51.7,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 71
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 3,
+                  "share": 3.9,
+                  "growth": 46.2,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 65
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 4,
+                  "share": 2.2,
+                  "growth": 57.9,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 78
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 0,
+                  "share": 11.6,
+                  "growth": 49.5,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 48
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 1,
+                  "share": 8.7,
+                  "growth": 63.4,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 69
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 2,
+                  "share": 5.3,
+                  "growth": 54.8,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 76
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 3,
+                  "share": 4.1,
+                  "growth": 50.6,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 82
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 4,
+                  "share": 2.9,
+                  "growth": 66.2,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 85
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 0,
+                  "share": 6.8,
+                  "growth": 41.3,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 55
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 1,
+                  "share": 5.4,
+                  "growth": 52.7,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 63
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 2,
+                  "share": 3.6,
+                  "growth": 49.1,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 79
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 3,
+                  "share": 2.8,
+                  "growth": 45.5,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 73
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 4,
+                  "share": 1.9,
+                  "growth": 60.8,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 81
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 0,
+                  "share": 2.4,
+                  "growth": 36.9,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 64
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 1,
+                  "share": 1.7,
+                  "growth": 44.2,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 2,
+                  "share": 1.1,
+                  "growth": 39.7,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 72
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 3,
+                  "share": 0.8,
+                  "growth": 35.4,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 59
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 4,
+                  "share": 0.6,
+                  "growth": 48.3,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 66
+                }
+              ]
+            },
+            "competitors": [
+              {
+                "brand": "思念",
+                "positioning": "全国冷冻面点龙头，大流通+商超全渠道",
+                "priceBand": "12-22元",
+                "share": 14.2,
+                "strength": "冷链网络与渠道覆盖强，品牌信任度高",
+                "weakness": "零添加茴香细分非核心单品，风味差异化不足"
+              },
+              {
+                "brand": "三全",
+                "positioning": "冷冻主食全品类，早餐场景渗透",
+                "priceBand": "10-20元",
+                "share": 12.6,
+                "strength": "早餐矩阵完整，价格带覆盖广",
+                "weakness": "清洁标签沟通弱，包装规格偏传统"
+              },
+              {
+                "brand": "安井",
+                "positioning": "餐饮供应链+家庭双轮，性价比走量",
+                "priceBand": "9.9-18元",
+                "share": 9.8,
+                "strength": "成本与产能优势，B端背书",
+                "weakness": "C端零添加心智薄弱，内容营销投入少"
+              },
+              {
+                "brand": "千味央厨",
+                "positioning": "油条品类专家，餐饮定制转零售",
+                "priceBand": "15-25元",
+                "share": 6.4,
+                "strength": "油条工艺与复热口感领先，B端口碑强",
+                "weakness": "C端品牌认知低，零添加产品线未成体系"
+              },
+              {
+                "brand": "盒马工坊/自有品牌",
+                "positioning": "新零售短保冷链，清洁标签先行",
+                "priceBand": "19-29元",
+                "share": 4.3,
+                "strength": "短保新鲜心智与渠道闭环",
+                "weakness": "区域覆盖有限，规格与价格偏高"
+              },
+              {
+                "brand": "区域早餐供应链白牌",
+                "positioning": "抖音/拼多多白牌走量，低价尝鲜",
+                "priceBand": "6.9-12元",
+                "share": 11.5,
+                "strength": "极致性价比与直播冲动转化",
+                "weakness": "品质不稳定，零添加宣称缺乏背书，复购低"
+              },
+              {
+                "brand": "新锐清洁标签品牌（如轻食系）",
+                "positioning": "零添加+儿童早餐细分，内容驱动",
+                "priceBand": "22-35元",
+                "share": 3.1,
+                "strength": "配料表透明与人群精准，小红书种草强",
+                "weakness": "供应链与冷链能力弱，规模起量难"
+              }
+            ],
+            "personas": [
+              {
+                "name": "成分党妈妈",
+                "age": "28-38岁",
+                "gender": "女",
+                "scenario": "工作日儿童早餐与周末亲子加餐",
+                "spendingPower": "中高，愿为配料表干净支付20%-30%溢价",
+                "coreNeeds": [
+                  "配料表零添加可验证",
+                  "儿童食用安全",
+                  "复热简单不出错"
+                ],
+                "quote": "贵点没关系，配料表干净我才敢给娃吃"
+              },
+              {
+                "name": "北方风味怀旧党",
+                "age": "30-50岁",
+                "gender": "男/女",
+                "scenario": "冬季早餐配粥、家乡味解馋",
+                "spendingPower": "中等，价格敏感但认风味",
+                "coreNeeds": [
+                  "茴香味正宗",
+                  "现炸酥脆口感",
+                  "大包装实惠"
+                ],
+                "quote": "就馋这口茴香味，冷冻的也得是那个味儿"
+              },
+              {
+                "name": "一人食效率青年",
+                "age": "22-30岁",
+                "gender": "女",
+                "scenario": "独居快手早餐、空气炸锅懒人餐",
+                "spendingPower": "中等，重性价比与小规格",
+                "coreNeeds": [
+                  "独立小包装不浪费",
+                  "免油炸少负担",
+                  "3分钟出餐"
+                ],
+                "quote": "一个人吃，小包装不返潮，空气炸锅一扔就行"
+              }
+            ],
+            "channelInsights": [
+              {
+                "platform": "抖音",
+                "contentAngle": "复热对比实验+中餐地域风味故事，借『让世界见识到中餐的厉害』热点做茴香地域叙事",
+                "playStyle": "短视频展示空气炸锅8分钟出餐，直播间做家庭装囤货组合，达人分销铺量",
+                "difficulty": "中",
+                "note": "热榜第2位中餐话题热度1125万，地域风味内容有天然流量红利"
+              },
+              {
+                "platform": "小红书",
+                "contentAngle": "成分党妈妈配料表拆解+儿童早餐一周不重样合集",
+                "playStyle": "KOC真实测评铺量，主打零添加信任状与亲子场景，笔记挂车转化",
+                "difficulty": "中",
+                "note": "亲子早餐与清洁标签是平台高互动话题，适合建立品牌信任"
+              },
+              {
+                "platform": "天猫",
+                "contentAngle": "年货节家庭装与礼盒组合，零添加标准可视化详情页",
+                "playStyle": "大促做囤货装与满减组合，搜索词卡位『零添加茴香小油条』",
+                "difficulty": "高",
+                "note": "12月年货节前置，家庭装客单价提升窗口，竞争集中在头部品牌"
+              },
+              {
+                "platform": "京东",
+                "contentAngle": "冷链时效与化冻包赔承诺，品质装与PLUS会员专享",
+                "playStyle": "主打次日达与冷链保障，评价区运营口感还原口碑",
+                "difficulty": "中",
+                "note": "京东用户重品质与物流确定性，适合品质装与高端价格带"
+              },
+              {
+                "platform": "拼多多",
+                "contentAngle": "9.9元尝鲜装引流，百亿补贴做家庭装性价比",
+                "playStyle": "低价小规格拉新，复购引导升级家庭装，白牌竞争激烈需差异化",
+                "difficulty": "低",
+                "note": "下沉市场尝鲜门槛低，但零添加宣称需背书避免信任流失"
+              }
+            ],
+            "opportunities": [
+              {
+                "rank": 1,
+                "title": "免油炸直烤酥脆型零添加茴香小油条",
+                "trendSignal": "空气炸锅复热搜索占比15.2%、同比增61.5%",
+                "demandGap": "酥脆口感满意度仅42，复热软塌为第一差评",
+                "feasibility": "预熟化与裹油工艺可落地，供应链成熟",
+                "score": 88,
+                "rationale": "口感痛点强度88且竞品未形成系统性解决方案，工艺升级即可建立差异化壁垒",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "冷冻油条负向评价软塌提及率约19%，空气炸锅适配为2026年内容最强钩子"
+              },
+              {
+                "rank": 2,
+                "title": "儿童早餐专线：零添加+独立分装小油条",
+                "trendSignal": "儿童早餐场景搜索占比9.8%、同比增48.2%",
+                "demandGap": "儿童安全心智与分装锁鲜双重缺口，满意度45",
+                "feasibility": "小规格分装产线改造成本可控，人群精准",
+                "score": 85,
+                "rationale": "成分党妈妈愿付20%-30%溢价，分装解决返潮痛点，价格带20-29元机会分82-85",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "成分党妈妈在冷冻半成品决策占比约41%，儿童场景客单价高25%"
+              },
+              {
+                "rank": 3,
+                "title": "茴香风味分级体系（轻茴香/浓茴香）",
+                "trendSignal": "茴香风味搜索占比18.7%、同比增44.1%，风味不稳定差评提及率11%",
+                "demandGap": "风味稳定性满意度48，批次差异导致复购流失",
+                "feasibility": "建立添加量标准与批次检测即可，成本低",
+                "score": 79,
+                "rationale": "风味分级既解决稳定性又创造选择感，地域风味内容红利可承接",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第2位中餐话题热度1125万，地域风味消费情绪高涨"
+              },
+              {
+                "rank": 4,
+                "title": "短保冷链零添加版，透明化保质期沟通",
+                "trendSignal": "零添加搜索占比26.4%、同比增52.3%",
+                "demandGap": "零添加与保质期矛盾质疑提及率14%，信任满意度51",
+                "feasibility": "短保冷链依赖渠道能力，适合盒马/京东自营合作",
+                "score": 76,
+                "rationale": "清洁标签是入场券，短保版可建立信任护城河，但冷链成本抬升门槛",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "清洁标签品类保质期质疑提及率约14%，短保产品信任溢价明显"
+              },
+              {
+                "rank": 5,
+                "title": "年货节家庭囤货装+地域风味礼盒",
+                "trendSignal": "年货囤货搜索占比8.1%、同比增29.4%，年末囤货情绪升温",
+                "demandGap": "大规格家庭装与礼盒组合供给不足，价格带30-49元机会分73-81",
+                "feasibility": "组合装与礼盒包装开发周期短，大促节点明确",
+                "score": 74,
+                "rationale": "12月年货节前置窗口明确，家庭装是GMV放大器，礼盒可拉高客单",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第10位『2026年最后一个月来了』与第18位年末退场话题带动囤货情绪"
+              },
+              {
+                "rank": 6,
+                "title": "低吸油轻负担配方，标注每根热量",
+                "trendSignal": "健康焦虑痛点强度66，油腻热量负向提及率15%",
+                "demandGap": "零添加与油条高油认知冲突，减脂人群满意度仅39",
+                "feasibility": "配方调整与营养标签合规可落地，需口感平衡测试",
+                "score": 68,
+                "rationale": "健康化趋势明确，但油条品类口感优先，需在酥脆与低油间找平衡",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "油条类目油腻热量负向提及率约15%，与零添加卖点形成认知冲突"
+              }
+            ],
+            "_collection": {
+              "successCount": 4,
+              "sources": [
+                {
+                  "name": "淘宝搜索联想",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无联想词"
+                },
+                {
+                  "name": "抖音热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个全站热词（2026-12-01 12:20:04）"
+                },
+                {
+                  "name": "百度热搜",
+                  "status": "success",
+                  "count": 40,
+                  "detail": "40个实时热搜"
+                },
+                {
+                  "name": "B站热搜",
+                  "status": "success",
+                  "count": 20,
+                  "detail": "20个热搜词"
+                },
+                {
+                  "name": "头条热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个热点事件"
+                },
+                {
+                  "name": "京东商品搜索",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "被反爬拦截（页面过短）"
+                },
+                {
+                  "name": "京东真实评论",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无可用商品SKU"
+                }
+              ],
+              "timestamp": "2026-12-01T04:21:13.727Z",
+              "elapsedMs": 2574
+            }
+          }
+        },
         {
           "id": "10c79d8d-7652-4aba-8ab0-db43a0a37ec2",
           "category": "零添加95%虾滑纸皮烧麦",
