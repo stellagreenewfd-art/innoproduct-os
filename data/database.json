@@ -631,11 +631,11 @@
               "tasks": [
                 {
                   "name": "视觉方案",
-                  "done": false
+                  "done": true
                 },
                 {
                   "name": "包装材质",
-                  "done": false
+                  "done": true
                 },
                 {
                   "name": "合规审核",
@@ -643,10 +643,10 @@
                 },
                 {
                   "name": "终版确认",
-                  "done": false
+                  "done": true
                 }
               ],
-              "status": "not_started",
+              "status": "in_progress",
               "assignee": "",
               "startDate": "2027-01-06",
               "endDate": "2027-01-21",
@@ -715,7 +715,7 @@
           ],
           "currentStage": 1,
           "createdAt": "2026-11-09",
-          "updatedAt": "2026-11-09",
+          "updatedAt": "2026-12-02",
           "status": "concept"
         },
         {
