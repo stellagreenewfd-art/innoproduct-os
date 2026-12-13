@@ -293,6 +293,23 @@
           "createdAt": "2026-12-13T02:56:37.589Z"
         }
       ]
+    },
+    {
+      "id": "f5bbc86f-d54a-43fc-aee0-61cb583641d4",
+      "phone": "18651660952",
+      "username": "小安",
+      "company": "四川新派餐饮管理集团有限公司",
+      "industry": "生鲜冻品",
+      "password": "scrypt$16384$8$1$750EqLIUcbIhtJQmZRNZ9Q==$smXDwLsuc1Vd31vXdQKaLGKcfdHzntiHhWWVrV2c7RX1WWU2Z4GvGvzwg4K91HWvXi84Ip4KfL1qZHwt9GE1sA==",
+      "createdAt": "2026-12-13T02:57:30.390Z",
+      "lastLogin": "2026-12-13T02:57:30.390Z",
+      "recordCount": 0,
+      "_tokens": [
+        {
+          "token": "1fdaa8755510735e129f7da695d288d97a56edbadaf132f805e605a33e401a4e",
+          "createdAt": "2026-12-13T02:57:30.390Z"
+        }
+      ]
     }
   ],
   "records": [
