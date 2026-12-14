@@ -297,7 +297,7 @@
               "tasks": [
                 {
                   "name": "目标人群锁定",
-                  "done": true
+                  "done": false
                 },
                 {
                   "name": "USP定稿",
@@ -309,7 +309,7 @@
                 },
                 {
                   "name": "立项审批",
-                  "done": false
+                  "done": true
                 }
               ],
               "status": "in_progress",
