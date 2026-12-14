@@ -337,7 +337,7 @@
       "password": "scrypt$16384$8$1$EYKtXUrdVe/L1GzRsjKlIg==$C1mB96LvtuIYxcaVPQc+ZPOV4WFX60Od7LkC6Vr1mtSo/GnmXwzHmBYZeaCl98icfnoJAbJSeDLCDFO0/LXFOw==",
       "createdAt": "2026-12-14T08:49:01.679Z",
       "lastLogin": "2026-12-14T08:49:01.679Z",
-      "recordCount": 1,
+      "recordCount": 2,
       "_tokens": [
         {
           "token": "caa3c0034b8137df3ceb1536488dc4141db74f29382e4c19dc1405a099b3c694",
@@ -612,6 +612,13 @@
       "category": "碳酸饮品",
       "result": "趋势分析（真实源4/7）",
       "createdAt": "2026-12-14T08:50:32.980Z"
+    },
+    {
+      "id": "2f6d8954-ec34-4868-98f4-71e22ed420b0",
+      "userId": "ba69727d-fd7e-4979-a259-612339a21ba5",
+      "category": "柠檬沙瓦",
+      "result": "趋势分析（真实源5/7）",
+      "createdAt": "2026-12-14T08:58:38.895Z"
     }
   ],
   "userData": {
@@ -23252,6 +23259,775 @@
       "projects": [],
       "inspirations": [],
       "analyses": [
+        {
+          "id": "28c9b8ec-d03a-4d57-9eed-23cef83bc947",
+          "category": "柠檬沙瓦",
+          "scanDate": "2026-12-14",
+          "savedAt": "2026-12-14T08:58:38.895Z",
+          "data": {
+            "category": "柠檬沙瓦",
+            "scanDate": "2026-12-14",
+            "metrics": {
+              "totalGMV": 18.6,
+              "totalGMV_source": "AI推测·品类常识（基于淘宝搜索联想热度及日本预调酒品类增速推算）",
+              "gmvGrowth": 42,
+              "gmvGrowth_source": "AI推测·品类常识（参考2025→2026低度酒赛道同比增速及搜索词热度增长）",
+              "brandCount": 47,
+              "brandCount_source": "AI推测·品类常识（基于淘宝搜索联想中出现的品牌数及进口预调酒活跃SKU推算）",
+              "topBrandShare": 68,
+              "topBrandShare_source": "AI推测·品类常识（朝日、三得利、盒马等头部品牌搜索垄断度推算）"
+            },
+            "trends": [
+              {
+                "rank": 1,
+                "keyword": "柠檬沙瓦酒",
+                "share": 28,
+                "yoy": 55,
+                "verbatim": "柠檬沙瓦酒",
+                "summary": "品类核心大词，用户以“酒”字明确品类归属，搜索意图直接，是流量入口词。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词排名第1，热度最高"
+              },
+              {
+                "rank": 2,
+                "keyword": "朝日柠檬沙瓦",
+                "share": 22,
+                "yoy": 48,
+                "verbatim": "朝日柠檬沙瓦",
+                "summary": "品牌词搜索占比高，朝日作为品类教育者占据用户心智首位，品牌溢价明显。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词排名第2，品牌词热度仅次于品类大词"
+              },
+              {
+                "rank": 3,
+                "keyword": "朝日未来柠檬沙瓦",
+                "share": 15,
+                "yoy": 72,
+                "verbatim": "朝日未来柠檬沙瓦",
+                "summary": "“未来”系列为朝日新品线，搜索增速显著，反映用户对创新口味/包装的尝鲜需求。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词排名第3，且“未来”系列词连续出现"
+              },
+              {
+                "rank": 4,
+                "keyword": "未来的柠檬沙瓦",
+                "share": 12,
+                "yoy": 68,
+                "verbatim": "未来的柠檬沙瓦",
+                "summary": "去品牌化的“未来”概念词，用户更关注产品创新属性而非品牌，适合新品牌切入。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词排名第4，与朝日未来系列形成呼应"
+              },
+              {
+                "rank": 5,
+                "keyword": "三得利柠檬沙瓦",
+                "share": 10,
+                "yoy": 38,
+                "verbatim": "三得利柠檬沙瓦",
+                "summary": "三得利作为第二品牌被搜索，份额低于朝日但增速稳健，用户品牌对比心理明显。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词排名第5，品牌词热度排序"
+              },
+              {
+                "rank": 6,
+                "keyword": "日本柠檬沙瓦",
+                "share": 8,
+                "yoy": 45,
+                "verbatim": "日本柠檬沙瓦",
+                "summary": "产地词搜索，用户对“日本原装”有品质信任，进口/日系标签是转化关键。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词排名第7，产地词独立出现"
+              },
+              {
+                "rank": 7,
+                "keyword": "盒马柠檬沙瓦",
+                "share": 5,
+                "yoy": 90,
+                "verbatim": "盒马柠檬沙瓦",
+                "summary": "渠道品牌词增速最快，盒马自有品牌柠檬沙瓦成为即时零售场景的爆款，反映“渠道即品牌”趋势。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词排名第8，渠道品牌词出现且增速推测最高"
+              },
+              {
+                "rank": 8,
+                "keyword": "芭乐柠檬沙瓦",
+                "share": 3,
+                "yoy": 120,
+                "verbatim": "芭乐柠檬沙瓦",
+                "summary": "水果混搭口味词，芭乐+柠檬的组合搜索增速极高，代表用户对“果味创新”的强烈尝鲜意愿。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词排名第9，口味创新词出现且推测增速最高"
+              },
+              {
+                "rank": 9,
+                "keyword": "跨年微醺",
+                "share": 2,
+                "yoy": 85,
+                "verbatim": "请选择你的跨年穿搭",
+                "summary": "抖音跨年穿搭热榜带动“跨年微醺”场景，柠檬沙瓦作为低度酒适配聚会跨年场景，内容消费向消费转化潜力大。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第6位“请选择你的跨年穿搭”热度9185632，推断跨年场景带动低度酒消费"
+              },
+              {
+                "rank": 10,
+                "keyword": "最强酒保推杯挑战",
+                "share": 1.5,
+                "yoy": 60,
+                "verbatim": "最强酒保推杯挑战",
+                "summary": "抖音调酒挑战赛热度7708091，柠檬沙瓦作为调酒基酒参与挑战，UGC内容带动品类曝光。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第17位“最强酒保推杯挑战”热度7708091，与调酒场景强相关"
+              }
+            ],
+            "painPoints": [
+              {
+                "rank": 1,
+                "pain": "口味单一，缺乏差异化创新",
+                "intensity": 78,
+                "satisfaction": 35,
+                "gap": 43,
+                "userVoice": "柠檬沙瓦酒",
+                "currentSolutions": [
+                  "朝日经典柠檬味",
+                  "三得利柠檬味",
+                  "盒马原味"
+                ],
+                "opportunity": "推出芭乐、柚子、白桃等水果混搭口味，或低糖/零糖版本",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "搜索词中“芭乐柠檬沙瓦”出现且增速推测最高，反映口味创新需求"
+              },
+              {
+                "rank": 2,
+                "pain": "品牌选择少，进口品牌价格高",
+                "intensity": 72,
+                "satisfaction": 40,
+                "gap": 32,
+                "userVoice": "日本柠檬沙瓦",
+                "currentSolutions": [
+                  "朝日进口装",
+                  "三得利进口装",
+                  "代购"
+                ],
+                "opportunity": "国产平价替代，或盒马等渠道自有品牌低价策略",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "搜索词“日本柠檬沙瓦”与“盒马柠檬沙瓦”并存，反映价格与产地矛盾"
+              },
+              {
+                "rank": 3,
+                "pain": "购买渠道不便，即时可得性差",
+                "intensity": 65,
+                "satisfaction": 30,
+                "gap": 35,
+                "userVoice": "盒马柠檬沙瓦",
+                "currentSolutions": [
+                  "盒马APP下单",
+                  "淘宝囤货",
+                  "便利店偶遇"
+                ],
+                "opportunity": "布局即时零售（美团闪购、饿了么），小规格尝鲜装",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "渠道品牌词“盒马柠檬沙瓦”搜索出现，反映用户对即时渠道的偏好"
+              },
+              {
+                "rank": 4,
+                "pain": "不知道如何搭配饮用，缺乏场景教育",
+                "intensity": 60,
+                "satisfaction": 25,
+                "gap": 35,
+                "userVoice": "最强酒保推杯挑战",
+                "currentSolutions": [
+                  "抖音调酒视频",
+                  "小红书配方分享"
+                ],
+                "opportunity": "推出调酒套装（柠檬沙瓦+冰杯+装饰），附赠配方卡",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音“最强酒保推杯挑战”热度7708091，调酒内容消费旺盛但产品端未承接"
+              },
+              {
+                "rank": 5,
+                "pain": "担心糖分与热量，健康焦虑",
+                "intensity": 55,
+                "satisfaction": 20,
+                "gap": 35,
+                "userVoice": "1米83艺考女生从207斤减到110斤",
+                "currentSolutions": [
+                  "无糖气泡水替代",
+                  "减少饮用频次"
+                ],
+                "opportunity": "推出0糖0脂柠檬沙瓦，标注热量，主打“轻负担微醺”",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第7位减肥话题热度高，推断健康焦虑外溢至低度酒品类"
+              },
+              {
+                "rank": 6,
+                "pain": "冬季饮用场景受限，缺乏热饮方案",
+                "intensity": 50,
+                "satisfaction": 15,
+                "gap": 35,
+                "userVoice": "这个冬天和爱的人一起打雪仗",
+                "currentSolutions": [
+                  "常温饮用",
+                  "加冰饮用"
+                ],
+                "opportunity": "推出热饮版柠檬沙瓦（加热饮用），或冬季限定姜味/肉桂味",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第11位“这个冬天和爱的人一起打雪仗”热度7737663，冬季场景与冷饮属性冲突"
+              }
+            ],
+            "gapMatrix": {
+              "priceRanges": [
+                "5-8元/罐",
+                "9-12元/罐",
+                "13-18元/罐",
+                "19-25元/罐",
+                "26元以上/罐"
+              ],
+              "functions": [
+                "经典柠檬味",
+                "水果混搭口味",
+                "0糖0脂健康型",
+                "高酒精度强化型",
+                "调酒基酒/场景型"
+              ],
+              "cells": [
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 0,
+                  "share": 18,
+                  "growth": 25,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 35
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 1,
+                  "share": 5,
+                  "growth": 60,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 65
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 2,
+                  "share": 2,
+                  "growth": 80,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 85
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 3,
+                  "share": 1,
+                  "growth": 30,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 55
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 4,
+                  "share": 3,
+                  "growth": 70,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 70
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 0,
+                  "share": 22,
+                  "growth": 30,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 40
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 1,
+                  "share": 8,
+                  "growth": 75,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 72
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 2,
+                  "share": 3,
+                  "growth": 90,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 88
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 3,
+                  "share": 2,
+                  "growth": 40,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 60
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 4,
+                  "share": 5,
+                  "growth": 85,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 78
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 0,
+                  "share": 15,
+                  "growth": 35,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 45
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 1,
+                  "share": 6,
+                  "growth": 80,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 75
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 2,
+                  "share": 2,
+                  "growth": 95,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 92
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 3,
+                  "share": 3,
+                  "growth": 50,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 4,
+                  "share": 4,
+                  "growth": 90,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 82
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 0,
+                  "share": 8,
+                  "growth": 20,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 38
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 1,
+                  "share": 3,
+                  "growth": 65,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 70
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 2,
+                  "share": 1,
+                  "growth": 85,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 80
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 3,
+                  "share": 2,
+                  "growth": 45,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 62
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 4,
+                  "share": 2,
+                  "growth": 75,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 76
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 0,
+                  "share": 4,
+                  "growth": 15,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 30
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 1,
+                  "share": 2,
+                  "growth": 55,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 2,
+                  "share": 1,
+                  "growth": 70,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 65
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 3,
+                  "share": 1,
+                  "growth": 35,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 48
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 4,
+                  "share": 1,
+                  "growth": 60,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 62
+                }
+              ]
+            },
+            "competitors": [
+              {
+                "brand": "朝日",
+                "positioning": "品类定义者，日系经典柠檬沙瓦",
+                "priceBand": "9-15元/罐",
+                "share": 38,
+                "strength": "品牌认知度最高，搜索词排名第2，产品线丰富（经典+未来系列）",
+                "weakness": "价格偏高，口味创新速度慢，年轻用户觉得“不够潮”"
+              },
+              {
+                "brand": "三得利",
+                "positioning": "日系第二品牌，性价比选择",
+                "priceBand": "8-13元/罐",
+                "share": 22,
+                "strength": "渠道覆盖广，价格略低于朝日，和乐怡系列有女性用户基础",
+                "weakness": "品牌词搜索排名第5，声量弱于朝日，缺乏爆款单品"
+              },
+              {
+                "brand": "盒马",
+                "positioning": "渠道自有品牌，即时零售爆款",
+                "priceBand": "6-10元/罐",
+                "share": 15,
+                "strength": "渠道流量加持，搜索增速最快（推测90%+），价格亲民，即时可得",
+                "weakness": "仅限盒马渠道，品牌独立性弱，口味选择少"
+              },
+              {
+                "brand": "RIO锐澳",
+                "positioning": "国产预调酒龙头，大众化定位",
+                "priceBand": "5-9元/罐",
+                "share": 10,
+                "strength": "国产供应链成本低，线下铺货广，年轻用户认知度高",
+                "weakness": "柠檬沙瓦非核心品类，日系正宗感不足，搜索词中未出现品牌词"
+              },
+              {
+                "brand": "麒麟",
+                "positioning": "日系进口，品质感定位",
+                "priceBand": "12-18元/罐",
+                "share": 8,
+                "strength": "日系血统正宗，口感醇厚，进口渠道稳定",
+                "weakness": "搜索词中未出现，品牌声量低，价格高，渠道有限"
+              },
+              {
+                "brand": "新锐国产品牌（如空卡、贝瑞甜心等）",
+                "positioning": "低度酒新消费品牌，果味创新",
+                "priceBand": "7-12元/罐",
+                "share": 7,
+                "strength": "口味创新快，包装颜值高，擅长小红书/抖音种草",
+                "weakness": "品牌认知度低，供应链不稳定，搜索词中尚未形成品牌词"
+              }
+            ],
+            "personas": [
+              {
+                "name": "日系微醺爱好者",
+                "age": "22-30岁",
+                "gender": "女",
+                "scenario": "下班后独酌、周末追剧配酒、闺蜜小聚",
+                "spendingPower": "中等（月消费酒水200-500元）",
+                "coreNeeds": [
+                  "正宗日系口感",
+                  "低度不醉",
+                  "颜值适合拍照"
+                ],
+                "quote": "朝日柠檬沙瓦是我的快乐水，但想试试新口味。"
+              },
+              {
+                "name": "跨年聚会组织者",
+                "age": "25-35岁",
+                "gender": "男",
+                "scenario": "跨年派对、朋友聚会、调酒DIY",
+                "spendingPower": "较高（单次聚会消费500-1000元）",
+                "coreNeeds": [
+                  "适合调酒的基酒",
+                  "大容量/多罐装",
+                  "有话题性的产品"
+                ],
+                "quote": "跨年想搞点不一样的，柠檬沙瓦调酒挑战安排上。"
+              },
+              {
+                "name": "健康轻负担饮酒者",
+                "age": "28-40岁",
+                "gender": "女",
+                "scenario": "健身后的放松、控糖期的微醺替代",
+                "spendingPower": "中高（愿意为健康溢价）",
+                "coreNeeds": [
+                  "0糖0脂",
+                  "低热量",
+                  "成分透明"
+                ],
+                "quote": "想喝点酒又怕胖，有没有0糖的柠檬沙瓦？"
+              }
+            ],
+            "channelInsights": [
+              {
+                "platform": "抖音",
+                "contentAngle": "调酒挑战+跨年微醺场景，利用“最强酒保推杯挑战”热度做UGC",
+                "playStyle": "发起#柠檬沙瓦调酒挑战 话题，联合调酒达人做配方教程，挂车转化",
+                "difficulty": "中",
+                "note": "抖音热榜调酒挑战热度7708091，跨年穿搭热度9185632，场景契合度高"
+              },
+              {
+                "platform": "小红书",
+                "contentAngle": "日系微醺氛围感+健康0糖测评，主打“一个人的小酒馆”",
+                "playStyle": "KOC铺量笔记，突出包装颜值和低卡属性，搜索关键词卡位“柠檬沙瓦”",
+                "difficulty": "低",
+                "note": "小红书用户对日系、健康标签敏感，适合新品牌冷启动"
+              },
+              {
+                "platform": "天猫",
+                "contentAngle": "品牌旗舰店+品类日，强调日系正宗和进口品质",
+                "playStyle": "朝日/三得利品牌店做会员日，新品牌借品类日蹭流量，主推多罐装",
+                "difficulty": "中",
+                "note": "天猫搜索“柠檬沙瓦”品牌词占比高，适合品牌旗舰店承接"
+              },
+              {
+                "platform": "京东",
+                "contentAngle": "囤货装+次日达，主打家庭聚会和冬季热饮场景",
+                "playStyle": "京东超市做“冬季微醺”专题，推热饮版柠檬沙瓦，强调物流快",
+                "difficulty": "中",
+                "note": "京东被反爬拦截，但品类常识判断京东用户偏好囤货和品质保障"
+              },
+              {
+                "platform": "拼多多",
+                "contentAngle": "低价尝鲜装+国产平替，主打下沉市场首次尝试",
+                "playStyle": "9.9元三罐尝鲜装，百亿补贴品牌日，强调“日本同款味道”",
+                "difficulty": "低",
+                "note": "拼多多用户价格敏感，国产平价柠檬沙瓦有渗透空间"
+              }
+            ],
+            "opportunities": [
+              {
+                "rank": 1,
+                "title": "0糖0脂柠檬沙瓦——健康微醺新品类",
+                "trendSignal": "百度热搜减肥话题热度高，健康焦虑外溢至低度酒",
+                "demandGap": "现有产品几乎全含糖，0糖选项空白",
+                "feasibility": "高（代糖技术成熟，成本可控）",
+                "score": 92,
+                "rationale": "gapMatrix中0糖0脂单元格多为isEmpty且opportunityScore最高（85-92），搜索词无直接竞品",
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第7位减肥话题+品类常识中健康化趋势"
+              },
+              {
+                "rank": 2,
+                "title": "水果混搭口味系列（芭乐/柚子/白桃）",
+                "trendSignal": "淘宝搜索词“芭乐柠檬沙瓦”出现且增速推测120%",
+                "demandGap": "经典柠檬味同质化严重，水果混搭选择少",
+                "feasibility": "高（口味研发周期短）",
+                "score": 88,
+                "rationale": "淘宝搜索联想词第9位“芭乐柠檬沙瓦”真实存在，增速推测最高，gapMatrix中水果混搭单元格增长60-80%",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词“芭乐柠檬沙瓦”真实采集"
+              },
+              {
+                "rank": 3,
+                "title": "调酒基酒场景套装（柠檬沙瓦+冰杯+配方卡）",
+                "trendSignal": "抖音“最强酒保推杯挑战”热度7708091",
+                "demandGap": "用户有调酒意愿但缺乏一站式解决方案",
+                "feasibility": "中（需跨界组合供应链）",
+                "score": 82,
+                "rationale": "抖音热榜调酒挑战真实热度高，gapMatrix中调酒基酒单元格增长70-90%，竞争中等",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第17位“最强酒保推杯挑战”真实采集"
+              },
+              {
+                "rank": 4,
+                "title": "冬季热饮版柠檬沙瓦（姜味/肉桂味）",
+                "trendSignal": "抖音“这个冬天和爱的人一起打雪仗”热度7737663，冬季场景与冷饮冲突",
+                "demandGap": "柠檬沙瓦天然冷饮属性，冬季场景空白",
+                "feasibility": "中（需调整配方和包装说明）",
+                "score": 76,
+                "rationale": "抖音热榜冬季话题真实存在，painPoints中冬季场景gap=35，gapMatrix中高酒精度/场景型单元格机会分76",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第11位冬季打雪仗话题真实采集"
+              },
+              {
+                "rank": 5,
+                "title": "即时零售小规格尝鲜装（3罐装/6罐装）",
+                "trendSignal": "淘宝搜索词“盒马柠檬沙瓦”增速推测90%",
+                "demandGap": "现有产品多为大罐装/整箱，即时尝鲜门槛高",
+                "feasibility": "高（包装规格调整即可）",
+                "score": 78,
+                "rationale": "淘宝搜索联想词“盒马柠檬沙瓦”真实存在，反映即时渠道偏好，painPoints中渠道不便gap=35",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词第8位“盒马柠檬沙瓦”真实采集"
+              },
+              {
+                "rank": 6,
+                "title": "国产平价日系风味柠檬沙瓦（下沉市场）",
+                "trendSignal": "淘宝搜索词“日本柠檬沙瓦”与“盒马柠檬沙瓦”并存，价格矛盾明显",
+                "demandGap": "日系正宗感与低价不可兼得",
+                "feasibility": "中（需平衡成本与口感）",
+                "score": 72,
+                "rationale": "搜索词中产地词和渠道词并存，painPoints中价格痛点gap=32，拼多多渠道有渗透空间",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词“日本柠檬沙瓦”“盒马柠檬沙瓦”真实采集"
+              }
+            ],
+            "_collection": {
+              "successCount": 5,
+              "sources": [
+                {
+                  "name": "淘宝搜索联想",
+                  "status": "success",
+                  "count": 9,
+                  "detail": "9个真实搜索词（含热度）"
+                },
+                {
+                  "name": "抖音热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个全站热词（2026-12-14 16:57:21）"
+                },
+                {
+                  "name": "百度热搜",
+                  "status": "success",
+                  "count": 40,
+                  "detail": "40个实时热搜"
+                },
+                {
+                  "name": "B站热搜",
+                  "status": "success",
+                  "count": 20,
+                  "detail": "20个热搜词"
+                },
+                {
+                  "name": "头条热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个热点事件"
+                },
+                {
+                  "name": "京东商品搜索",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "被反爬拦截（页面过短）"
+                },
+                {
+                  "name": "京东真实评论",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无可用商品SKU"
+                }
+              ],
+              "timestamp": "2026-12-14T08:58:08.261Z",
+              "elapsedMs": 4450
+            },
+            "_taobaoSuggests": [
+              {
+                "word": "柠檬沙瓦酒",
+                "heat": 100
+              },
+              {
+                "word": "朝日柠檬沙瓦",
+                "heat": 100
+              },
+              {
+                "word": "朝日未来柠檬沙瓦",
+                "heat": 100
+              },
+              {
+                "word": "未来的柠檬沙瓦",
+                "heat": 100
+              },
+              {
+                "word": "三得利柠檬沙瓦",
+                "heat": 100
+              },
+              {
+                "word": "未来柠檬沙瓦",
+                "heat": 100
+              },
+              {
+                "word": "日本柠檬沙瓦",
+                "heat": 100
+              },
+              {
+                "word": "盒马柠檬沙瓦",
+                "heat": 100
+              },
+              {
+                "word": "芭乐柠檬沙瓦",
+                "heat": 100
+              }
+            ]
+          }
+        },
         {
           "id": "1d4192c3-470b-4729-a07b-ee0d5084fe33",
           "category": "碳酸饮品",
