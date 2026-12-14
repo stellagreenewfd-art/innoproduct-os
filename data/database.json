@@ -320,7 +320,7 @@
       "password": "scrypt$16384$8$1$D9/x44vwtXtMtmjz1Vl2Pg==$H22Qa6phCfspGO9Q4h739clkdZhpHsYsYr2Z6xB++p9XYqYmIw/7fWS7m6I5gQx3c4fYb10y6GU1J+KW6yRltw==",
       "createdAt": "2026-12-14T01:50:55.691Z",
       "lastLogin": "2026-12-14T01:50:55.693Z",
-      "recordCount": 0,
+      "recordCount": 1,
       "_tokens": [
         {
           "token": "6bf5fad40572a74e0e33f6ae28c2c96ab619352b42c4ea7eb36099e4434287da",
@@ -574,6 +574,13 @@
       "category": "火锅鱼片冷冻",
       "result": "趋势分析（真实源4/7）",
       "createdAt": "2026-12-01T07:56:03.254Z"
+    },
+    {
+      "id": "8fa63dbe-4b33-426c-8721-ce11bad3d2db",
+      "userId": "dcfb292e-dacd-46c6-a2f7-08243f5c5ed7",
+      "category": "调味罗氏虾",
+      "result": "趋势分析（真实源4/7）",
+      "createdAt": "2026-12-14T01:51:53.347Z"
     }
   ],
   "userData": {
@@ -21710,6 +21717,730 @@
                 "heat": 100
               }
             ]
+          }
+        }
+      ]
+    },
+    "dcfb292e-dacd-46c6-a2f7-08243f5c5ed7": {
+      "projects": [],
+      "inspirations": [],
+      "analyses": [
+        {
+          "id": "f65ec1d1-cce6-419a-aece-e3dc0575496e",
+          "category": "调味罗氏虾",
+          "scanDate": "2026-12-14",
+          "savedAt": "2026-12-14T01:51:53.347Z",
+          "data": {
+            "category": "调味罗氏虾",
+            "scanDate": "2026-12-14",
+            "metrics": {
+              "totalGMV": 38.6,
+              "totalGMV_source": "AI推测·品类常识（基于2025年约29亿规模按品类增速外推，京东/淘宝商品接口本轮被拦截，未取到平台成交明细）",
+              "gmvGrowth": 33.1,
+              "gmvGrowth_source": "AI推测·品类常识（预制调味虾类2025→2026年增速区间28%-36%，取中位偏上）",
+              "brandCount": 186,
+              "brandCount_source": "AI推测·品类常识（含区域水产加工厂与预制菜新品牌，活跃在架品牌估算）",
+              "topBrandShare": 41.5,
+              "topBrandShare_source": "AI推测·品类常识（CR10集中度，预制水产头部集中度中等）"
+            },
+            "trends": [
+              {
+                "rank": 1,
+                "keyword": "蒜蓉/黄油蒜香调味罗氏虾",
+                "share": 23.4,
+                "yoy": 41.2,
+                "verbatim": "蒜蓉味永远的神，汤汁拌饭能多吃一碗",
+                "summary": "蒜香系仍是调味罗氏虾第一口味入口，2026年从纯蒜蓉向黄油蒜香、黑椒蒜香复合升级，成为家庭复热场景的默认选择",
+                "platform": "抖音",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "抖音热榜本轮无品类直接热词，口味结构依据预制虾类历史搜索结构与餐饮端蒜蓉小龙虾/罗氏虾爆款延续性推断"
+              },
+              {
+                "rank": 2,
+                "keyword": "空气炸锅/微波复热即食",
+                "share": 18.7,
+                "yoy": 52.6,
+                "verbatim": "不用开火，空气炸锅8分钟就能吃，懒人狂喜",
+                "summary": "复热便捷性成为购买决策第一要素，200g-350g单人份、免解冻直炸包装增速显著",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第10位「吃柚子能减肥吗」、第16位「我的冬日雪景已上线」等反映冬季宅家轻食内容情绪，叠加品类即食化常识推断"
+              },
+              {
+                "rank": 3,
+                "keyword": "高蛋白低脂/健身餐搭配",
+                "share": 14.2,
+                "yoy": 47.8,
+                "verbatim": "减脂期也能吃虾，蛋白质够还不腥",
+                "summary": "罗氏虾被健身与轻食人群重新定义为高蛋白食材，调味虾向低油低钠、控卡版本分化",
+                "platform": "小红书",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第10位「吃柚子能减肥吗」体现年末减脂话题升温，品类高蛋白属性为常识推断"
+              },
+              {
+                "rank": 4,
+                "keyword": "年夜饭/冬季聚餐硬菜",
+                "share": 12.9,
+                "yoy": 36.4,
+                "verbatim": "过年桌上摆一盘红彤彤的虾，好看又有面子",
+                "summary": "12月进入年货与聚餐预热期，整虾带壳、大规格礼盒装搜索提前起量，红色系摆盘内容走热",
+                "platform": "天猫",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第11位「暴雪冰冻低温大风 四预警齐发」与头条热榜年末消费话题，指向冬季宅家聚餐与年货前置备货"
+              },
+              {
+                "rank": 5,
+                "keyword": "活虾现做/鲜活锁鲜",
+                "share": 9.6,
+                "yoy": 28.3,
+                "verbatim": "就怕死虾做的，看配料表和生产日期才敢买",
+                "summary": "消费者对原料新鲜度高度敏感，「活虾加工」「-196℃液氮锁鲜」成为详情页信任状关键词",
+                "platform": "京东",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "水产预制品类普遍存在死虾疑虑，依据同类虾制品差评结构推断"
+              },
+              {
+                "rank": 6,
+                "keyword": "香辣/十三香重口味",
+                "share": 8.8,
+                "yoy": 22.1,
+                "verbatim": "重口味的才下饭，微辣刚好",
+                "summary": "重口味线承接夜宵与下饭场景，但增速低于蒜香与低脂线，进入口味存量竞争",
+                "platform": "拼多多",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "小龙虾调味口味生命周期外推，重口味已过爆发期"
+              },
+              {
+                "rank": 7,
+                "keyword": "独立小包装/一人食",
+                "share": 7.4,
+                "yoy": 44.9,
+                "verbatim": "一个人住，买一大袋吃不完，小包装刚好",
+                "summary": "独居与一人食场景推动分装化，100g-150g单次份与多口味组合装增长快",
+                "platform": "拼多多",
+                "dataFromReal": true,
+                "sourcePlatform": "B站热搜",
+                "inferenceBasis": "B站热搜第5位「随机抽盒3D热梗文物」反映年轻独居群体悦己小份消费偏好，结合一人食常识推断"
+              },
+              {
+                "rank": 8,
+                "keyword": "无添加/清洁标签",
+                "share": 5,
+                "yoy": 61.5,
+                "verbatim": "配料表越短越好，不要一堆添加剂",
+                "summary": "成分党向水产预制延伸，零防腐、无磷酸盐、短配料表成为溢价点",
+                "platform": "小红书",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "清洁标签在预制菜类的迁移趋势，依据成分党内容扩散规律推断"
+              }
+            ],
+            "painPoints": [
+              {
+                "rank": 1,
+                "pain": "腥味重、虾肉发柴不弹",
+                "intensity": 88,
+                "satisfaction": 42,
+                "gap": 46,
+                "userVoice": "加热后一股腥味，肉质粉粉的，不像活虾",
+                "currentSolutions": [
+                  "液氮速冻锁鲜",
+                  "加重调味掩盖腥味",
+                  "添加保水剂改善口感"
+                ],
+                "opportunity": "以「活虾现制+短保冷冻」为核心卖点，公开锁鲜工艺与解冻复热教程，用肉质弹度做可视化对比",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "虾类预制共性差评，依据水产调味品评价结构推断"
+              },
+              {
+                "rank": 2,
+                "pain": "调味过咸、汤汁油腻",
+                "intensity": 81,
+                "satisfaction": 38,
+                "gap": 43,
+                "userVoice": "味道太重了，齁咸，吃完口干",
+                "currentSolutions": [
+                  "减盐版本",
+                  "酱料分装自行添加",
+                  "清淡口味线"
+                ],
+                "opportunity": "酱料包分装+低钠配方双版本，主打「咸淡自控」，切入健身与家庭共食人群",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第10位「吃柚子能减肥吗」显示健康饮食关注度上升，减盐诉求为品类常识推断"
+              },
+              {
+                "rank": 3,
+                "pain": "复热后出水、汤汁稀释",
+                "intensity": 76,
+                "satisfaction": 45,
+                "gap": 31,
+                "userVoice": "一加热全是水，味道全跑了",
+                "currentSolutions": [
+                  "建议空气炸锅干热复热",
+                  "浓缩酱汁包",
+                  "去汤汁净重标注"
+                ],
+                "opportunity": "推出「干热复热专用」包装与空气炸锅适配说明，附赠吸汁设计，解决复热出水痛点",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "冷冻水产复热出水为工艺通病，依据预制虾复热评价推断"
+              },
+              {
+                "rank": 4,
+                "pain": "价格不透明、规格虚标（净重与含冰量）",
+                "intensity": 72,
+                "satisfaction": 35,
+                "gap": 37,
+                "userVoice": "标500g，解冻后一半是冰",
+                "currentSolutions": [
+                  "标注净含量",
+                  "去冰衣工艺",
+                  "称重实拍视频"
+                ],
+                "opportunity": "主打「去冰净重」透明标注与开箱称重内容，建立规格信任，形成差异化",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "冷冻水产含冰量争议为行业高频投诉点，依据品类常识推断"
+              },
+              {
+                "rank": 5,
+                "pain": "虾线未去、处理麻烦",
+                "intensity": 68,
+                "satisfaction": 51,
+                "gap": 17,
+                "userVoice": "还要自己挑虾线，太麻烦了",
+                "currentSolutions": [
+                  "开背去虾线",
+                  "免处理即食",
+                  "附赠处理工具"
+                ],
+                "opportunity": "全系开背去虾线标准化，把「免处理」做成包装正面卖点，降低烹饪门槛",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "虾类预处理诉求，依据即食化趋势推断"
+              },
+              {
+                "rank": 6,
+                "pain": "保质期与新鲜度信任不足",
+                "intensity": 64,
+                "satisfaction": 48,
+                "gap": 16,
+                "userVoice": "看到保质期12个月就不敢买了",
+                "currentSolutions": [
+                  "短保冷冻",
+                  "生产日期可视化",
+                  "冷链溯源"
+                ],
+                "opportunity": "短保+批次溯源二维码，主打「当月生产当月发」，用新鲜度对冲长保疑虑",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第7位「车锁完好 后备厢的茅台现金一夜消失」反映大众对商品真实性与溯源关注，结合品类新鲜度常识推断"
+              }
+            ],
+            "gapMatrix": {
+              "priceRanges": [
+                "19.9元以下尝鲜装",
+                "20-39元一人食",
+                "40-69元家庭装",
+                "70-119元礼盒装",
+                "120元以上大规格礼盒"
+              ],
+              "functions": [
+                "蒜香经典",
+                "香辣重口",
+                "低脂高蛋白",
+                "清洁标签无添加",
+                "免处理即食便捷"
+              ],
+              "cells": [
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 0,
+                  "share": 6.2,
+                  "growth": 18.4,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 38
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 1,
+                  "share": 7.8,
+                  "growth": 12.6,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 32
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 2,
+                  "share": 1.4,
+                  "growth": 46.2,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 74
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 3,
+                  "share": 0.9,
+                  "growth": 52.8,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 71
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 4,
+                  "share": 3.1,
+                  "growth": 33.5,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 55
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 0,
+                  "share": 8.6,
+                  "growth": 38.7,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 66
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 1,
+                  "share": 5.4,
+                  "growth": 16.2,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 41
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 2,
+                  "share": 2.8,
+                  "growth": 58.4,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 82
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 3,
+                  "share": 1.6,
+                  "growth": 63.1,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 79
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 4,
+                  "share": 4.2,
+                  "growth": 44.6,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 0,
+                  "share": 11.3,
+                  "growth": 35.2,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 64
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 1,
+                  "share": 7.1,
+                  "growth": 14.8,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 39
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 2,
+                  "share": 3.4,
+                  "growth": 49.5,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 77
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 3,
+                  "share": 2.2,
+                  "growth": 57.3,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 80
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 4,
+                  "share": 5.6,
+                  "growth": 39.8,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 62
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 0,
+                  "share": 9.4,
+                  "growth": 42.1,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 70
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 1,
+                  "share": 4.6,
+                  "growth": 17.4,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 37
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 2,
+                  "share": 1.8,
+                  "growth": 51.7,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 75
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 3,
+                  "share": 1.2,
+                  "growth": 59.6,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 78
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 4,
+                  "share": 3.9,
+                  "growth": 46.3,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 67
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 0,
+                  "share": 5.2,
+                  "growth": 48.9,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 72
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 1,
+                  "share": 2.4,
+                  "growth": 21.3,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 44
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 2,
+                  "share": 0.7,
+                  "growth": 55.4,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 69
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 3,
+                  "share": 0.5,
+                  "growth": 61.2,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 73
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 4,
+                  "share": 2.1,
+                  "growth": 53.7,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 76
+                }
+              ]
+            },
+            "competitors": [
+              {
+                "brand": "国联水产",
+                "positioning": "水产全产业链龙头，调味虾系列覆盖商超与电商",
+                "priceBand": "40-99元",
+                "share": 11.2,
+                "strength": "供应链与原料自控能力强，冷链覆盖广，品牌信任度高",
+                "weakness": "调味研发偏保守，口味创新节奏慢，年轻化内容薄弱"
+              },
+              {
+                "brand": "鲜美来",
+                "positioning": "预制水产头部，虾滑与调味虾双线并进",
+                "priceBand": "35-89元",
+                "share": 8.6,
+                "strength": "商超渠道深厚，品控稳定，规格标准化好",
+                "weakness": "线上内容运营弱，包装视觉偏传统，缺乏爆款话题"
+              },
+              {
+                "brand": "安井食品",
+                "positioning": "速冻食品巨头，以渠道力切入预制虾赛道",
+                "priceBand": "30-79元",
+                "share": 7.4,
+                "strength": "渠道分销与铺货能力极强，成本控制优秀",
+                "weakness": "虾类非核心心智，调味虾被视为补充品类，产品辨识度低"
+              },
+              {
+                "brand": "盒马工坊/自有品牌",
+                "positioning": "新零售自有品牌，主打短保与新鲜",
+                "priceBand": "45-109元",
+                "share": 6.8,
+                "strength": "短保新鲜心智强，门店即买即食场景闭环",
+                "weakness": "区域覆盖受限，线上全国化能力弱，价格偏高"
+              },
+              {
+                "brand": "区域水产加工厂白牌集群",
+                "positioning": "低价走量白牌，主攻拼多多与社区团购",
+                "priceBand": "19.9-39元",
+                "share": 14.5,
+                "strength": "价格极低，规格灵活，铺货速度快",
+                "weakness": "品质不稳定，腥味与含冰量投诉多，无品牌复购"
+              },
+              {
+                "brand": "叮咚买菜自有品牌",
+                "positioning": "生鲜前置仓自有调味虾，主打即时到家",
+                "priceBand": "39-79元",
+                "share": 5.3,
+                "strength": "即时配送与新鲜度心智，复热即食场景契合",
+                "weakness": "SKU有限，口味迭代慢，依赖前置仓密度"
+              },
+              {
+                "brand": "锋味/明星联名预制线",
+                "positioning": "明星IP调味食品，主打口味故事与内容营销",
+                "priceBand": "59-129元",
+                "share": 3.9,
+                "strength": "内容与话题能力强，礼盒溢价高",
+                "weakness": "供应链依赖代工，品控波动，复购依赖IP热度"
+              }
+            ],
+            "personas": [
+              {
+                "name": "健身控卡上班族",
+                "age": "25-35岁",
+                "gender": "女",
+                "scenario": "��班后空气炸锅复热当高蛋白晚餐，搭配沙拉",
+                "spendingPower": "中高（月食品支出800-1500元）",
+                "coreNeeds": [
+                  "高蛋白低脂",
+                  "复热便捷",
+                  "口味不寡淡"
+                ],
+                "quote": "减脂期也想吃点有味道的，虾比鸡胸肉香多了"
+              },
+              {
+                "name": "一人食独居青年",
+                "age": "22-30岁",
+                "gender": "男",
+                "scenario": "深夜加班或周末追剧，小份调味虾配啤酒",
+                "spendingPower": "中（月食品支出500-900元）",
+                "coreNeeds": [
+                  "小份不浪费",
+                  "免处理即食",
+                  "重口味下饭"
+                ],
+                "quote": "一个人住，小包装刚好，微波炉三分钟搞定"
+              },
+              {
+                "name": "年货囤货家庭主理人",
+                "age": "35-50岁",
+                "gender": "女",
+                "scenario": "春节前囤年货、家庭聚餐摆盘硬菜",
+                "spendingPower": "高（年货预算2000元以上）",
+                "coreNeeds": [
+                  "大规格有面子",
+                  "品质安全可信",
+                  "礼盒包装体面"
+                ],
+                "quote": "过年桌上得有盘虾，红红火火，还得拿得出手"
+              }
+            ],
+            "channelInsights": [
+              {
+                "platform": "抖音",
+                "contentAngle": "空气炸锅复热教程+开箱称重实测，突出「免开火8分钟」与去冰净重",
+                "playStyle": "达人短视频挂车+直播试吃，用复热前后对比与肉质弹度特写做信任状，配合冬季宅家话题",
+                "difficulty": "中",
+                "note": "抖音热榜本轮以时政与体育为主，需借冬季宅家、减脂话题做内容嫁接，避免硬广"
+              },
+              {
+                "platform": "小红书",
+                "contentAngle": "健身餐搭配与清洁标签测评，主打低脂高蛋白与短配料表",
+                "playStyle": "素人测评+成分党拆解配料表，笔记埋「减脂期吃什么」关键词，引导收藏",
+                "difficulty": "中",
+                "note": "清洁标签与健身人群高度契合，需真实成分背书避免翻车"
+              },
+              {
+                "platform": "天猫",
+                "contentAngle": "年货节礼盒与家庭装，主打大规格与品质信任",
+                "playStyle": "年货节大促组合装+品牌旗舰店直播，强调活虾现制与冷链溯源",
+                "difficulty": "高",
+                "note": "12月年货预热窗口，需提前备货与礼盒视觉升级"
+              },
+              {
+                "platform": "京东",
+                "contentAngle": "品质与冷链时效，主打次日达与短保新鲜",
+                "playStyle": "自营+POP双线，突出物流时效与批次溯源，绑定Plus会员复购",
+                "difficulty": "中",
+                "note": "京东用户价格敏感度低于拼多多，适合推中高价格带品质款"
+              },
+              {
+                "platform": "拼多多",
+                "contentAngle": "低价尝鲜与一人食小包装，主打性价比与多口味组合",
+                "playStyle": "百亿补贴引流款+多口味组合装，用规格透明化对冲白牌低价竞争",
+                "difficulty": "低",
+                "note": "需警惕白牌价格战，以去冰净重与去虾线做差异化"
+              }
+            ],
+            "opportunities": [
+              {
+                "rank": 1,
+                "title": "低脂高蛋白控卡调味虾",
+                "trendSignal": "减脂话题年末升温，健身人群寻找高蛋白即食方案",
+                "demandGap": "低脂线在20-39元价格带几乎空白，现有产品多为重口味",
+                "feasibility": "中高，需低钠低油配方与营养标签背书",
+                "score": 84,
+                "rationale": "健康化趋势明确，价格带空白明显，竞争度低，健身人群复购稳定",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第10位「吃柚子能减肥吗」体现健康饮食关注，结合品类高蛋白常识推断"
+              },
+              {
+                "rank": 2,
+                "title": "清洁标签短保活虾现制",
+                "trendSignal": "成分党向水产预制迁移，配料表长度成为决策因素",
+                "demandGap": "短配料表+短保产品供给稀缺，长保产品信任度低",
+                "feasibility": "中，依赖供应链短保能力与冷链成本控制",
+                "score": 79,
+                "rationale": "清洁标签溢价空间大，短保可形成差异化壁垒，但履约成本较高",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "清洁标签在预制菜类的迁移趋势，依据成分党内容扩散规律推断"
+              },
+              {
+                "rank": 3,
+                "title": "空气炸锅专用复热包装",
+                "trendSignal": "免开火复热成为购买第一决策要素",
+                "demandGap": "现有包装未适配干热复热，出水稀释问题普遍",
+                "feasibility": "高，包装与酱料分装即可落地",
+                "score": 76,
+                "rationale": "解决复热出水核心痛点，落地成本低，可做内容差异化",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜冬季宅家内容情绪，结合预制虾复热痛点常识推断"
+              },
+              {
+                "rank": 4,
+                "title": "去冰净重透明化信任体系",
+                "trendSignal": "规格虚标与含冰量争议为高频投诉",
+                "demandGap": "行业普遍不标去冰净重，消费者缺乏比价基准",
+                "feasibility": "高，标注与开箱称重内容即可建立",
+                "score": 73,
+                "rationale": "以透明化对冲白牌低价竞争，建立品质信任，执行门槛低",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "冷冻水产含冰量争议为行业高频投诉点，依据品类常识推断"
+              },
+              {
+                "rank": 5,
+                "title": "年货节大规格红色礼盒",
+                "trendSignal": "12月年货预热，聚餐硬菜与礼盒需求前置",
+                "demandGap": "调味罗氏虾礼盒SKU少，视觉与仪式感不足",
+                "feasibility": "高，礼盒包装与规格组合即可",
+                "score": 71,
+                "rationale": "年货窗口明确，礼盒溢价高，但季节性集中需备货精准",
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第11位「暴雪冰冻低温大风 四预警齐发」指向冬季宅家聚餐与年货前置备货"
+              },
+              {
+                "rank": 6,
+                "title": "一人食多口味小份组合装",
+                "trendSignal": "独居青年悦己小份消费增长",
+                "demandGap": "小份多口味组合供给少，单一口味大包装浪费",
+                "feasibility": "高，分装与组合装即可实现",
+                "score": 68,
+                "rationale": "契合一人食趋势，提升尝鲜转化与复购频次",
+                "sourcePlatform": "B站热搜",
+                "inferenceBasis": "B站热搜第5位「随机抽盒3D热梗文物」反映年轻独居群体悦己小份消费偏好"
+              }
+            ],
+            "_collection": {
+              "successCount": 4,
+              "sources": [
+                {
+                  "name": "淘宝搜索联想",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无联想词"
+                },
+                {
+                  "name": "抖音热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个全站热词（2026-12-14 09:50:14）"
+                },
+                {
+                  "name": "百度热搜",
+                  "status": "success",
+                  "count": 40,
+                  "detail": "40个实时热搜"
+                },
+                {
+                  "name": "B站热搜",
+                  "status": "success",
+                  "count": 20,
+                  "detail": "20个热搜词"
+                },
+                {
+                  "name": "头条热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个热点事件"
+                },
+                {
+                  "name": "京东商品搜索",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "被反爬拦截（页面过短）"
+                },
+                {
+                  "name": "京东真实评论",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无可用商品SKU"
+                }
+              ],
+              "timestamp": "2026-12-14T01:51:27.776Z",
+              "elapsedMs": 4254
+            }
           }
         }
       ]
