@@ -280,7 +280,198 @@
   },
   "userData": {
     "00822e5f-2374-414b-951a-a3ae607f12eb": {
-      "projects": [],
+      "projects": [
+        {
+          "id": "dev-1797240582142",
+          "conceptId": "concept-1",
+          "productName": "暖雾·焙茶雪梨饮",
+          "category": "包装茶饮料 复合口味 果香 茶香",
+          "tagline": "可加热的冬季果茶，像捧一杯热梨汤",
+          "priceRange": "6-8元/瓶",
+          "innovationLevel": "差异创新",
+          "feasibilityScore": 4,
+          "stages": [
+            {
+              "stageId": 1,
+              "name": "概念确认",
+              "tasks": [
+                {
+                  "name": "目标人群锁定",
+                  "done": false
+                },
+                {
+                  "name": "USP定稿",
+                  "done": false
+                },
+                {
+                  "name": "定价区间",
+                  "done": false
+                },
+                {
+                  "name": "立项审批",
+                  "done": false
+                }
+              ],
+              "status": "in_progress",
+              "assignee": "",
+              "startDate": "2026-12-14",
+              "endDate": "2026-12-21",
+              "progress": 0,
+              "risks": [],
+              "notes": ""
+            },
+            {
+              "stageId": 2,
+              "name": "配方研发",
+              "tasks": [
+                {
+                  "name": "成分配方设计",
+                  "done": false
+                },
+                {
+                  "name": "功效验证方案",
+                  "done": false
+                },
+                {
+                  "name": "供应商对接",
+                  "done": false
+                },
+                {
+                  "name": "初版样品",
+                  "done": false
+                }
+              ],
+              "status": "not_started",
+              "assignee": "",
+              "startDate": "2026-12-21",
+              "endDate": "2027-01-20",
+              "progress": 0,
+              "risks": [],
+              "notes": ""
+            },
+            {
+              "stageId": 3,
+              "name": "打样测试",
+              "tasks": [
+                {
+                  "name": "实验室打样",
+                  "done": false
+                },
+                {
+                  "name": "用户测试组",
+                  "done": false
+                },
+                {
+                  "name": "功效数据",
+                  "done": false
+                },
+                {
+                  "name": "迭代优化",
+                  "done": false
+                }
+              ],
+              "status": "not_started",
+              "assignee": "",
+              "startDate": "2027-01-20",
+              "endDate": "2027-02-10",
+              "progress": 0,
+              "risks": [],
+              "notes": ""
+            },
+            {
+              "stageId": 4,
+              "name": "包装设计",
+              "tasks": [
+                {
+                  "name": "视觉方案",
+                  "done": false
+                },
+                {
+                  "name": "包装材质",
+                  "done": false
+                },
+                {
+                  "name": "合规审核",
+                  "done": false
+                },
+                {
+                  "name": "终版确认",
+                  "done": false
+                }
+              ],
+              "status": "not_started",
+              "assignee": "",
+              "startDate": "2027-02-10",
+              "endDate": "2027-02-25",
+              "progress": 0,
+              "risks": [],
+              "notes": ""
+            },
+            {
+              "stageId": 5,
+              "name": "量产准备",
+              "tasks": [
+                {
+                  "name": "工厂确认",
+                  "done": false
+                },
+                {
+                  "name": "质检标准",
+                  "done": false
+                },
+                {
+                  "name": "首批生产",
+                  "done": false
+                },
+                {
+                  "name": "入库",
+                  "done": false
+                }
+              ],
+              "status": "not_started",
+              "assignee": "",
+              "startDate": "2027-02-25",
+              "endDate": "2027-03-17",
+              "progress": 0,
+              "risks": [],
+              "notes": ""
+            },
+            {
+              "stageId": 6,
+              "name": "上线准备",
+              "tasks": [
+                {
+                  "name": "详情页",
+                  "done": false
+                },
+                {
+                  "name": "种草内容",
+                  "done": false
+                },
+                {
+                  "name": "上市计划",
+                  "done": false
+                },
+                {
+                  "name": "正式发售",
+                  "done": false
+                }
+              ],
+              "status": "not_started",
+              "assignee": "",
+              "startDate": "2027-03-17",
+              "endDate": "2027-03-31",
+              "progress": 0,
+              "risks": [],
+              "notes": ""
+            }
+          ],
+          "currentStage": 1,
+          "createdAt": "2026-12-14",
+          "updatedAt": "2026-12-14",
+          "status": "concept"
+        }
+      ],
       "inspirations": [],
       "analyses": [
         {
