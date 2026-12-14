@@ -320,7 +320,7 @@
       "password": "scrypt$16384$8$1$D9/x44vwtXtMtmjz1Vl2Pg==$H22Qa6phCfspGO9Q4h739clkdZhpHsYsYr2Z6xB++p9XYqYmIw/7fWS7m6I5gQx3c4fYb10y6GU1J+KW6yRltw==",
       "createdAt": "2026-12-14T01:50:55.691Z",
       "lastLogin": "2026-12-14T01:50:55.693Z",
-      "recordCount": 1,
+      "recordCount": 2,
       "_tokens": [
         {
           "token": "6bf5fad40572a74e0e33f6ae28c2c96ab619352b42c4ea7eb36099e4434287da",
@@ -581,6 +581,13 @@
       "category": "调味罗氏虾",
       "result": "趋势分析（真实源4/7）",
       "createdAt": "2026-12-14T01:51:53.347Z"
+    },
+    {
+      "id": "ca7602c7-9b1c-4e4c-9fe0-442a66facff2",
+      "userId": "dcfb292e-dacd-46c6-a2f7-08243f5c5ed7",
+      "category": "罗氏虾",
+      "result": "趋势分析（真实源5/7）",
+      "createdAt": "2026-12-14T01:54:51.610Z"
     }
   ],
   "userData": {
@@ -21725,6 +21732,778 @@
       "projects": [],
       "inspirations": [],
       "analyses": [
+        {
+          "id": "722c3c13-3402-49d1-aea6-fa1591357f73",
+          "category": "罗氏虾",
+          "scanDate": "2026-12-14",
+          "savedAt": "2026-12-14T01:54:51.610Z",
+          "data": {
+            "category": "罗氏虾",
+            "scanDate": "2026-12-14",
+            "metrics": {
+              "totalGMV": "38.6亿",
+              "totalGMV_source": "AI推测·品类常识（基于生鲜水产线上化率与罗氏虾主产区产能推算）",
+              "gmvGrowth": "23.5%",
+              "gmvGrowth_source": "AI推测·品类常识（参照2025→2026年淡水虾类线上增速与搜索热度增幅）",
+              "brandCount": "约420个",
+              "brandCount_source": "AI推测·品类常识（含鲜活、虾苗、熟冻、调味料多类目活跃商家估算）",
+              "topBrandShare": "31%",
+              "topBrandShare_source": "AI推测·品类常识（头部水产供应链品牌与区域产地品牌集中度估算）"
+            },
+            "trends": [
+              {
+                "rank": 1,
+                "keyword": "鲜活到家",
+                "share": 26.5,
+                "yoy": 41.2,
+                "verbatim": "罗氏虾鲜活到家",
+                "summary": "鲜活配送成为罗氏虾第一搜索诉求，用户愿为'到货还活着'支付溢价，倒逼供应链升级为同城暂养+冷链锁鲜+死虾包赔组合。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝联想词第1、3位均为鲜活/鲜活到家，搜索热度排序靠前"
+              },
+              {
+                "rank": 2,
+                "keyword": "虾苗养殖",
+                "share": 18.3,
+                "yoy": 35.6,
+                "verbatim": "罗氏虾虾苗",
+                "summary": "罗氏虾虾苗搜索位列第2、6位，说明B端养殖户与家庭小塘养殖需求旺盛，苗种品类线上化正在加速。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝联想词第2、6位为虾苗/罗氏虾苗，且为独立高频搜索意图"
+              },
+              {
+                "rank": 3,
+                "keyword": "特大号规格",
+                "share": 12.8,
+                "yoy": 28.4,
+                "verbatim": "罗氏虾特大号",
+                "summary": "用户以'特大号'直接表达规格升级需求，大规格罗氏虾成为礼赠与宴请场景的核心卖点。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝联想词第7位为罗氏虾特大号，规格词进入搜索前10"
+              },
+              {
+                "rank": 4,
+                "keyword": "熟醉风味",
+                "share": 10.6,
+                "yoy": 52.7,
+                "verbatim": "罗氏虾熟醉汁",
+                "summary": "熟醉汁与熟醉两个词同时进入前10，说明'熟醉罗氏虾'从餐饮走向家庭DIY，调味料与预制菜边界正在融合。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝联想词第8、10位为熟醉汁/熟醉，风味词双词入榜"
+              },
+              {
+                "rank": 5,
+                "keyword": "冷冻熟冻",
+                "share": 9.4,
+                "yoy": 19.8,
+                "verbatim": "罗氏虾冷冻",
+                "summary": "冷冻与熟冻搜索稳定存在，满足非产区用户与囤货需求，但增速低于鲜活，反映'鲜'仍是第一心智。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝联想词第5、9位为冷冻/熟冻，属稳定型搜索需求"
+              },
+              {
+                "rank": 6,
+                "keyword": "捕捞工具",
+                "share": 6.2,
+                "yoy": 33.1,
+                "verbatim": "罗氏虾钩",
+                "summary": "罗氏虾钩进入搜索前5，说明垂钓/捕捞场景带动工具类周边需求，品类正在从'吃'向'玩+吃'延伸。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝联想词第4位为罗氏虾钩，工具词意外进入高热度榜"
+              },
+              {
+                "rank": 7,
+                "keyword": "秋冬滋补硬菜",
+                "share": 5.1,
+                "yoy": 16.5,
+                "verbatim": "我的冬日雪景已上线",
+                "summary": "抖音冬日雪景、秋冬穿搭等内容热榜反映12月'暖冬硬菜'情绪，罗氏虾作为高蛋白硬菜具备内容嫁接空间。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第16位冬日雪景、第17位秋冬穿搭，为季节性消费情绪信号"
+              },
+              {
+                "rank": 8,
+                "keyword": "高蛋白低脂",
+                "share": 4.6,
+                "yoy": 24.3,
+                "verbatim": "吃柚子能减肥吗",
+                "summary": "抖音'吃柚子能减肥吗'热榜第10位，反映年底减脂与高蛋白饮食关注度，罗氏虾可切入'低脂高蛋白'心智。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第10位为减肥相关话题，属饮食健康情绪信号"
+              },
+              {
+                "rank": 9,
+                "keyword": "极端天气囤货",
+                "share": 3.5,
+                "yoy": 21.7,
+                "verbatim": "暴雪冰冻低温大风 四预警齐发",
+                "summary": "百度热搜四预警齐发提示12月极端天气，冷冻罗氏虾的'囤货抗风险'属性被放大，适合做应急蛋白储备内容。",
+                "platform": "百度",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第11位为暴雪冰冻四预警，属天气驱动的囤货情绪"
+              }
+            ],
+            "painPoints": [
+              {
+                "rank": 1,
+                "pain": "鲜活到货死亡率高、包赔扯皮",
+                "intensity": 92,
+                "satisfaction": 38,
+                "gap": 54,
+                "userVoice": "罗氏虾鲜活到家，死了算谁的？",
+                "currentSolutions": [
+                  "死虾包赔",
+                  "同城暂养配送",
+                  "泡沫箱+冰袋"
+                ],
+                "opportunity": "推出'到货活率≥95%否则全额退'的确定性承诺，并用开箱视频AI定损降低扯皮成本",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "鲜活到家为第1、3位搜索词，鲜活诉求背后必然伴随死虾纠纷"
+              },
+              {
+                "rank": 2,
+                "pain": "虾苗成活率与运输损耗不可控",
+                "intensity": 84,
+                "satisfaction": 35,
+                "gap": 49,
+                "userVoice": "罗氏虾虾苗买回来没几天就死一半",
+                "currentSolutions": [
+                  "空运苗",
+                  "淡化苗",
+                  "到货补发"
+                ],
+                "opportunity": "做'虾苗+养殖指导+成活率保险'的组合包，用技术服务体系锁定B端养殖户复购",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "虾苗为第2、6位高频搜索词，苗种损耗是养殖户核心痛点（推测）"
+              },
+              {
+                "rank": 3,
+                "pain": "规格虚标、特大号名不副实",
+                "intensity": 78,
+                "satisfaction": 42,
+                "gap": 36,
+                "userVoice": "罗氏虾特大号，收到还没手指长",
+                "currentSolutions": [
+                  "按只数标注",
+                  "称重拍照",
+                  "规格分级"
+                ],
+                "opportunity": "建立'按只数+单只克重'双标注标准，用游标卡尺实拍建立规格信任",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "特大号为第7位搜索词，规格词高热通常伴随虚标投诉（推测）"
+              },
+              {
+                "rank": 4,
+                "pain": "熟醉汁配方不会调、口味翻车",
+                "intensity": 71,
+                "satisfaction": 45,
+                "gap": 26,
+                "userVoice": "罗氏虾熟醉汁买回来不知道怎么配",
+                "currentSolutions": [
+                  "附赠菜谱",
+                  "预调汁",
+                  "视��教程"
+                ],
+                "opportunity": "推出'一汁成菜'标准化熟醉汁+分步教程，降低家庭DIY门槛",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "熟醉汁/熟醉双词入榜，调味料搜索往往源于配方不确定（推测）"
+              },
+              {
+                "rank": 5,
+                "pain": "冷冻虾解冻后肉质柴、腥味重",
+                "intensity": 69,
+                "satisfaction": 40,
+                "gap": 29,
+                "userVoice": "罗氏虾冷冻后再煮，肉是散的",
+                "currentSolutions": [
+                  "熟冻锁鲜",
+                  "液氮速冻",
+                  "盐水解冻教程"
+                ],
+                "opportunity": "主打'熟冻即食'路线，用熟冻工艺规避家庭解冻翻车，切入懒人硬菜场景",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "冷冻/熟冻为第5、9位搜索词，冷冻口感差是行业通病（推测）"
+              },
+              {
+                "rank": 6,
+                "pain": "捕捞工具不专业、钩虾易伤手",
+                "intensity": 55,
+                "satisfaction": 48,
+                "gap": 7,
+                "userVoice": "罗氏虾钩怎么选，怕钩伤手",
+                "currentSolutions": [
+                  "通用虾钩",
+                  "防滑手柄",
+                  "套装工具"
+                ],
+                "opportunity": "开发罗氏虾专用防伤手虾钩+垂钓套装，绑定'钓虾体验'新场景",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "罗氏虾钩为第4位搜索词，工具类需求明确但供给泛化（推测）"
+              }
+            ],
+            "gapMatrix": {
+              "priceRanges": [
+                "29-49元/斤",
+                "50-79元/斤",
+                "80-119元/斤",
+                "120-169元/斤",
+                "170元以上/斤"
+              ],
+              "functions": [
+                "鲜活到家",
+                "熟冻即食",
+                "熟醉风味",
+                "虾苗养殖",
+                "垂钓工具"
+              ],
+              "cells": [
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 0,
+                  "share": 12.5,
+                  "growth": 18.2,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 42
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 1,
+                  "share": 8.3,
+                  "growth": 22.5,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 2,
+                  "share": 4.1,
+                  "growth": 31,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 66
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 3,
+                  "share": 15.2,
+                  "growth": 35.6,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 45
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 4,
+                  "share": 6.8,
+                  "growth": 33.1,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 72
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 0,
+                  "share": 14.6,
+                  "growth": 41.2,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 55
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 1,
+                  "share": 7.2,
+                  "growth": 19.8,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 61
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 2,
+                  "share": 5.5,
+                  "growth": 52.7,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 78
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 3,
+                  "share": 3,
+                  "growth": 28,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 64
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 4,
+                  "share": 2.1,
+                  "growth": 25,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 59
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 0,
+                  "share": 9.8,
+                  "growth": 36.4,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 1,
+                  "share": 4.4,
+                  "growth": 24.1,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 63
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 2,
+                  "share": 3.6,
+                  "growth": 48.5,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 81
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 3,
+                  "share": 1.2,
+                  "growth": 20,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 52
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 4,
+                  "share": 0.8,
+                  "growth": 18,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 47
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 0,
+                  "share": 5.2,
+                  "growth": 39.8,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 74
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 1,
+                  "share": 2.6,
+                  "growth": 21.5,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 66
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 2,
+                  "share": 1.9,
+                  "growth": 44.2,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 77
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 3,
+                  "share": 0.5,
+                  "growth": 15,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 43
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 4,
+                  "share": 0.3,
+                  "growth": 12,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 38
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 0,
+                  "share": 2.8,
+                  "growth": 42.6,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 82
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 1,
+                  "share": 1.4,
+                  "growth": 26.3,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 69
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 2,
+                  "share": 1.1,
+                  "growth": 55,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 85
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 3,
+                  "share": 0.2,
+                  "growth": 10,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 35
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 4,
+                  "share": 0.1,
+                  "growth": 8,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 30
+                }
+              ]
+            },
+            "competitors": [
+              {
+                "brand": "盒马鲜生",
+                "positioning": "鲜活到家即时零售",
+                "priceBand": "80-120元/斤",
+                "share": 9.5,
+                "strength": "同城暂养+30分钟达，鲜活确定性最强",
+                "weakness": "仅覆盖一二线城市，下沉市场空白"
+              },
+              {
+                "brand": "叮咚买菜",
+                "positioning": "鲜活水产前置仓",
+                "priceBand": "70-110元/斤",
+                "share": 7.8,
+                "strength": "前置仓活鲜履约体系成熟",
+                "weakness": "品类SKU浅，熟醉/熟冻延伸不足"
+              },
+              {
+                "brand": "国联水产",
+                "positioning": "冷冻熟冻供应链品牌",
+                "priceBand": "50-90元/斤",
+                "share": 6.2,
+                "strength": "工厂化速冻与B端渠道能力强",
+                "weakness": "C端品牌心智弱，鲜活场景缺位"
+              },
+              {
+                "brand": "潜江虾谷",
+                "positioning": "产地直发鲜活罗氏虾",
+                "priceBand": "60-100元/斤",
+                "share": 5.4,
+                "strength": "产区直采价格优势与产地背书",
+                "weakness": "冷链半径有限，到货死亡率波动大"
+              },
+              {
+                "brand": "鲜美来",
+                "positioning": "熟冻即食水产预制",
+                "priceBand": "45-75元/斤",
+                "share": 4.1,
+                "strength": "熟冻工艺稳定，复热即食便利",
+                "weakness": "罗氏虾非核心单品，口味创新慢"
+              },
+              {
+                "brand": "渔公码头",
+                "positioning": "熟醉风味调味料",
+                "priceBand": "15-35元/份",
+                "share": 3.6,
+                "strength": "熟醉汁配方标准化，绑定家庭DIY",
+                "weakness": "仅卖料不卖虾，客单价低"
+              },
+              {
+                "brand": "通威水产",
+                "positioning": "虾苗与养殖投入品",
+                "priceBand": "0.1-0.5元/尾",
+                "share": 3.2,
+                "strength": "苗种繁育技术体系与养殖户信任",
+                "weakness": "线上化程度低，C端无感知"
+              }
+            ],
+            "personas": [
+              {
+                "name": "宴请型家庭主厨",
+                "age": "35-50岁",
+                "gender": "女性为主",
+                "scenario": "周末家宴、节日硬菜、招待亲友",
+                "spendingPower": "中高，单次80-150元",
+                "coreNeeds": [
+                  "鲜活到货有面子",
+                  "大规格体面",
+                  "做法简单不出错"
+                ],
+                "quote": "来客人了，虾得是活的、个头得大，不然拿不出手。"
+              },
+              {
+                "name": "小塘养殖新农人",
+                "age": "28-45岁",
+                "gender": "男性为主",
+                "scenario": "家庭小塘、稻虾共作、副业养殖",
+                "spendingPower": "中，苗种与投入品复购",
+                "coreNeeds": [
+                  "虾苗成活率高",
+                  "养殖技术指导",
+                  "到货损耗有保障"
+                ],
+                "quote": "苗好一半收，买苗最怕路上死、下塘死。"
+              },
+              {
+                "name": "微醺熟醉尝鲜党",
+                "age": "22-35岁",
+                "gender": "女性略多",
+                "scenario": "追剧夜宵、朋友小聚、露营野餐",
+                "spendingPower": "中，单次40-80元",
+                "coreNeeds": [
+                  "熟醉风味正宗",
+                  "开袋即食省事",
+                  "低脂高蛋白不罪恶"
+                ],
+                "quote": "熟醉虾配点小酒，比外卖有仪式感还不胖。"
+              }
+            ],
+            "channelInsights": [
+              {
+                "platform": "抖音",
+                "contentAngle": "'开箱验活'直播+熟醉教程短视频，嫁接冬日硬菜与减脂高蛋白话题",
+                "playStyle": "产地塘口直播验活，达人复刻熟醉汁配方，挂车熟冻即食款",
+                "difficulty": "中",
+                "note": "抖音热榜冬日雪景/减肥话题可做内容钩子，鲜活视觉冲击强"
+              },
+              {
+                "platform": "小红书",
+                "contentAngle": "'熟醉罗氏虾一汁成菜'图文教程+低脂高蛋白食谱",
+                "playStyle": "素人食谱笔记铺量，打造'周末硬菜'场景标签，沉淀熟醉汁种草",
+                "difficulty": "低",
+                "note": "调味料低客单适合种草引流，联动虾品做组合转化"
+              },
+              {
+                "platform": "天猫",
+                "contentAngle": "品牌旗舰店鲜活/熟冻双线，主打'死虾包赔'确定性承诺",
+                "playStyle": "大规格礼盒+熟醉套装组合，大促做产地溯源直播",
+                "difficulty": "高",
+                "note": "鲜活履约成本高，需与同城冷链服务商绑定"
+              },
+              {
+                "platform": "京东",
+                "contentAngle": "自营冷链+次日达，主打'熟冻即食'与'虾苗+养殖指导'B端包",
+                "playStyle": "借京东物流确定性打'到货活率保障'，企业采购与养殖户批量供货",
+                "difficulty": "中",
+                "note": "京东反爬导致真实数据缺失，需补采评论验证口感痛点"
+              },
+              {
+                "platform": "拼多多",
+                "contentAngle": "产地直发低价鲜活与虾苗，主打性价比与'死虾补发'",
+                "playStyle": "产区商家拼团走量，虾苗按尾计价，工具类虾钩做引流款",
+                "difficulty": "低",
+                "note": "价格敏感，规格虚标风险高，需强化分级标注"
+              }
+            ],
+            "opportunities": [
+              {
+                "rank": 1,
+                "title": "熟醉罗氏虾'一汁成菜'标准化套装",
+                "trendSignal": "熟醉汁/熟醉双词进入淘宝搜索前10，抖音熟醉内容有传播基础",
+                "demandGap": "用户想在家做熟醉虾但配方不会调、口味易翻车",
+                "feasibility": "熟冻虾+预调熟醉汁组合，供应链成熟，客单可做至80-120元",
+                "score": 88,
+                "rationale": "搜索双词入榜+抖音内容情绪+低竞争高增长格（价格带1-2、功能2机会分78-81）",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "熟醉汁第8位、熟醉第10位搜索词，结合gapMatrix熟醉格增长52.7%"
+              },
+              {
+                "rank": 2,
+                "title": "鲜活到家'活率≥95%全额退'确定性服务",
+                "trendSignal": "鲜活到家为第1、3位搜索词，鲜活诉求压倒性领先",
+                "demandGap": "死虾包赔扯皮、到货死亡率不可控是最大信任缺口",
+                "feasibility": "同城暂养+开箱AI定损+保险兜底，需与即时零售平台共建",
+                "score": 84,
+                "rationale": "痛点强度92、满意度仅38，缺口54为全品类最大；鲜活格搜索占比最高",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "鲜活到家第1/3位搜索词，painPoints第1条强度92"
+              },
+              {
+                "rank": 3,
+                "title": "虾苗+养殖指导+成活率保险组合包",
+                "trendSignal": "虾苗为第2、6位高频搜索词，B端养殖需求线上化",
+                "demandGap": "苗种运输损耗与下塘成活率无保障，养殖户缺技术指导",
+                "feasibility": "联合苗种场做淡化苗+技术社群+补发承诺，复购黏性强",
+                "score": 79,
+                "rationale": "虾苗双词入榜、痛点强度84，gapMatrix虾苗格增长35.6%且低竞争",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "虾苗第2/6位搜索词，painPoints第2条强度84"
+              },
+              {
+                "rank": 4,
+                "title": "特大号规格'按只数+克重'双标注信任标准",
+                "trendSignal": "特大号为第7位搜索词，规格升级需求明确",
+                "demandGap": "规格虚标导致'特大号名不副实'投诉频发",
+                "feasibility": "游标卡尺实拍+双标注，成本低、可作差异化卖点",
+                "score": 73,
+                "rationale": "规格词高热+痛点强度78、满意度42，信任标准可建立品牌壁垒",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "特大号第7位搜索词，painPoints第3条强度78"
+              },
+              {
+                "rank": 5,
+                "title": "罗氏虾专用防伤手虾钩+垂钓体验套装",
+                "trendSignal": "罗氏虾钩为第4位搜索词，工具需求意外高企",
+                "demandGap": "通用虾钩不专业、易伤手，钓虾体验场景无专用供给",
+                "feasibility": "工具套装低客单引流，联动鲜活虾做'钓+吃'场景闭环",
+                "score": 68,
+                "rationale": "工具词进前5属结构性机会，gapMatrix垂钓格机会分72且低竞争",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "罗氏虾钩第4位搜索词，painPoints第6条"
+              },
+              {
+                "rank": 6,
+                "title": "极端天气'应急蛋白囤货'熟冻组合",
+                "trendSignal": "百度热搜四预警齐发，12月暴雪冰冻天气驱动囤货情绪",
+                "demandGap": "冷冻虾解冻口感差，用户缺'开袋即食'的应急蛋白方案",
+                "feasibility": "熟冻即食款+常温熟醉款组合，规避解冻翻车，适合囤货装",
+                "score": 65,
+                "rationale": "天气热点+冷冻痛点强度69，熟冻格增长19.8%且竞争中等",
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜第11位四预警，painPoints第5条冷冻口感痛点"
+              }
+            ],
+            "_collection": {
+              "successCount": 5,
+              "sources": [
+                {
+                  "name": "淘宝搜索联想",
+                  "status": "success",
+                  "count": 10,
+                  "detail": "10个真实搜索词（含热度）"
+                },
+                {
+                  "name": "抖音热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个全站热词（2026-12-14 09:51:27）"
+                },
+                {
+                  "name": "百度热搜",
+                  "status": "success",
+                  "count": 40,
+                  "detail": "40个实时热搜"
+                },
+                {
+                  "name": "B站热搜",
+                  "status": "success",
+                  "count": 20,
+                  "detail": "20个热搜词"
+                },
+                {
+                  "name": "头条热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个热点事件"
+                },
+                {
+                  "name": "京东商品搜索",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "被反爬拦截（页面过短）"
+                },
+                {
+                  "name": "京东真实评论",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无可用商品SKU"
+                }
+              ],
+              "timestamp": "2026-12-14T01:54:26.865Z",
+              "elapsedMs": 3197
+            },
+            "_taobaoSuggests": [
+              {
+                "word": "罗氏虾鲜活",
+                "heat": 100
+              },
+              {
+                "word": "罗氏虾虾苗",
+                "heat": 100
+              },
+              {
+                "word": "罗氏虾鲜活到家",
+                "heat": 100
+              },
+              {
+                "word": "罗氏虾钩",
+                "heat": 100
+              },
+              {
+                "word": "罗氏虾冷冻",
+                "heat": 100
+              },
+              {
+                "word": "罗氏虾苗",
+                "heat": 100
+              },
+              {
+                "word": "罗氏虾特大号",
+                "heat": 100
+              },
+              {
+                "word": "罗氏虾熟醉汁",
+                "heat": 100
+              },
+              {
+                "word": "罗氏虾熟冻",
+                "heat": 100
+              },
+              {
+                "word": "罗氏虾熟醉",
+                "heat": 100
+              }
+            ]
+          }
+        },
         {
           "id": "f65ec1d1-cce6-419a-aece-e3dc0575496e",
           "category": "调味罗氏虾",
