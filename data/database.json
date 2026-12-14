@@ -6,7 +6,7 @@
       "username": "qaq",
       "company": "创品智造",
       "industry": "电商",
-      "password": "scrypt$16384$8$1$vRhnbIHwPboJTr1hkHawgg==$fijDMZEUbSGBz5LvgbVLySvRRYtNHAy3X5PMmWwTqGqlZzYPUe6fH8wrxVT5ga77782qPzcysEFlYpNjiT1pNg==",
+      "password": "scrypt$16384$8$1$Pstwa4lOcxSDbBbZlPwVtA==$XtkByd4+Qx1IVjO2A/oRCdYMWeCIF8IgWCzNAOwd5V3p41wwio3WEmPXmmnsoy5zotztVE7IFWxdbawNaQZLJQ==",
       "createdAt": "2026-07-24T02:21:52.652Z",
       "lastLogin": "2026-08-04T06:01:57.342Z",
       "recordCount": 1,
@@ -308,6 +308,23 @@
         {
           "token": "1fdaa8755510735e129f7da695d288d97a56edbadaf132f805e605a33e401a4e",
           "createdAt": "2026-12-13T02:57:30.390Z"
+        }
+      ]
+    },
+    {
+      "id": "dcfb292e-dacd-46c6-a2f7-08243f5c5ed7",
+      "phone": "15970601696",
+      "username": "年年有余",
+      "company": "海底捞",
+      "industry": "生鲜冷冻品类",
+      "password": "scrypt$16384$8$1$D9/x44vwtXtMtmjz1Vl2Pg==$H22Qa6phCfspGO9Q4h739clkdZhpHsYsYr2Z6xB++p9XYqYmIw/7fWS7m6I5gQx3c4fYb10y6GU1J+KW6yRltw==",
+      "createdAt": "2026-12-14T01:50:55.691Z",
+      "lastLogin": "2026-12-14T01:50:55.693Z",
+      "recordCount": 0,
+      "_tokens": [
+        {
+          "token": "6bf5fad40572a74e0e33f6ae28c2c96ab619352b42c4ea7eb36099e4434287da",
+          "createdAt": "2026-12-14T01:50:55.694Z"
         }
       ]
     }
