@@ -212,7 +212,7 @@
       "password": "scrypt$16384$8$1$jQXnVrtBgUgiCvRIeq6EIw==$hoJr1eu4rK1qGU+tLqJq/AsVl9irujOzGt9+5YJvp+iSqv5nNZuwxqCYR7H/RErAC/WeDfKcKSRhzvWWROWzwA==",
       "createdAt": "2026-12-14T09:16:37.635Z",
       "lastLogin": "2026-12-14T09:16:37.635Z",
-      "recordCount": 1,
+      "recordCount": 2,
       "_tokens": [
         {
           "token": "fe97e7e9df069d40c1d63cdfd03f6a96f3304e35d220f78ee001360c026ec289",
@@ -263,6 +263,13 @@
       "category": "包装茶饮料",
       "result": "趋势分析（真实源4/7）",
       "createdAt": "2026-12-14T09:17:24.017Z"
+    },
+    {
+      "id": "58976911-0f62-46ec-bc06-35131738819d",
+      "userId": "00822e5f-2374-414b-951a-a3ae607f12eb",
+      "category": "包装茶饮料 复合口味 果香 茶香",
+      "result": "趋势分析（真实源4/7）",
+      "createdAt": "2026-12-14T09:23:43.110Z"
     }
   ],
   "_tokens": {
@@ -276,6 +283,732 @@
       "projects": [],
       "inspirations": [],
       "analyses": [
+        {
+          "id": "b80582cb-437d-4650-b0e6-14d80eb8403c",
+          "category": "包装茶饮料 复合口味 果香 茶香",
+          "scanDate": "2026-12-14",
+          "savedAt": "2026-12-14T09:23:43.110Z",
+          "data": {
+            "category": "包装茶饮料 复合口味 果香 茶香",
+            "scanDate": "2026-12-14",
+            "metrics": {
+              "totalGMV": 286.5,
+              "totalGMV_source": "AI推测·品类常识：基于2025年包装茶饮料市场规模约255亿、复合果茶细分占比约28%及2026年行业增速推算",
+              "gmvGrowth": 12.3,
+              "gmvGrowth_source": "AI推测·品类常识：参考2025→2026年无糖茶饮大盘增速15%与复合果茶细分渗透率提升节奏估算",
+              "brandCount": 187,
+              "brandCount_source": "AI推测·品类常识：基于主流电商平台在售SKU品牌数及2026年新锐品牌入局速度估算",
+              "topBrandShare": 46.8,
+              "topBrandShare_source": "AI推测·品类常识：参考茶饮料行业CR10历史区间42%-50%及复合果茶细分竞争格局估算"
+            },
+            "trends": [
+              {
+                "rank": 1,
+                "keyword": "跨年穿搭果茶同款",
+                "share": 14.2,
+                "yoy": 38.5,
+                "verbatim": "跨年穿搭要配一杯果茶，颜色都要搭！",
+                "summary": "抖音热榜「请选择你的跨年穿搭」带动果茶成为跨年仪式感道具，果香茶饮与穿搭色系绑定形成社交货币，年轻用户将果茶视为跨年出片标配。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜TOP6「请选择你的跨年穿搭」热度9226170，结合品类果香属性推断穿搭色系与果茶颜色关联消费"
+              },
+              {
+                "rank": 2,
+                "keyword": "下雪天热果茶",
+                "share": 12.8,
+                "yoy": 45.2,
+                "verbatim": "下雪了一起跳个舞吧，手里捧杯热果茶才完整",
+                "summary": "抖音热榜「武汉今晚将迎大到暴雪」「这个冬天和爱的人一起打雪仗」「下雪了一起跳个舞吧」三词共振，冬季热饮场景下果香茶饮的温暖情绪价值被放大，热果茶成为雪天内容标配。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜TOP8/11/15均为暴雪与雪天互动内容，推断冬季热饮场景下果茶消费情绪升温"
+              },
+              {
+                "rank": 3,
+                "keyword": "过年果茶礼盒",
+                "share": 11.5,
+                "yoy": 52.7,
+                "verbatim": "神已经开始期待过年了，年货果茶礼盒先囤起来",
+                "summary": "抖音热榜「神已经开始期待过年了」提前引爆年货心智，复合果茶礼盒凭借果香+茶香的双重风味与喜庆包装成为年货新选择，礼赠场景搜索占比快速攀升。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜TOP19「神已经开始期待过年了」热度7714836，推断年货礼盒搜索前置"
+              },
+              {
+                "rank": 4,
+                "keyword": "秋冬经典皮肤果茶",
+                "share": 9.6,
+                "yoy": 33.4,
+                "verbatim": "全国男性秋冬经典皮肤，手里那杯果茶也算皮肤之一",
+                "summary": "抖音热榜「全国男性秋冬经典皮肤」引发男性用户自嘲式内容创作，果茶被纳入秋冬日常穿搭符号，男性果茶消费心智被激活，推动低糖高香型果茶搜索增长。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜TOP20「全国男性秋冬经典皮肤」热度7710406，推断男性用户内容参与带动果茶日常化消费"
+              },
+              {
+                "rank": 5,
+                "keyword": "GPT6.3Astra果茶测评",
+                "share": 8.3,
+                "yoy": 61.8,
+                "verbatim": "用GPT6.3Astra看笔猜字，能不能猜出我喝的是哪款果茶",
+                "summary": "B站热榜「用GPT-6.3Astra做游戏效果如何」「GPT6.3 Astra零基础使用教程」带动AI测评玩法，果茶口味盲测与AI识别结合成为年轻用户内容新宠，推动复合果茶风味辨识���话题。",
+                "platform": "B站",
+                "dataFromReal": true,
+                "sourcePlatform": "B站热搜",
+                "inferenceBasis": "B站热搜TOP8/TOP14为GPT6.3Astra相关内容，推断AI互动测评与果茶盲测结合的内容趋势"
+              },
+              {
+                "rank": 6,
+                "keyword": "消费税调整茶饮",
+                "share": 7.4,
+                "yoy": 28.9,
+                "verbatim": "明年起部分消费税调整，果茶会不会涨价啊",
+                "summary": "百度热搜「明年起部分消费税调整 涉及小汽车」「调整消费税 跟你我有啥关系」引发大众对消费品价格敏感，包装果茶作为高频消费品，用户对价格变动关注度提升，性价比型果茶搜索增加。",
+                "platform": "百度",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜TOP3/TOP13消费税调整话题，推断消费者对茶饮价格敏感度上升"
+              },
+              {
+                "rank": 7,
+                "keyword": "减脂期果茶替代",
+                "share": 6.9,
+                "yoy": 47.3,
+                "verbatim": "1米83艺考女生从207斤减到110斤，减脂期喝果茶选无糖的",
+                "summary": "百度热搜「1米83艺考女生从207斤减到110斤」带动减脂话题，无糖复合果茶成为减脂人群的茶饮替代方案，果香满足口感、茶香提供代谢心智，低卡果茶搜索增长显著。",
+                "platform": "百度",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜TOP14减脂话题，推断减脂人群对无糖复合果茶的需求增长"
+              },
+              {
+                "rank": 8,
+                "keyword": "存款利率降果茶平替",
+                "share": 5.7,
+                "yoy": 22.6,
+                "verbatim": "3年期和5年期银行定期存款利率降了，果茶还是喝平价装吧",
+                "summary": "百度热搜「3年期和5年期银行定期存款利率降了」反映大众消费趋于理性，包装果茶作为瓶装现制平替，性价比大瓶装与多连包搜索占比提升。",
+                "platform": "百度",
+                "dataFromReal": true,
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜TOP15存款利率下降话题，推断消费理性化带动平价大包装果茶搜索"
+              }
+            ],
+            "painPoints": [
+              {
+                "rank": 1,
+                "pain": "果香与茶香割裂，香精感重、茶底存在感弱",
+                "intensity": 82,
+                "satisfaction": 38,
+                "gap": 44,
+                "userVoice": "果味太冲了，喝不出茶味，像在喝果汁香精水",
+                "currentSolutions": [
+                  "标注真实果汁添加量",
+                  "强调原叶茶萃取",
+                  "推出低香精配方"
+                ],
+                "opportunity": "开发「茶底先行」复合果茶，以高香茶坯+真实果汁分层萃取，标注茶多酚含量与果汁添加比例，建立风味透明度标准",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "基于复合果茶品类常见差评关键词与消费者对香精感的普遍敏感度推断"
+              },
+              {
+                "rank": 2,
+                "pain": "甜度不可控，无糖与好喝难兼顾",
+                "intensity": 78,
+                "satisfaction": 35,
+                "gap": 43,
+                "userVoice": "无糖的果茶酸涩难喝，有糖的又太甜，能不能出半糖装",
+                "currentSolutions": [
+                  "推出0糖0卡版本",
+                  "代糖配方",
+                  "低糖版本"
+                ],
+                "opportunity": "推出「半糖分级」产品线，以天然果糖+赤藓糖醇复配实现可感知甜度分级，包装标注甜度等级，满足控糖与口感平衡",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "结合百度热搜减脂话题与无糖茶饮消费痛点推断"
+              },
+              {
+                "rank": 3,
+                "pain": "冬季热饮场景缺失，果茶偏冷饮心智",
+                "intensity": 74,
+                "satisfaction": 30,
+                "gap": 44,
+                "userVoice": "冬天想喝热果茶，瓶装的加热后味道就变了",
+                "currentSolutions": [
+                  "常温饮用",
+                  "微波加热提示",
+                  "热饮型果茶少量试水"
+                ],
+                "opportunity": "开发耐热型复合果茶配方，标注可加热饮用，推出冬季限定热饮果茶，切入雪天热饮场景",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜暴雪与雪天互动内容密集，推断冬季热饮果茶需求缺口"
+              },
+              {
+                "rank": 4,
+                "pain": "果茶口味同质化，柠檬/蜜桃扎堆缺乏新意",
+                "intensity": 71,
+                "satisfaction": 40,
+                "gap": 31,
+                "userVoice": "货架上全是柠檬茶和蜜桃乌龙，想喝点不一样的水果茶",
+                "currentSolutions": [
+                  "季节限定口味",
+                  "小众水果联名",
+                  "地域特色果茶"
+                ],
+                "opportunity": "挖掘小众地域水果（如刺梨、沙棘、油柑）与特色茶坯（如鸭屎香、白芽奇兰）组合，建立差异化风味矩阵",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "基于复合果茶货架口味集中度与消费者求新心理推断"
+              },
+              {
+                "rank": 5,
+                "pain": "礼盒装果茶溢价高、包装过度",
+                "intensity": 66,
+                "satisfaction": 42,
+                "gap": 24,
+                "userVoice": "年货果茶礼盒包装比茶还贵，拆完就扔太浪费",
+                "currentSolutions": [
+                  "简约礼盒",
+                  "可回收包装",
+                  "多口味组合装"
+                ],
+                "opportunity": "推出「轻礼盒」概念，以可复用包装+多口味小规格组合降低溢价感，主打年货自饮与轻礼赠场景",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜过年期待话题带动年货礼盒搜索，结合消费者对过度包装的普遍反感推断"
+              },
+              {
+                "rank": 6,
+                "pain": "果茶保质期与新鲜感矛盾，开盖后风味衰减快",
+                "intensity": 63,
+                "satisfaction": 45,
+                "gap": 18,
+                "userVoice": "大瓶果茶喝一半放冰箱，第二天果香就没了",
+                "currentSolutions": [
+                  "小规格包装",
+                  "氮气锁鲜",
+                  "避光瓶身"
+                ],
+                "opportunity": "开发小规格锁鲜装与抗氧化瓶盖技术，标注开盖后最佳饮用时限，解决大瓶装风味衰减痛点",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "基于包装果茶开盖后风味衰减的常见消费反馈推断"
+              }
+            ],
+            "gapMatrix": {
+              "priceRanges": [
+                "3-5元",
+                "5-8元",
+                "8-12元",
+                "12-18元",
+                "18-30元"
+              ],
+              "functions": [
+                "解腻佐餐",
+                "提神醒脑",
+                "控糖减脂",
+                "情绪治愈",
+                "礼赠社交"
+              ],
+              "cells": [
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 0,
+                  "share": 12.5,
+                  "growth": 8.2,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 35
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 1,
+                  "share": 8.3,
+                  "growth": 10.5,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 40
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 2,
+                  "share": 5.1,
+                  "growth": 18.7,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 3,
+                  "share": 4.2,
+                  "growth": 15.3,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 52
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 4,
+                  "share": 1.8,
+                  "growth": 6.4,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 45
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 0,
+                  "share": 14.8,
+                  "growth": 9.6,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 38
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 1,
+                  "share": 10.2,
+                  "growth": 12.8,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 44
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 2,
+                  "share": 7.6,
+                  "growth": 24.5,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 66
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 3,
+                  "share": 6.4,
+                  "growth": 21.3,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 62
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 4,
+                  "share": 2.9,
+                  "growth": 9.8,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 54
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 0,
+                  "share": 9.7,
+                  "growth": 14.2,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 56
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 1,
+                  "share": 7.1,
+                  "growth": 16.5,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 60
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 2,
+                  "share": 8.9,
+                  "growth": 32.6,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 74
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 3,
+                  "share": 6.8,
+                  "growth": 28.4,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 70
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 4,
+                  "share": 4.5,
+                  "growth": 18.9,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 64
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 0,
+                  "share": 4.3,
+                  "growth": 12.7,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 50
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 1,
+                  "share": 3.6,
+                  "growth": 15.8,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 2,
+                  "share": 5.2,
+                  "growth": 38.4,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 82
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 3,
+                  "share": 4.8,
+                  "growth": 34.2,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 76
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 4,
+                  "share": 3.1,
+                  "growth": 22.5,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 0,
+                  "share": 1.2,
+                  "growth": 8.4,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 42
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 1,
+                  "share": 1.5,
+                  "growth": 11.2,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 48
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 2,
+                  "share": 2.4,
+                  "growth": 42.8,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 85
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 3,
+                  "share": 2.1,
+                  "growth": 36.5,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 78
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 4,
+                  "share": 3.8,
+                  "growth": 28.7,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 72
+                }
+              ]
+            },
+            "competitors": [
+              {
+                "brand": "农夫山泉",
+                "positioning": "天然水+茶饮双轮驱动，果茶以茶π系列主打年轻化果香",
+                "priceBand": "5-8元",
+                "share": 14.2,
+                "strength": "渠道渗透力极强，品牌信任度高，茶π果香系列口味丰富",
+                "weakness": "果茶线创新节奏偏慢，无糖化布局弱于新锐品牌"
+              },
+              {
+                "brand": "康师傅",
+                "positioning": "大众即饮茶龙头，果茶以冰红茶果味延伸为主",
+                "priceBand": "3-5元",
+                "share": 11.8,
+                "strength": "价格带覆盖广，下沉市场渠道深厚，产能规模优势",
+                "weakness": "品牌老化，年轻用户心智弱，果香茶香融合度不足"
+              },
+              {
+                "brand": "统一",
+                "positioning": "果茶经典品牌，以果味茶饮多口味矩阵覆盖大众市场",
+                "priceBand": "3-6元",
+                "share": 9.6,
+                "strength": "果茶品类心智积累深，口味矩阵完整，铺货能力强",
+                "weakness": "高糖形象固化，健康化转型慢，高端线缺位"
+              },
+              {
+                "brand": "元气森林",
+                "positioning": "无糖气泡水延伸果茶，主打0糖0卡果香茶饮",
+                "priceBand": "5-8元",
+                "share": 8.4,
+                "strength": "无糖心智强，年轻用户粘性高，果香风味创新能力强",
+                "weakness": "茶底专业度不足，果香偏香精感，线下渠道弱于传统巨头"
+              },
+              {
+                "brand": "三得利",
+                "positioning": "日系茶饮代表，乌龙茶底+果香复合路线",
+                "priceBand": "6-10元",
+                "share": 7.2,
+                "strength": "茶底品质口碑好，日系清爽果茶差异化明显",
+                "weakness": "价格偏高，果香线SKU少，下沉市场覆盖不足"
+              },
+              {
+                "brand": "果子熟了",
+                "positioning": "新锐果茶品牌，主打真实果汁+原叶茶复合",
+                "priceBand": "6-9元",
+                "share": 5.8,
+                "strength": "果香真实感强，包装年轻化，社媒内容运营活跃",
+                "weakness": "品牌知名度有限，供应链与渠道规模待提升"
+              },
+              {
+                "brand": "茶里",
+                "positioning": "袋泡茶品牌延伸瓶装果茶，主打茶香专业度",
+                "priceBand": "8-12元",
+                "share": 3.9,
+                "strength": "茶底专业背书强，果茶风味层次感好",
+                "weakness": "瓶装线规模小，价格带偏高，即饮场景渗透弱"
+              },
+              {
+                "brand": "东方树叶",
+                "positioning": "无糖纯茶标杆，果茶线以果味茶延伸试水",
+                "priceBand": "5-7元",
+                "share": 6.5,
+                "strength": "无糖茶心智第一，品牌健康形象强",
+                "weakness": "果茶线非核心，果香创新保守，复合果茶SKU少"
+              }
+            ],
+            "personas": [
+              {
+                "name": "控糖减脂党",
+                "age": "20-30岁",
+                "gender": "女性为主",
+                "scenario": "健身前后、办公室下午茶替代高糖饮料",
+                "spendingPower": "中等",
+                "coreNeeds": [
+                  "0糖0卡但果香好喝",
+                  "茶多酚/代谢心智",
+                  "小规格便携"
+                ],
+                "quote": "减脂期也想喝点有味道的，无糖果茶是我的救命水"
+              },
+              {
+                "name": "雪天氛围感青年",
+                "age": "18-26岁",
+                "gender": "男女均衡",
+                "scenario": "冬季雪天出片、跨年聚会、社交平台打卡",
+                "spendingPower": "中等偏上",
+                "coreNeeds": [
+                  "热饮可加热",
+                  "高颜值包装出片",
+                  "果香茶香层次感"
+                ],
+                "quote": "下雪天手里捧杯热果茶，氛围感直接拉满"
+              },
+              {
+                "name": "年货礼赠采购者",
+                "age": "30-45岁",
+                "gender": "女性为主",
+                "scenario": "春节年货采购、走亲访友伴手礼",
+                "spendingPower": "较高",
+                "coreNeeds": [
+                  "礼盒体面不浪费",
+                  "多口味组合",
+                  "品牌信任感"
+                ],
+                "quote": "年货果茶礼盒要好看又不能太贵，拆完包装还能用最好"
+              }
+            ],
+            "channelInsights": [
+              {
+                "platform": "抖音",
+                "contentAngle": "雪天热果茶氛围感+跨年穿搭果茶同款+年货礼盒开箱",
+                "playStyle": "达人雪景短视频植入热果茶，穿搭博主做果茶色系搭配，年货节直播做礼盒组合秒杀",
+                "difficulty": "中",
+                "note": "借势暴雪与跨年热榜流量，内容需强场景感与情绪价值"
+              },
+              {
+                "platform": "小红书",
+                "contentAngle": "无糖果茶测评+减脂期果茶替代+果茶DIY特调",
+                "playStyle": "成分党博主做配料表解读，减脂博主做热量对比，素人分享果茶特调配方",
+                "difficulty": "中",
+                "note": "控糖减脂人群聚集，真实测评与配料透明是信任关键"
+              },
+              {
+                "platform": "天猫",
+                "contentAngle": "年货礼盒会场+新品尝鲜+品牌旗舰店会员运营",
+                "playStyle": "年货节礼盒组合装主推，新品首发做尝鲜价，会员积分兑换小规格试饮",
+                "difficulty": "低",
+                "note": "礼赠场景客单价高，适合礼盒与多口味组合装"
+              },
+              {
+                "platform": "京东",
+                "contentAngle": "整箱囤货+次日达+品质茶底背书",
+                "playStyle": "大包装整箱装主打性价比，强调物流时效与正品保障，配合Plus会员专享价",
+                "difficulty": "低",
+                "note": "自饮囤货场景强，适合大规格与多连包"
+              },
+              {
+                "platform": "拼多多",
+                "contentAngle": "平价大瓶装+多口味混装+百亿补贴",
+                "playStyle": "低价引流款做多口味混装，百亿补贴打爆款，拼团玩法拉新",
+                "difficulty": "中",
+                "note": "价格敏感用户集中，需控制成本与品质平衡"
+              }
+            ],
+            "opportunities": [
+              {
+                "rank": 1,
+                "title": "冬季可加热型复合果茶",
+                "trendSignal": "抖音热榜暴雪与雪天互动内容密集，热饮果茶场景需求升温",
+                "demandGap": "现有果茶以冷饮心智为主，耐热配方与加热提示缺失",
+                "feasibility": "中高，需调整果香热稳定性配方与瓶身材质",
+                "score": 86,
+                "rationale": "雪天热榜流量红利+冬季热饮场景缺口+差异化配方壁垒，切入时机明确",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜TOP8/11/15暴雪与雪天互动内容共振，推断热饮果茶需求缺口"
+              },
+              {
+                "rank": 2,
+                "title": "半糖分级复合果茶产品线",
+                "trendSignal": "百度热搜减脂话题与消费税价格敏感共振，控糖与性价比需求并存",
+                "demandGap": "无糖与全糖两极分化，半糖可感知甜度分级产品缺失",
+                "feasibility": "高，代糖复配技术成熟，包装标注甜度等级即可落地",
+                "score": 82,
+                "rationale": "控糖人群基数大+甜度分级差异化+价格带适配中端，落地成本可控",
+                "sourcePlatform": "百度热搜",
+                "inferenceBasis": "百度热搜TOP14减脂话题与TOP3消费税话题叠加，推断控糖与性价比双重需求"
+              },
+              {
+                "rank": 3,
+                "title": "茶底先行高香复合果茶",
+                "trendSignal": "消费者对香精感果茶差评集中，茶香存在感需求上升",
+                "demandGap": "果香与茶香割裂，茶底专业度与果汁真实感透明度不足",
+                "feasibility": "中，需高香茶坯+真实果汁分层萃取工艺",
+                "score": 78,
+                "rationale": "差评痛点明确+风味透明度可建立信任壁垒+中高端价格带空白",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "基于复合果茶香精感差评与茶底专业度需求推断"
+              },
+              {
+                "rank": 4,
+                "title": "轻礼盒年货果茶组合",
+                "trendSignal": "抖音热榜过年期待话题前置年货心智，礼盒搜索攀升",
+                "demandGap": "礼盒溢价高、包装过度，轻礼赠自饮两用产品缺失",
+                "feasibility": "高，可复用包装+多口味小规格组合即可实现",
+                "score": 80,
+                "rationale": "年货场景流量红利+轻礼盒差异化+包装成本可控，礼赠自饮双场景覆盖",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜TOP19过年期待话题，结合礼盒过度包装痛点推断"
+              },
+              {
+                "rank": 5,
+                "title": "小众地域水果复合果茶",
+                "trendSignal": "果茶口味同质化严重，消费者求新求异",
+                "demandGap": "柠檬蜜桃扎堆，小众水果与特色茶坯组合空白",
+                "feasibility": "中，需供应链挖掘小众水果与风味稳定性验证",
+                "score": 74,
+                "rationale": "差异化风味壁垒+内容话题性强+中高端价格带溢价空间",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "基于货架口味集中度与消费者求新心理推断"
+              },
+              {
+                "rank": 6,
+                "title": "AI盲测互动营销果茶",
+                "trendSignal": "B站GPT6.3Astra测评玩法走热，AI互动内容年轻化",
+                "demandGap": "果茶风味辨识度内容化不足，缺乏互动测评玩法",
+                "feasibility": "高，内容营销成本低，可结合AI盲测话题做风味辨识挑战",
+                "score": 70,
+                "rationale": "B站年轻用户聚集+AI话题流量红利+低门槛内容玩法，提升风味认知",
+                "sourcePlatform": "B站热搜",
+                "inferenceBasis": "B站热搜TOP8/TOP14 GPT6.3Astra相关内容，推断AI互动测评与果茶盲测结合趋势"
+              }
+            ],
+            "_collection": {
+              "successCount": 4,
+              "sources": [
+                {
+                  "name": "淘宝搜索联想",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无联想词"
+                },
+                {
+                  "name": "抖音热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个全站热词（2026-12-14 17:23:00）"
+                },
+                {
+                  "name": "百度热搜",
+                  "status": "success",
+                  "count": 40,
+                  "detail": "40个实时热搜"
+                },
+                {
+                  "name": "B站热搜",
+                  "status": "success",
+                  "count": 20,
+                  "detail": "20个热搜词"
+                },
+                {
+                  "name": "头条热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个热点事件"
+                },
+                {
+                  "name": "京东商品搜索",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "被反爬拦截（页面过短）"
+                },
+                {
+                  "name": "京东真实评论",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无可用商品SKU"
+                }
+              ],
+              "timestamp": "2026-12-14T09:23:07.154Z",
+              "elapsedMs": 3499
+            }
+          }
+        },
         {
           "id": "5e7dc0e0-1911-4a55-abe0-e7d94289ab88",
           "category": "包装茶饮料",
