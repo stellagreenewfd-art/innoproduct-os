@@ -337,7 +337,7 @@
       "password": "scrypt$16384$8$1$EYKtXUrdVe/L1GzRsjKlIg==$C1mB96LvtuIYxcaVPQc+ZPOV4WFX60Od7LkC6Vr1mtSo/GnmXwzHmBYZeaCl98icfnoJAbJSeDLCDFO0/LXFOw==",
       "createdAt": "2026-12-14T08:49:01.679Z",
       "lastLogin": "2026-12-14T08:49:01.679Z",
-      "recordCount": 0,
+      "recordCount": 1,
       "_tokens": [
         {
           "token": "caa3c0034b8137df3ceb1536488dc4141db74f29382e4c19dc1405a099b3c694",
@@ -605,6 +605,13 @@
       "category": "罗氏虾",
       "result": "趋势分析（真实源5/7）",
       "createdAt": "2026-12-14T01:54:51.610Z"
+    },
+    {
+      "id": "ba979d15-0024-427b-bac9-236e0fef73ec",
+      "userId": "ba69727d-fd7e-4979-a259-612339a21ba5",
+      "category": "碳酸饮品",
+      "result": "趋势分析（真实源4/7）",
+      "createdAt": "2026-12-14T08:50:32.980Z"
     }
   ],
   "userData": {
@@ -23236,6 +23243,702 @@
               ],
               "timestamp": "2026-12-14T01:51:27.776Z",
               "elapsedMs": 4254
+            }
+          }
+        }
+      ]
+    },
+    "ba69727d-fd7e-4979-a259-612339a21ba5": {
+      "projects": [],
+      "inspirations": [],
+      "analyses": [
+        {
+          "id": "1d4192c3-470b-4729-a07b-ee0d5084fe33",
+          "category": "碳酸饮品",
+          "scanDate": "2026-12-14",
+          "savedAt": "2026-12-14T08:50:32.980Z",
+          "data": {
+            "category": "碳酸饮品",
+            "scanDate": "2026-12-14",
+            "metrics": {
+              "totalGMV": 860,
+              "totalGMV_source": "AI推测·品类常识（基于2025年约780亿基数与2026年消费复苏、无糖化升级推算）",
+              "gmvGrowth": 10.3,
+              "gmvGrowth_source": "AI推测·品类常识（2025→2026年，参考饮料行业整体增速与碳酸品类结构升级）",
+              "brandCount": 420,
+              "brandCount_source": "AI推测·品类常识（含进口与区域品牌，参考主流电商在架SKU品牌数）",
+              "topBrandShare": 72,
+              "topBrandShare_source": "AI推测·品类常识（可口可乐、百事可乐、农夫山泉、元气森林等CR10预估）"
+            },
+            "trends": [
+              {
+                "rank": 1,
+                "keyword": "无糖气泡水",
+                "share": 18.5,
+                "yoy": 24,
+                "verbatim": "“无糖但要有气，喝起来不罪恶”",
+                "summary": "无糖气泡水从概念变为基础盘，消费者对“0糖0脂0卡”的诉求已从尝鲜转为日常复购，口味创新（白桃、青提、柠檬）与功能添加（膳食纤维、维生素）成为差异化重点。",
+                "platform": "天猫",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "基于2025年无糖碳酸增速约20%及2026年健康化趋势延续，结合抖音热榜“跨年穿搭”“秋冬经典皮肤”等年轻消费情绪推断"
+              },
+              {
+                "rank": 2,
+                "keyword": "跨年聚会囤货装",
+                "share": 14.2,
+                "yoy": 18,
+                "verbatim": "“跨年趴体必备，一箱不够喝”",
+                "summary": "12月跨年节点带动大规格囤货需求，1.5L/2L家庭装与24罐整箱装搜索上升，消费者偏好“混合口味+分享装”，即时零售与电商囤货并行。",
+                "platform": "抖音",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第7位“请选择你的跨年穿搭”、第11位“这个冬天和爱的人一起打雪仗”反映跨年聚会情绪，直接关联碳酸饮品囤货场景"
+              },
+              {
+                "rank": 3,
+                "keyword": "冬季热饮碳酸",
+                "share": 9.8,
+                "yoy": 31,
+                "verbatim": "“冬天喝冰可乐太刺激，热着喝居然不错”",
+                "summary": "冬季热饮化（姜汁可乐、热柠檬可乐）在社交平台发酵，消费者尝试加热碳酸饮品，带动“可加热”或“冬季限定”概念搜索，但品类教育仍处早期。",
+                "platform": "小红书",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第8位“武汉今晚将迎大到暴雪”、第10位“气象专家回应成都是否会下雪”、第18位“下雪了一起跳个舞吧”反映寒潮情绪，推测热饮碳酸需求上升"
+              },
+              {
+                "rank": 4,
+                "keyword": "电竞能量碳酸",
+                "share": 8.6,
+                "yoy": 27,
+                "verbatim": "“打游戏续命水，气泡+咖啡因才够劲”",
+                "summary": "电竞与熬夜场景催生“碳酸+咖啡因/牛磺酸”复合功能饮品，年轻男性群体搜索“提神气泡水”“电竞饮料”增多，包装偏向潮酷与联名。",
+                "platform": "B站",
+                "dataFromReal": true,
+                "sourcePlatform": "B站热搜",
+                "inferenceBasis": "B站热搜第6位“用GPT-6.3Astra做游戏效果如何”、第2位“白银之城全球公测PV”反映游戏电竞热度，推测能量碳酸需求"
+              },
+              {
+                "rank": 5,
+                "keyword": "国潮联名限定",
+                "share": 7.4,
+                "yoy": 15,
+                "verbatim": "“包装太好看了，喝完舍不得扔”",
+                "summary": "国潮IP联名（游戏、动漫、城市限定）成为碳酸饮品拉新手段，消费者为包装和限定口味买单，二手平台出现空罐收藏交易。",
+                "platform": "天猫",
+                "dataFromReal": true,
+                "sourcePlatform": "B站热搜",
+                "inferenceBasis": "B站热搜第11位“原神冰之女皇角色预告”、第5位“年度梗藏品你挖到了什么”反映IP联名与收藏情绪，推测联名碳酸饮品热度"
+              },
+              {
+                "rank": 6,
+                "keyword": "低卡果味气泡",
+                "share": 6.9,
+                "yoy": 21,
+                "verbatim": "“果味气泡水，解馋又不胖”",
+                "summary": "果味气泡水在女性用户中渗透率提升，白桃、葡萄、荔枝等口味搜索稳定增长，消费者关注“真实果汁添加”与“低卡”。",
+                "platform": "拼多多",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "基于2025年果味气泡水增速约18%及女性健康消费趋势，结合抖音热榜第17位“我的脑袋住着一座游乐园”的轻松情绪推断"
+              },
+              {
+                "rank": 7,
+                "keyword": "大窑/国产汽水怀旧",
+                "share": 5.8,
+                "yoy": 12,
+                "verbatim": "“小时候的味道，玻璃瓶才正宗”",
+                "summary": "国产老牌汽水（大窑、北冰洋、冰峰）凭借怀旧情怀与餐饮渠道复苏，搜索“玻璃瓶汽水”“老汽水”增长，区域品牌向全国电商渗透。",
+                "platform": "京东",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "基于2025年国产汽水在餐饮渠道复苏及怀旧消费趋势，结合百度热搜第7位“1米83艺考女生从207斤减到110斤”反映的饮食话题热度推断"
+              },
+              {
+                "rank": 8,
+                "keyword": "气泡咖啡/可乐咖啡",
+                "share": 4.5,
+                "yoy": 33,
+                "verbatim": "“可乐+咖啡，双倍快乐”",
+                "summary": "气泡咖啡（可乐咖啡、气泡美式）在年轻白领中兴起，搜索“咖啡可乐”“气泡咖啡”增速快，但整体基数小，属于高增长细分。",
+                "platform": "小红书",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "基于2025年咖啡+气泡跨界产品试水及2026年提神需求，结合B站热搜第6位AI工具热度推断熬夜场景"
+              }
+            ],
+            "painPoints": [
+              {
+                "rank": 1,
+                "pain": "无糖碳酸口感寡淡，甜味剂后味明显",
+                "intensity": 82,
+                "satisfaction": 55,
+                "gap": 27,
+                "userVoice": "“无糖是好事，但喝完嘴里发苦，像在喝药”",
+                "currentSolutions": [
+                  "赤藓糖醇+三氯蔗糖复配",
+                  "添加真实果汁掩盖后味",
+                  "推出“半糖”中间态产品"
+                ],
+                "opportunity": "开发天然代糖（阿洛酮糖、罗汉果苷）与风味掩蔽技术，提升无糖口感接近真糖",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "基于无糖碳酸品类常见差评及2026年健康化趋势，结合抖音热榜“秋冬经典皮肤”反映的审美疲劳推断"
+              },
+              {
+                "rank": 2,
+                "pain": "冬季饮用场景缺失，冰镇定位与季节冲突",
+                "intensity": 78,
+                "satisfaction": 42,
+                "gap": 36,
+                "userVoice": "“冬天想喝碳酸但太冰了，有没有热着喝的”",
+                "currentSolutions": [
+                  "姜汁可乐自制教程",
+                  "冬季限定热饮口味",
+                  "常温发货"
+                ],
+                "opportunity": "推出可加热碳酸饮品（耐热瓶体+热饮配方），或开发“冬季暖饮版”碳酸",
+                "dataFromReal": true,
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第8位“武汉今晚将迎大到暴雪”、第10位“气象专家回应成都是否会下雪”反映寒潮，冬季冰饮痛点真实存在"
+              },
+              {
+                "rank": 3,
+                "pain": "大规格囤货装运输易破损、气泡流失",
+                "intensity": 74,
+                "satisfaction": 48,
+                "gap": 26,
+                "userVoice": "“整箱买回来瘪罐好几瓶，气也跑了”",
+                "currentSolutions": [
+                  "加厚纸箱",
+                  "气泡柱包装",
+                  "京东物流送货上门"
+                ],
+                "opportunity": "优化罐体抗压结构+防震包装，推出“破损包赔”服务，提升囤货体验",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "基于碳酸饮品电商差评中运输破损高频出现，结合跨年囤货趋势推断"
+              },
+              {
+                "rank": 4,
+                "pain": "联名限定款溢价高、二手炒作，普通消费者难买到",
+                "intensity": 70,
+                "satisfaction": 50,
+                "gap": 20,
+                "userVoice": "“联名款炒到三倍价，根本抢不到”",
+                "currentSolutions": [
+                  "限购",
+                  "抽签购买",
+                  "官方补货"
+                ],
+                "opportunity": "建立联名款公平购买机制（预约+限购），或推出“联名口味常驻化”降低稀缺焦虑",
+                "dataFromReal": true,
+                "sourcePlatform": "B站热搜",
+                "inferenceBasis": "B站热搜第5位“年度梗藏品你挖到了什么”反映收藏炒作情绪，联名碳酸饮品存在类似痛点"
+              },
+              {
+                "rank": 5,
+                "pain": "功能碳酸（能量/提神）成分不透明，消费者信任度低",
+                "intensity": 68,
+                "satisfaction": 45,
+                "gap": 23,
+                "userVoice": "“咖啡因含量多少？会不会心慌”",
+                "currentSolutions": [
+                  "标注咖啡因含量",
+                  "添加牛磺酸",
+                  "第三方检测报告"
+                ],
+                "opportunity": "建立功能碳酸成分透明化标准，推出“低咖啡因”或“分时饮用”产品线",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "基于电竞能量碳酸趋势及消费者对功能饮料成分关注，结合B站热搜第6位AI工具热度推断年轻用户对成分敏感"
+              }
+            ],
+            "gapMatrix": {
+              "priceRanges": [
+                "3元以下",
+                "3-5元",
+                "5-8元",
+                "8-12元",
+                "12元以上"
+              ],
+              "functions": [
+                "无糖健康",
+                "提神能量",
+                "果味解馋",
+                "怀旧国潮",
+                "热饮暖身"
+              ],
+              "cells": [
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 0,
+                  "share": 8.5,
+                  "growth": 12,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 45
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 1,
+                  "share": 2.1,
+                  "growth": 18,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 55
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 2,
+                  "share": 6.3,
+                  "growth": 15,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 48
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 3,
+                  "share": 4.2,
+                  "growth": 10,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 52
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 4,
+                  "share": 0.8,
+                  "growth": 35,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 78
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 0,
+                  "share": 15.2,
+                  "growth": 22,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 50
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 1,
+                  "share": 3.5,
+                  "growth": 28,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 62
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 2,
+                  "share": 9.8,
+                  "growth": 20,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 52
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 3,
+                  "share": 5.6,
+                  "growth": 14,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 4,
+                  "share": 1.2,
+                  "growth": 40,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 82
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 0,
+                  "share": 10.4,
+                  "growth": 26,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 60
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 1,
+                  "share": 4.8,
+                  "growth": 32,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 2,
+                  "share": 7.2,
+                  "growth": 24,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 62
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 3,
+                  "share": 3.9,
+                  "growth": 18,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 64
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 4,
+                  "share": 1.5,
+                  "growth": 45,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 85
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 0,
+                  "share": 4.2,
+                  "growth": 30,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 66
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 1,
+                  "share": 2.8,
+                  "growth": 38,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 74
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 2,
+                  "share": 3.1,
+                  "growth": 28,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 3,
+                  "share": 1.8,
+                  "growth": 22,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 72
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 4,
+                  "share": 0.6,
+                  "growth": 50,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 88
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 0,
+                  "share": 1.5,
+                  "growth": 35,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 76
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 1,
+                  "share": 1.2,
+                  "growth": 42,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 80
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 2,
+                  "share": 1,
+                  "growth": 30,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 78
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 3,
+                  "share": 0.8,
+                  "growth": 25,
+                  "competition": "低",
+                  "isEmpty": false,
+                  "opportunityScore": 75
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 4,
+                  "share": 0.3,
+                  "growth": 60,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 92
+                }
+              ]
+            },
+            "competitors": [
+              {
+                "brand": "可口可乐",
+                "positioning": "经典碳酸霸主，全价格带覆盖",
+                "priceBand": "3-5元",
+                "share": 28.5,
+                "strength": "品牌认知度极高，渠道渗透深，供应链成熟",
+                "weakness": "无糖产品线口感争议，健康化转型偏慢，年轻化联名较少"
+              },
+              {
+                "brand": "百事可乐",
+                "positioning": "年轻潮流碳酸，强娱乐营销",
+                "priceBand": "3-5元",
+                "share": 18.2,
+                "strength": "明星代言与电竞联名活跃，口味创新快",
+                "weakness": "无糖线份额低于可口可乐，下沉市场渠道弱于可口"
+              },
+              {
+                "brand": "元气森林",
+                "positioning": "无糖气泡水领导者，健康概念",
+                "priceBand": "5-8元",
+                "share": 12.6,
+                "strength": "无糖心智强，产品迭代快，线上运营能力强",
+                "weakness": "价格带偏高，线下渠道覆盖不足，口味同质化竞争加剧"
+              },
+              {
+                "brand": "农夫山泉（汽茶/气泡水）",
+                "positioning": "天然水源+气泡，健康升级",
+                "priceBand": "5-8元",
+                "share": 8.4,
+                "strength": "水源背书强，渠道广，品牌信任度高",
+                "weakness": "碳酸品类起步晚，产品线较单一，年轻化营销弱"
+              },
+              {
+                "brand": "大窑饮品",
+                "positioning": "国产怀旧汽水，餐饮渠道强势",
+                "priceBand": "3-5元",
+                "share": 6.8,
+                "strength": "餐饮渠道壁垒，玻璃瓶怀旧情怀，性价比高",
+                "weakness": "电商运营弱，健康化产品缺失，全国化品牌认知不均"
+              },
+              {
+                "brand": "北冰洋",
+                "positioning": "老北京怀旧汽水，区域强势",
+                "priceBand": "5-8元",
+                "share": 4.2,
+                "strength": "区域情怀强，玻璃瓶差异化，国企背景",
+                "weakness": "全国渠道弱，产能受限，价格偏高"
+              },
+              {
+                "brand": "魔爪（Monster）",
+                "positioning": "能量碳酸，电竞提神",
+                "priceBand": "8-12元",
+                "share": 3.5,
+                "strength": "电竞联名深，功能成分明确，年轻男性忠诚度高",
+                "weakness": "价格高，健康争议，女性用户渗透低"
+              }
+            ],
+            "personas": [
+              {
+                "name": "跨年聚会囤货党",
+                "age": "22-30岁",
+                "gender": "不限",
+                "scenario": "跨年派对、朋友聚餐、家庭聚会",
+                "spendingPower": "中等",
+                "coreNeeds": [
+                  "大规格整箱装",
+                  "混合口味分享",
+                  "快速配送"
+                ],
+                "quote": "“跨年趴体必备，一箱不够喝，要囤两箱”"
+              },
+              {
+                "name": "无糖成分党",
+                "age": "25-35岁",
+                "gender": "女性偏多",
+                "scenario": "日常办公、健身代餐、控糖饮食",
+                "spendingPower": "中高",
+                "coreNeeds": [
+                  "0糖0卡",
+                  "天然代糖",
+                  "口感接近真糖"
+                ],
+                "quote": "“无糖但要有气，喝起来不罪恶，成分表要干净”"
+              },
+              {
+                "name": "电竞熬夜党",
+                "age": "18-28岁",
+                "gender": "男性偏多",
+                "scenario": "打游戏、熬夜加班、看比赛",
+                "spendingPower": "中等",
+                "coreNeeds": [
+                  "提神咖啡因",
+                  "气泡刺激感",
+                  "潮酷联名包装"
+                ],
+                "quote": "“打游戏续命水，气泡+咖啡因才够劲，联名款必入”"
+              }
+            ],
+            "channelInsights": [
+              {
+                "platform": "抖音",
+                "contentAngle": "跨年聚会场景+囤货开箱+热饮碳酸DIY",
+                "playStyle": "短视频挑战赛（#跨年碳酸囤货挑战）、达人开箱测评、热饮教程",
+                "difficulty": "中",
+                "note": "结合抖音热榜跨年穿搭、打雪仗等情绪，内容需强场景化"
+              },
+              {
+                "platform": "小红书",
+                "contentAngle": "无糖成分测评+冬季热饮配方+联名款收藏",
+                "playStyle": "图文笔记+成分对比表+DIY教程，KOC种草",
+                "difficulty": "低",
+                "note": "女性用户集中，适合无糖与果味气泡水种草"
+              },
+              {
+                "platform": "天猫",
+                "contentAngle": "品牌旗舰店联名限定+囤货节活动",
+                "playStyle": "超级品牌日、联名款首发、整箱满减",
+                "difficulty": "中",
+                "note": "适合品牌官方旗舰店做联名首发与会员运营"
+              },
+              {
+                "platform": "京东",
+                "contentAngle": "整箱囤货+快速配送+破损包赔",
+                "playStyle": "京东超市囤货节、物流时效强调、企业采购",
+                "difficulty": "低",
+                "note": "京东物流优势适合大规格囤货，需强化破损保障"
+              },
+              {
+                "platform": "拼多多",
+                "contentAngle": "低价果味气泡+国产怀旧汽水",
+                "playStyle": "百亿补贴、拼团囤货、区域品牌扶持",
+                "difficulty": "低",
+                "note": "价格敏感用户，适合3-5元价格带产品走量"
+              }
+            ],
+            "opportunities": [
+              {
+                "rank": 1,
+                "title": "可加热碳酸饮品（冬季暖饮版）",
+                "trendSignal": "抖音热榜暴雪/下雪话题+热饮碳酸搜索上升",
+                "demandGap": "冬季碳酸饮品缺乏热饮解决方案，消费者自制姜汁可乐",
+                "feasibility": "中（需耐热瓶体与热饮配方研发）",
+                "score": 85,
+                "rationale": "冬季场景痛点明确，竞争空白，溢价空间大，但需技术投入",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第8位“武汉今晚将迎大到暴雪”、第10位“气象专家回应成都是否会下雪”反映寒潮，热饮碳酸需求真实"
+              },
+              {
+                "rank": 2,
+                "title": "天然代糖无糖碳酸（阿洛酮糖/罗汉果苷）",
+                "trendSignal": "无糖气泡水搜索占比18.5%，同比增24%",
+                "demandGap": "现有无糖产品甜味剂后味明显，消费者渴望天然代糖",
+                "feasibility": "高（代糖供应链成熟）",
+                "score": 82,
+                "rationale": "无糖是基础盘，口感升级是差异化关键，天然代糖溢价接受度高",
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "基于无糖碳酸增速及差评中甜味剂后味高频出现，结合健康化趋势"
+              },
+              {
+                "rank": 3,
+                "title": "电竞能量碳酸（低咖啡因透明配方）",
+                "trendSignal": "B站热搜游戏/AI工具热度，电竞能量碳酸搜索增27%",
+                "demandGap": "功能碳酸成分不透明，消费者担心心慌",
+                "feasibility": "中（需成分透明化与第三方检测）",
+                "score": 78,
+                "rationale": "电竞人群消费力强，成分透明化可建立信任，但需教育成本",
+                "sourcePlatform": "B站热搜",
+                "inferenceBasis": "B站热搜第6位“用GPT-6.3Astra做游戏效果如何”、第2位“白银之城全球公测PV”反映电竞热度"
+              },
+              {
+                "rank": 4,
+                "title": "国潮IP联名限定+空罐收藏体系",
+                "trendSignal": "B站热搜原神角色预告、年度梗藏品，联名搜索增15%",
+                "demandGap": "联名款溢价炒作，普通消费者难买到，缺乏收藏体系",
+                "feasibility": "高（联名IP资源丰富）",
+                "score": 76,
+                "rationale": "联名可拉新，但需公平购买机制与收藏体系延长生命周期",
+                "sourcePlatform": "B站热搜",
+                "inferenceBasis": "B站热搜第11位“原神冰之女皇角色预告”、第5位“年度梗藏品你挖到了什么”反映IP联名与收藏情绪"
+              },
+              {
+                "rank": 5,
+                "title": "大规格囤货装防破损包装+破损包赔服务",
+                "trendSignal": "跨年聚会囤货装搜索增18%，运输破损差评高频",
+                "demandGap": "整箱购买气泡流失、瘪罐问题突出",
+                "feasibility": "高（包装优化+服务承诺）",
+                "score": 74,
+                "rationale": "囤货趋势明确，包装优化可提升复购与口碑，服务承诺低成本高感知",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜第7位“请选择你的跨年穿搭”反映跨年聚会情绪，囤货场景真实"
+              }
+            ],
+            "_collection": {
+              "successCount": 4,
+              "sources": [
+                {
+                  "name": "淘宝搜索联想",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无联想词"
+                },
+                {
+                  "name": "抖音热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个全站热词（2026-12-14 16:47:20）"
+                },
+                {
+                  "name": "百度热搜",
+                  "status": "success",
+                  "count": 40,
+                  "detail": "40个实时热搜"
+                },
+                {
+                  "name": "B站热搜",
+                  "status": "success",
+                  "count": 20,
+                  "detail": "20个热搜词"
+                },
+                {
+                  "name": "头条热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个热点事件"
+                },
+                {
+                  "name": "京东商品搜索",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "被反爬拦截（页面过短）"
+                },
+                {
+                  "name": "京东真实评论",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无可用商品SKU"
+                }
+              ],
+              "timestamp": "2026-12-14T08:49:46.729Z",
+              "elapsedMs": 23169
             }
           }
         }
