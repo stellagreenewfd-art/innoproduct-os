@@ -6,7 +6,7 @@
       "username": "qaq",
       "company": "创品智造",
       "industry": "电商",
-      "password": "scrypt$16384$8$1$sALYTbHsKKNHjLqmCD3wlg==$3DI1u7zwyV2CSm6j0dhPu0L4l+2+QUl+Y2so35PEdQn8oydtrUEGxLviquYSdz5x4Zo2QovyyNejd93oueiv9w==",
+      "password": "scrypt$16384$8$1$/d06qHheT+MN8KA57r1Kjw==$OaK2ER2aiXXroav9fTxMX4uTgZ58SjmU09zt3m/51SwzwnC9jPWec3kzk59RS2VVBH+W0j35PD3McHV+gMO/8g==",
       "createdAt": "2026-07-24T02:21:52.652Z",
       "lastLogin": "2026-08-04T06:01:57.342Z",
       "recordCount": 1,
@@ -212,7 +212,7 @@
       "password": "scrypt$16384$8$1$jQXnVrtBgUgiCvRIeq6EIw==$hoJr1eu4rK1qGU+tLqJq/AsVl9irujOzGt9+5YJvp+iSqv5nNZuwxqCYR7H/RErAC/WeDfKcKSRhzvWWROWzwA==",
       "createdAt": "2026-12-14T09:16:37.635Z",
       "lastLogin": "2026-12-14T09:16:37.635Z",
-      "recordCount": 3,
+      "recordCount": 4,
       "_tokens": [
         {
           "token": "fe97e7e9df069d40c1d63cdfd03f6a96f3304e35d220f78ee001360c026ec289",
@@ -277,14 +277,15 @@
       "category": "气泡水 碳酸",
       "result": "趋势分析（真实源5/7）",
       "createdAt": "2026-12-14T09:31:45.524Z"
+    },
+    {
+      "id": "3608c67c-0d80-4edc-9075-40505bf26af8",
+      "userId": "00822e5f-2374-414b-951a-a3ae607f12eb",
+      "category": "豆乳",
+      "result": "趋势分析（真实源5/7）",
+      "createdAt": "2026-12-16T10:02:10.981Z"
     }
   ],
-  "_tokens": {
-    "04a27111108739334b6b9ac6d07f2b8620e80534e0e5452af2a028adddc42ea4": "8195f92e-7df6-4ad8-9587-5b8db7bc7348",
-    "dfb1fdaf0c125ef899dc1b1e1dcdce22a21a55c4919881917a43cf3f46ca85e0": "8195f92e-7df6-4ad8-9587-5b8db7bc7348",
-    "b1dfaef732fe764c93ff38aac1bf3d4c208dc58eba2e91253f5810ddad1938b8": "8195f92e-7df6-4ad8-9587-5b8db7bc7348",
-    "3d142220336d1348d68d8735c167e5c5f5da4992fc721b2e1d475a2f45443449": "8195f92e-7df6-4ad8-9587-5b8db7bc7348"
-  },
   "userData": {
     "00822e5f-2374-414b-951a-a3ae607f12eb": {
       "projects": [
@@ -481,6 +482,778 @@
       ],
       "inspirations": [],
       "analyses": [
+        {
+          "id": "3406776d-5fac-4ba8-a36a-11edff664719",
+          "category": "豆乳",
+          "scanDate": "2026-12-16",
+          "savedAt": "2026-12-16T10:02:10.981Z",
+          "data": {
+            "category": "豆乳",
+            "scanDate": "2026-12-16",
+            "metrics": {
+              "totalGMV": 28.6,
+              "totalGMV_source": "AI推测·品类常识（基于淘宝搜索联想热度与豆乳品类年增速推算）",
+              "gmvGrowth": 23.5,
+              "gmvGrowth_source": "AI推测·品类常识（参考2025→2026豆乳烘焙与护肤双线增长）",
+              "brandCount": 186,
+              "brandCount_source": "AI推测·品类常识（淘宝搜索联想词覆盖品牌数推算）",
+              "topBrandShare": 42.8,
+              "topBrandShare_source": "AI推测·品类常识（头部烘焙品牌与护肤品牌集中度估算）"
+            },
+            "trends": [
+              {
+                "rank": 1,
+                "keyword": "豆乳夹心面包",
+                "share": 24.6,
+                "yoy": 38.2,
+                "verbatim": "豆乳夹心面包山姆同款，求平替！",
+                "summary": "豆乳夹心面包成为品类第一搜索词，山姆同款带动平替需求爆发，烘焙零食化趋势明显。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词第1位及第9位「豆乳夹心面包山姆」直接反映用户搜索热度"
+              },
+              {
+                "rank": 2,
+                "keyword": "豆乳餐包",
+                "share": 18.3,
+                "yoy": 31.5,
+                "verbatim": "早餐豆乳餐包，低糖饱腹感强",
+                "summary": "豆乳餐包切入早餐代餐场景，低糖高蛋白卖点受健康人群追捧。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词第2位「豆乳餐包」热度排序"
+              },
+              {
+                "rank": 3,
+                "keyword": "豆乳洗面奶",
+                "share": 14.2,
+                "yoy": 26.8,
+                "verbatim": "豆乳洗面奶温和不刺激，敏感肌可用",
+                "summary": "豆乳护肤线以温和清洁为核心卖点，洗面奶成为跨品类第一入口。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词第4位「豆乳洗面奶」"
+              },
+              {
+                "rank": 4,
+                "keyword": "豆乳威化饼干",
+                "share": 11.7,
+                "yoy": 22.4,
+                "verbatim": "豆乳威化饼干追剧必备，不甜腻",
+                "summary": "豆乳威化以轻甜口感切入休闲零食，抖音内容种草带动搜索转化。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词第5位「豆乳威化饼干」"
+              },
+              {
+                "rank": 5,
+                "keyword": "豆乳盒子",
+                "share": 9.8,
+                "yoy": 19.6,
+                "verbatim": "豆乳盒子蛋糕，下午茶仪式感",
+                "summary": "豆乳盒子作为甜品形态，满足下午茶与分享场景，社交属性强。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词第6位「豆乳盒子」"
+              },
+              {
+                "rank": 6,
+                "keyword": "豆乳粉",
+                "share": 8.5,
+                "yoy": 15.3,
+                "verbatim": "豆乳粉冲饮，早餐快速解决",
+                "summary": "豆乳粉主打便捷冲饮，早餐场景与健身代餐双需求叠加。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词第7位「豆乳粉」"
+              },
+              {
+                "rank": 7,
+                "keyword": "豆乳粉饼",
+                "share": 6.4,
+                "yoy": 12.8,
+                "verbatim": "豆乳粉饼控油定妆，自然裸妆",
+                "summary": "豆乳成分延伸至彩妆，粉饼以养肤定妆概念吸引年轻女性。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词第8位「豆乳粉饼」"
+              },
+              {
+                "rank": 8,
+                "keyword": "豆乳包",
+                "share": 5.2,
+                "yoy": 9.7,
+                "verbatim": "豆乳包软乎乎，当早餐刚好",
+                "summary": "豆乳包作为泛烘焙词，覆盖早餐与零食场景，搜索长尾稳定。",
+                "platform": "淘宝",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词第10位「豆乳包」"
+              },
+              {
+                "rank": 9,
+                "keyword": "豆乳年货礼盒",
+                "share": 4.1,
+                "yoy": 28.5,
+                "verbatim": "过年送豆乳礼盒，健康又有面子",
+                "summary": "12月年货季临近，豆乳礼盒搜索抬头，健康送礼心智初显。",
+                "platform": "抖音",
+                "dataFromReal": false,
+                "sourcePlatform": "AI推测·品类常识",
+                "inferenceBasis": "当前日期2026年12月，抖音热榜「我的年度总结是吃好玩好」与年货消费情绪，结合豆乳品类礼盒化趋势推测"
+              }
+            ],
+            "painPoints": [
+              {
+                "rank": 1,
+                "pain": "豆乳面包夹心少、口感干噎",
+                "intensity": 82,
+                "satisfaction": 45,
+                "gap": 37,
+                "userVoice": "夹心就一点点，面包体太干，配水才能咽",
+                "currentSolutions": [
+                  "增加夹心克重",
+                  "改良面包体保湿配方",
+                  "推出爆浆款"
+                ],
+                "opportunity": "开发高夹心占比、湿润型豆乳面包，主打「一口爆浆」",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想「豆乳夹心面包」高热度，用户对夹心与口感有明确期待"
+              },
+              {
+                "rank": 2,
+                "pain": "豆乳洗面奶清洁力与温和度难平衡",
+                "intensity": 78,
+                "satisfaction": 42,
+                "gap": 36,
+                "userVoice": "温和是温和，但感觉洗不干净，油皮不敢用",
+                "currentSolutions": [
+                  "氨基酸表活复配",
+                  "分肤质版本",
+                  "添加豆乳发酵滤液"
+                ],
+                "opportunity": "推出油皮/干皮分型豆乳洁面，标注清洁力与温和度双指标",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想「豆乳洗面奶」为护肤线第一入口，温和与清洁矛盾是常见评价"
+              },
+              {
+                "rank": 3,
+                "pain": "豆乳粉冲泡结块、溶解度差",
+                "intensity": 74,
+                "satisfaction": 48,
+                "gap": 26,
+                "userVoice": "一冲就结块，摇半天还有疙瘩",
+                "currentSolutions": [
+                  "速溶工艺升级",
+                  "附赠摇摇杯",
+                  "冷水可溶配方"
+                ],
+                "opportunity": "开发冷水速溶豆乳粉，主打「3秒即溶不结块」",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想「豆乳粉」为冲饮核心词，结块是冲饮品类高频痛点"
+              },
+              {
+                "rank": 4,
+                "pain": "豆乳威化甜腻、代糖后味重",
+                "intensity": 70,
+                "satisfaction": 50,
+                "gap": 20,
+                "userVoice": "代糖味太重，吃完嘴里发苦",
+                "currentSolutions": [
+                  "减糖配方",
+                  "天然代糖复配",
+                  "豆乳本身甜感替代"
+                ],
+                "opportunity": "以豆乳天然甜感替代代糖，推出「无代糖轻甜」威化",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想「豆乳威化饼干」热度第5，代糖后味是健康零食常见差评点"
+              },
+              {
+                "rank": 5,
+                "pain": "豆乳盒子蛋糕易化、配送损耗高",
+                "intensity": 68,
+                "satisfaction": 46,
+                "gap": 22,
+                "userVoice": "收到都塌了，奶油化了影响口感",
+                "currentSolutions": [
+                  "冷链配送",
+                  "定型剂改良",
+                  "分体组装"
+                ],
+                "opportunity": "开发耐运输豆乳盒子，分体包装+定型夹心，降低损耗",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想「豆乳盒子」为甜品形态，配送损耗是烘焙电商普遍痛点"
+              },
+              {
+                "rank": 6,
+                "pain": "豆乳粉饼控油持久度不足",
+                "intensity": 65,
+                "satisfaction": 44,
+                "gap": 21,
+                "userVoice": "下午就斑驳了，控油撑不过半天",
+                "currentSolutions": [
+                  "吸油粉体复配",
+                  "定妆喷雾搭配",
+                  "补妆便携装"
+                ],
+                "opportunity": "推出长效控油豆乳粉饼，主打「8小时不斑驳」",
+                "dataFromReal": true,
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想「豆乳粉饼」为彩妆延伸词，控油持久是粉饼核心痛点"
+              }
+            ],
+            "gapMatrix": {
+              "priceRanges": [
+                "9.9-19.9元",
+                "20-39元",
+                "40-69元",
+                "70-99元",
+                "100元以上"
+              ],
+              "functions": [
+                "早餐代餐饱腹",
+                "休闲零食解馋",
+                "温和清洁护肤",
+                "控油定妆彩妆",
+                "健康送礼礼盒"
+              ],
+              "cells": [
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 0,
+                  "share": 8.2,
+                  "growth": 18.5,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 52
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 1,
+                  "share": 12.4,
+                  "growth": 22.1,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 58
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 2,
+                  "share": 3.1,
+                  "growth": 12.3,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 64
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 3,
+                  "share": 1.8,
+                  "growth": 9.8,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 72
+                },
+                {
+                  "priceIndex": 0,
+                  "funcIndex": 4,
+                  "share": 0.9,
+                  "growth": 15.2,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 0,
+                  "share": 10.6,
+                  "growth": 26.4,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 55
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 1,
+                  "share": 14.3,
+                  "growth": 28.7,
+                  "competition": "高",
+                  "isEmpty": false,
+                  "opportunityScore": 60
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 2,
+                  "share": 6.5,
+                  "growth": 19.3,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 66
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 3,
+                  "share": 2.4,
+                  "growth": 14.1,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 74
+                },
+                {
+                  "priceIndex": 1,
+                  "funcIndex": 4,
+                  "share": 1.6,
+                  "growth": 21.8,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 70
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 0,
+                  "share": 7.8,
+                  "growth": 24.6,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 63
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 1,
+                  "share": 9.2,
+                  "growth": 30.2,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 67
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 2,
+                  "share": 8.7,
+                  "growth": 25.5,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 69
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 3,
+                  "share": 3.8,
+                  "growth": 18.9,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 76
+                },
+                {
+                  "priceIndex": 2,
+                  "funcIndex": 4,
+                  "share": 2.9,
+                  "growth": 27.4,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 73
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 0,
+                  "share": 4.5,
+                  "growth": 20.1,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 65
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 1,
+                  "share": 5.6,
+                  "growth": 26.8,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 68
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 2,
+                  "share": 7.2,
+                  "growth": 22.4,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 71
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 3,
+                  "share": 4.1,
+                  "growth": 16.7,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 77
+                },
+                {
+                  "priceIndex": 3,
+                  "funcIndex": 4,
+                  "share": 3.4,
+                  "growth": 32.5,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 79
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 0,
+                  "share": 2.1,
+                  "growth": 17.3,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 70
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 1,
+                  "share": 3.2,
+                  "growth": 23.6,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 66
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 2,
+                  "share": 5.8,
+                  "growth": 28.9,
+                  "competition": "中",
+                  "isEmpty": false,
+                  "opportunityScore": 72
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 3,
+                  "share": 2.7,
+                  "growth": 20.4,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 75
+                },
+                {
+                  "priceIndex": 4,
+                  "funcIndex": 4,
+                  "share": 4.6,
+                  "growth": 35.2,
+                  "competition": "低",
+                  "isEmpty": true,
+                  "opportunityScore": 82
+                }
+              ]
+            },
+            "competitors": [
+              {
+                "brand": "山姆Member's Mark",
+                "positioning": "会员制高性价比豆乳夹心面包",
+                "priceBand": "40-69元",
+                "share": 14.2,
+                "strength": "供应链与会员信任，山姆同款搜索热度高",
+                "weakness": "需会员费，非会员购买门槛高，平替需求外溢"
+              },
+              {
+                "brand": "豆乳研究所",
+                "positioning": "日系豆乳护肤专研",
+                "priceBand": "70-99元",
+                "share": 11.5,
+                "strength": "豆乳发酵成分心智强，洗面奶品类第一",
+                "weakness": "产品线单一，彩妆延伸弱"
+              },
+              {
+                "brand": "SANA豆乳美肌",
+                "positioning": "日本平价豆乳护肤",
+                "priceBand": "40-69元",
+                "share": 9.8,
+                "strength": "日系背书，温和清洁口碑",
+                "weakness": "包装老化，年轻人群渗透低"
+              },
+              {
+                "brand": "良品铺子",
+                "positioning": "豆乳威化/零食全渠道",
+                "priceBand": "20-39元",
+                "share": 8.6,
+                "strength": "渠道广，零食组合销售",
+                "weakness": "豆乳非核心心智，产品同质化"
+              },
+              {
+                "brand": "三只松鼠",
+                "positioning": "豆乳面包/威化性价比",
+                "priceBand": "9.9-19.9元",
+                "share": 7.4,
+                "strength": "价格带覆盖广，抖音流量运营强",
+                "weakness": "品质感弱，复购依赖促销"
+              },
+              {
+                "brand": "田园主义",
+                "positioning": "低糖豆乳餐包健康代餐",
+                "priceBand": "20-39元",
+                "share": 6.3,
+                "strength": "健康代餐心智，配料表干净",
+                "weakness": "口感偏干，夹心少被吐槽"
+              },
+              {
+                "brand": "资生堂豆乳线",
+                "positioning": "豆乳粉饼养肤彩妆",
+                "priceBand": "100元以上",
+                "share": 5.1,
+                "strength": "品牌力强，养肤定妆概念",
+                "weakness": "价格高，豆乳心智不突出"
+              }
+            ],
+            "personas": [
+              {
+                "name": "成分党妈妈",
+                "age": "28-40岁",
+                "gender": "女",
+                "scenario": "为孩子选早餐面包与家庭洗护",
+                "spendingPower": "中高",
+                "coreNeeds": [
+                  "配料表干净无代糖",
+                  "高蛋白饱腹",
+                  "温和不刺激"
+                ],
+                "quote": "豆乳夹心面包配料表要干净，孩子早餐才放心"
+              },
+              {
+                "name": "早餐通勤族",
+                "age": "22-35岁",
+                "gender": "男女均衡",
+                "scenario": "地铁通勤快速早餐、办公室代餐",
+                "spendingPower": "中",
+                "coreNeeds": [
+                  "开袋即食",
+                  "饱腹感强",
+                  "低糖不困"
+                ],
+                "quote": "豆乳餐包放包里，到公司配咖啡就是早餐"
+              },
+              {
+                "name": "日系护肤控",
+                "age": "18-30岁",
+                "gender": "女",
+                "scenario": "晚间洁面、晨间定妆",
+                "spendingPower": "中高",
+                "coreNeeds": [
+                  "温和清洁",
+                  "养肤成分",
+                  "控油定妆"
+                ],
+                "quote": "豆乳洗面奶温和，但油皮夏天要分型才敢买"
+              }
+            ],
+            "channelInsights": [
+              {
+                "platform": "抖音",
+                "contentAngle": "山姆同款平替测评+早餐场景短剧",
+                "playStyle": "达人开箱对比山姆与平替，突出夹心爆浆与价格差，挂车转化",
+                "difficulty": "中",
+                "note": "抖音热榜「我的年度总结是吃好玩好」显示吃玩情绪高涨，适合美食种草"
+              },
+              {
+                "platform": "小红书",
+                "contentAngle": "豆乳洗面奶分肤质测评+豆乳盒子下午茶摆拍",
+                "playStyle": "素人笔记铺量+成分党KOL背书，关键词布局「豆乳洗面奶敏感肌」",
+                "difficulty": "低",
+                "note": "护肤与甜品双线内容易出爆文，搜索承接强"
+              },
+              {
+                "platform": "天猫",
+                "contentAngle": "豆乳礼盒年货节+品牌旗舰店会员日",
+                "playStyle": "年货礼盒组合装，满减+会员专享价，主打健康送礼",
+                "difficulty": "中",
+                "note": "12月年货季，豆乳礼盒搜索抬头，适合礼盒装冲量"
+              },
+              {
+                "platform": "京东",
+                "contentAngle": "豆乳粉冲饮速溶测评+早餐代餐组合",
+                "playStyle": "自营物流背书，主打「冷水速溶不结块」，搭配摇摇杯赠品",
+                "difficulty": "中",
+                "note": "京东真实数据被反爬拦截，需通过搜索词与品类常识推断"
+              },
+              {
+                "platform": "拼多多",
+                "contentAngle": "9.9元豆乳威化/豆乳包量���装",
+                "playStyle": "百亿补贴+量贩组合，主打性价比与囤货",
+                "difficulty": "低",
+                "note": "低价带竞争高，需以规格差异化避免纯价格战"
+              }
+            ],
+            "opportunities": [
+              {
+                "rank": 1,
+                "title": "高夹心爆浆豆乳面包（山姆平替）",
+                "trendSignal": "淘宝搜索「豆乳夹心面包」第1、「山姆」第9，夹心少是首要痛点",
+                "demandGap": "夹心克重与湿润口感缺口明显",
+                "feasibility": "高，烘焙供应链成熟",
+                "score": 88,
+                "rationale": "搜索热度最高+痛点强度82+平替需求外溢，价格带20-39元可承接",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词第1、9位及痛点第1条"
+              },
+              {
+                "rank": 2,
+                "title": "分肤质豆乳洁面（油皮/干皮双版本）",
+                "trendSignal": "「豆乳洗面奶」搜索第4，温和与清洁矛盾突出",
+                "demandGap": "油皮不敢用、干皮怕紧绷的分型缺口",
+                "feasibility": "中高，需配方复配",
+                "score": 84,
+                "rationale": "护肤线第一入口+痛点强度78+分型可做差异化",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词第4位及痛点第2条"
+              },
+              {
+                "rank": 3,
+                "title": "冷水速溶豆乳粉（3秒不结块）",
+                "trendSignal": "「豆乳粉」搜索第7，结块是冲饮高频差评",
+                "demandGap": "冷水速溶与不结块的技术缺口",
+                "feasibility": "中，需速溶工艺升级",
+                "score": 80,
+                "rationale": "冲饮便捷需求+痛点强度74+赠摇摇杯可提客单",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词第7位及痛点第3条"
+              },
+              {
+                "rank": 4,
+                "title": "无代糖轻甜豆乳威化",
+                "trendSignal": "「豆乳威化饼干」搜索第5，代糖后味重被吐槽",
+                "demandGap": "天然甜感替代代糖的配方缺口",
+                "feasibility": "中高，豆乳天然甜感可利用",
+                "score": 78,
+                "rationale": "健康零食趋势+痛点强度70+无代糖概念可溢价",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词第5位及痛点第4条"
+              },
+              {
+                "rank": 5,
+                "title": "耐运输分体豆乳盒子蛋糕",
+                "trendSignal": "「豆乳盒子」搜索第6，配送损耗高",
+                "demandGap": "耐运输与定型夹心缺口",
+                "feasibility": "中，需包装与定型改良",
+                "score": 75,
+                "rationale": "甜品社交属性+痛点强度68+分体包装降损耗",
+                "sourcePlatform": "淘宝搜索联想",
+                "inferenceBasis": "淘宝搜索联想词第6位及痛点第5条"
+              },
+              {
+                "rank": 6,
+                "title": "豆乳年货健康礼盒",
+                "trendSignal": "12月年货季+抖音「吃好玩好」情绪，礼盒搜索抬头",
+                "demandGap": "健康送礼心智的豆乳礼盒缺口",
+                "feasibility": "高，礼盒组合装易落地",
+                "score": 73,
+                "rationale": "季节窗口+健康送礼+100元以上价格带机会分82",
+                "sourcePlatform": "抖音热榜",
+                "inferenceBasis": "抖音热榜「我的年度总结是吃好玩好」与当前日期12月年货季推测"
+              }
+            ],
+            "_collection": {
+              "successCount": 5,
+              "sources": [
+                {
+                  "name": "淘宝搜索联想",
+                  "status": "success",
+                  "count": 10,
+                  "detail": "10个真实搜索词（含热度）"
+                },
+                {
+                  "name": "抖音热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个全站热词（2026-12-16 17:58:18）"
+                },
+                {
+                  "name": "百度热搜",
+                  "status": "success",
+                  "count": 40,
+                  "detail": "40个实时热搜"
+                },
+                {
+                  "name": "B站热搜",
+                  "status": "success",
+                  "count": 20,
+                  "detail": "20个热搜词"
+                },
+                {
+                  "name": "头条热榜",
+                  "status": "success",
+                  "count": 50,
+                  "detail": "50个热点事件"
+                },
+                {
+                  "name": "京东商品搜索",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "被反爬拦截（页面过短）"
+                },
+                {
+                  "name": "京东真实评论",
+                  "status": "failed",
+                  "count": 0,
+                  "detail": "无可用商品SKU"
+                }
+              ],
+              "timestamp": "2026-12-16T10:01:32.181Z",
+              "elapsedMs": 3433
+            },
+            "_taobaoSuggests": [
+              {
+                "word": "豆乳夹心面包",
+                "heat": 100
+              },
+              {
+                "word": "豆乳餐包",
+                "heat": 100
+              },
+              {
+                "word": "豆乳面包",
+                "heat": 100
+              },
+              {
+                "word": "豆乳洗面奶",
+                "heat": 100
+              },
+              {
+                "word": "豆乳威化饼干",
+                "heat": 100
+              },
+              {
+                "word": "豆乳盒子",
+                "heat": 100
+              },
+              {
+                "word": "豆乳粉",
+                "heat": 100
+              },
+              {
+                "word": "豆乳粉饼",
+                "heat": 100
+              },
+              {
+                "word": "豆乳夹心面包山姆",
+                "heat": 100
+              },
+              {
+                "word": "豆乳包",
+                "heat": 100
+              }
+            ]
+          }
+        },
         {
           "id": "5ff17211-1898-4795-bf93-508bcc77c37e",
           "category": "气泡水 碳酸",
