@@ -20,9 +20,14 @@
       "industry": "食品",
       "password": "scrypt$16384$8$1$kuHs3fPKwbxlV41yEoY28w==$XQ74p/I7elLs5MoIgq+Xq0BBOrQMlVc72OSnpDVcTqjSDE1FkpYeaMv75C8RvD5HBZSWMwa40KR7JK0iOwPraQ==",
       "createdAt": "2026-07-24T06:55:19.113Z",
-      "lastLogin": "2027-01-01T05:22:43.011Z",
+      "lastLogin": "2027-01-01T05:23:16.517Z",
       "recordCount": 0,
-      "_tokens": []
+      "_tokens": [
+        {
+          "token": "7d4e01d1f6cac12a83f7f1eedd277c35061817f96e08c79b18fc2fde65cfccb2",
+          "createdAt": "2027-01-01T05:23:16.517Z"
+        }
+      ]
     },
     {
       "id": "21b14c14-7459-4593-9533-24db0d4450d0",
