@@ -6,7 +6,7 @@
       "username": "qaq",
       "company": "创品智造",
       "industry": "电商",
-      "password": "scrypt$16384$8$1$zl7GZvNolZAf6012xvfMFQ==$X5lqnAUiDnpFtXHaTiNI93hJlsjC+6F7wUNIzn1WyFRp3xNP+AWkgecSn4osvQR3+KEso9tKb7SGda6j/2qpbQ==",
+      "password": "scrypt$16384$8$1$ADifW2kvAxewzmK2xJnXrg==$zIbUF4Iiev3T0TkKSs89uC04S8C4BkYpWbL9XZNUTx37Kk4LJco7Skeg3CgE1UlnQS3nJZ8KvVQT4NiF3cu+Dw==",
       "createdAt": "2026-07-24T02:21:52.652Z",
       "lastLogin": "2026-08-04T06:01:57.342Z",
       "recordCount": 1,
@@ -18,10 +18,16 @@
       "username": "aq",
       "company": "个人",
       "industry": "食品",
-      "password": "44788e32f8b2ac8ebc00e636a68918630f414127dc0cfdd919bca4c9ba31f58d",
+      "password": "scrypt$16384$8$1$kuHs3fPKwbxlV41yEoY28w==$XQ74p/I7elLs5MoIgq+Xq0BBOrQMlVc72OSnpDVcTqjSDE1FkpYeaMv75C8RvD5HBZSWMwa40KR7JK0iOwPraQ==",
       "createdAt": "2026-07-24T06:55:19.113Z",
-      "lastLogin": "2026-07-24T06:56:08.921Z",
-      "recordCount": 0
+      "lastLogin": "2027-01-01T05:22:43.011Z",
+      "recordCount": 0,
+      "_tokens": [
+        {
+          "token": "a5e568095478324d31fe8bcaa4de59afa31a74819c9bdd8e73d41153026be171",
+          "createdAt": "2027-01-01T05:22:43.011Z"
+        }
+      ]
     },
     {
       "id": "21b14c14-7459-4593-9533-24db0d4450d0",
